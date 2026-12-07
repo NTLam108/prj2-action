@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T02:40:02+07:00",
+ "generated_at": "2026-12-08T02:46:32+07:00",
  "window_days": 28,
  "data_range": [
   "2026-12-07 22:00:00",
-  "2026-12-08 02:30:23"
+  "2026-12-08 02:40:23"
  ],
  "status": "insufficient",
  "days_available": 0,
@@ -111,7 +111,7 @@
      [
       null,
       null,
-      11.5,
+      11.3,
       null,
       null,
       null,

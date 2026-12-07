@@ -1,7 +1,7 @@
 date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_gt_100,level_of_mean
-2026-12-08,TP.HCM – Ngô Quang Thắm (Nhà Bè),station,1,False,11.5,11.5,11.5,11.5,2,2,0,Tốt
+2026-12-08,TP.HCM – Ngô Quang Thắm (Nhà Bè),station,1,False,11.3,11.3,11.3,11.3,2,2,0,Tốt
 2026-12-08,Tây Ninh – Trần Hưng Đạo,station,1,False,69.0,69.0,69.0,69.0,2,2,0,Trung bình
 2026-12-08,Toàn mạng lưới,national,1,False,40.2,40.2,40.2,40.2,2,2,0,Tốt
 2026-12-08,Miền Nam,region,1,False,40.2,40.2,40.2,40.2,2,2,0,Tốt
-2026-12-08,TP. Hồ Chí Minh,province,1,False,11.5,11.5,11.5,11.5,2,2,0,Tốt
+2026-12-08,TP. Hồ Chí Minh,province,1,False,11.3,11.3,11.3,11.3,2,2,0,Tốt
 2026-12-08,Tây Ninh,province,1,False,69.0,69.0,69.0,69.0,2,2,0,Trung bình
