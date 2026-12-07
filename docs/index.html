@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giám sát chất lượng không khí Việt Nam</title>
+  <meta name="description" content="Dashboard thời gian thực chất lượng không khí Việt Nam kèm phân tích AI">
+  <script>
+    // Áp theme trước khi vẽ để không nháy màu
+    (function () {
+      var q = new URLSearchParams(location.search).get("theme");
+      var t = (q === "light" || q === "dark" ? q : null) || localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><div class="brand-logo" aria-hidden="true">◎</div><span>Chất lượng không khí Việt Nam</span></div>
+      <div class="status-live" aria-live="polite">
+        <span class="dot" id="live-dot"></span>
+        <span><span class="label-long">Cập nhật </span><b id="updated-at">—</b> <span id="updated-ago" class="muted"></span></span>
+        <span class="muted label-long" id="next-update"></span>
+      </div>
+      <button class="icon-btn" id="btn-refresh" title="Tải lại dữ liệu">↻</button>
+      <button class="icon-btn" id="btn-theme" title="Đổi giao diện sáng/tối">◐</button>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-view="overview">Tổng quan</button>
+      <button class="tab" data-view="stations">Trạm quan trắc</button>
+      <button class="tab" data-view="ai">Phân tích AI</button>
+      <button class="tab" data-view="patterns">Quy luật &amp; chu kỳ</button>
+      <button class="tab" data-view="log">Nhật ký AI</button>
+      <button class="tab" data-view="quality">Chất lượng dữ liệu</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Tổng quan ===== -->
+    <section class="view active" id="view-overview">
+      <div class="grid kpis" id="kpis"></div>
+
+      <div class="grid two mt">
+        <div class="card">
+          <div class="card-h"><h2>Bản đồ AQI hiện tại</h2><span class="muted">Số trong vòng tròn = AQI · mờ = trạm mất kết nối</span></div>
+          <div id="map"></div>
+          <div class="aqi-legend" id="aqi-legend"></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><h2>Xếp hạng trạm</h2><span class="muted">AQI hiện tại, cao → thấp</span></div>
+          <ul class="rank" id="ranking"></ul>
+        </div>
+      </div>
+
+      <div class="card mt" id="ai-brief"></div>
+
+      <div class="grid halves mt">
+        <div class="card">
+          <div class="card-h"><h2>AQI trung bình theo miền — 7 ngày</h2><span class="muted">TB theo giờ của các trạm</span></div>
+          <div class="chart" id="chart-regions"></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><h2>Chu kỳ trong ngày theo miền</h2><span class="muted">TB theo giờ (0–23h), 7 ngày</span></div>
+          <div class="chart" id="chart-profile"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Trạm ===== -->
+    <section class="view" id="view-stations">
+      <div class="filters">
+        <div class="seg" id="region-filter"></div>
+        <input type="search" id="station-search" placeholder="Tìm trạm / tỉnh…" aria-label="Tìm trạm">
+      </div>
+      <div class="grid two">
+        <div class="card">
+          <div class="table-wrap" style="max-height:620px">
+            <table id="station-table">
+              <thead><tr><th>Trạm</th><th>Trạng thái</th><th class="r">AQI</th><th>Mức</th><th>24 giờ qua</th><th class="r">Δ 24h</th><th>Chất chính</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card" id="station-detail"></div>
+      </div>
+    </section>
+
+    <!-- ===== AI ===== -->
+    <section class="view" id="view-ai"><div id="ai-full"></div></section>
+
+    <!-- ===== Quy luật ===== -->
+    <section class="view" id="view-patterns"><div id="patterns"></div></section>
+
+    <!-- ===== Nhật ký AI ===== -->
+    <section class="view" id="view-log">
+      <div class="card">
+        <div class="card-h"><h2>Lịch sử các lần phân tích AI</h2><span class="muted" id="log-count"></span></div>
+        <div class="table-wrap">
+          <table id="log-table">
+            <thead><tr><th>Thời điểm</th><th>Loại</th><th>Trạng thái</th><th>Model</th><th class="r">Thời gian</th><th class="r">Token vào/ra</th><th>Tiêu đề / lỗi</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Chất lượng dữ liệu ===== -->
+    <section class="view" id="view-quality"><div id="quality"></div></section>
+  </main>
+
+  <footer>
+    Nguồn dữ liệu: <a href="https://waqi.info" target="_blank" rel="noopener">World Air Quality Index (WAQI)</a>.
+    AQI theo thang US-EPA. Phân tích AI do Google Gemini sinh tự động — chỉ mang tính tham khảo.
+  </footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true"><div class="modal-box" id="modal-box"></div></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

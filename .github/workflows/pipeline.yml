@@ -1,0 +1,124 @@
+name: AQI Pipeline
+
+# Lịch (giờ UTC; Việt Nam = UTC+7). Phút lẻ để tránh giờ tròn — lúc GitHub hay trễ/bỏ lịch chạy.
+on:
+  schedule:
+    - cron: '7 * * * *'     # Thu thập dữ liệu mỗi giờ
+    - cron: '20 1 * * *'    # Phân tích LLM hằng ngày — 08:20 giờ Việt Nam
+    - cron: '40 1 * * 1'    # Quy luật & chu kỳ + diễn giải LLM — thứ Hai 08:40 giờ Việt Nam
+  workflow_dispatch:
+    inputs:
+      task:
+        description: 'Tác vụ cần chạy'
+        type: choice
+        options: [crawl, daily-llm, weekly-patterns, all]
+        default: crawl
+
+permissions:
+  contents: write   # commit dữ liệu
+  pages: write      # deploy dashboard
+  id-token: write
+
+concurrency:
+  group: aqi-pipeline        # không cho 2 lần chạy chồng nhau (tránh xung đột khi push)
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Ho_Chi_Minh
+  WAQI_TOKEN: ${{ secrets.WAQI_TOKEN }}
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-4-hydrogen' }}
+  GEMINI_FALLBACK_MODEL: ${{ vars.GEMINI_FALLBACK_MODEL || 'gemini-3.8-flash' }}
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Cài thư viện
+        run: pip install -r requirements.txt
+
+      - name: Xác định tác vụ
+        id: task
+        run: |
+          crawl=false; daily=false; weekly=false
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            case "${{ inputs.task }}" in
+              crawl) crawl=true ;;
+              daily-llm) daily=true ;;
+              weekly-patterns) weekly=true ;;
+              all) crawl=true; daily=true; weekly=true ;;
+            esac
+          else
+            case "${{ github.event.schedule }}" in
+              '7 * * * *') crawl=true ;;
+              '20 1 * * *') daily=true ;;
+              '40 1 * * 1') weekly=true ;;
+            esac
+          fi
+          echo "crawl=$crawl daily=$daily weekly=$weekly"
+          { echo "crawl=$crawl"; echo "daily=$daily"; echo "weekly=$weekly"; } >> "$GITHUB_OUTPUT"
+
+      - name: Thu thập dữ liệu (WAQI)
+        id: crawl
+        if: steps.task.outputs.crawl == 'true'
+        continue-on-error: true   # vẫn commit nhật ký crawl kể cả khi lỗi; báo đỏ ở bước cuối
+        run: python main.py
+
+      - name: Tổng hợp ngày + quy luật chu kỳ
+        run: |
+          if [ "${{ steps.task.outputs.weekly }}" = "true" ] && [ -n "$GEMINI_API_KEY" ]; then
+            python aqi_patterns.py --llm
+          else
+            python aqi_patterns.py
+          fi
+
+      - name: Phân tích LLM hằng ngày
+        if: steps.task.outputs.daily == 'true' && env.GEMINI_API_KEY != ''
+        continue-on-error: true   # lỗi LLM đã được ghi vào nhật ký LLM
+        run: python aqi_llm_analyst.py
+
+      - name: Sinh dữ liệu dashboard
+        run: python build_dashboard.py
+
+      - name: Commit dữ liệu
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "Không có thay đổi"; exit 0; fi
+          git commit -m "data: cập nhật $(date '+%Y-%m-%d %H:%M') (crawl=${{ steps.task.outputs.crawl }}, daily=${{ steps.task.outputs.daily }}, weekly=${{ steps.task.outputs.weekly }})"
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Báo lỗi nếu crawl thất bại
+        if: steps.crawl.outcome == 'failure'
+        run: |
+          echo "::error::Crawl thất bại ở tất cả trạm — xem data/logs/ để biết chi tiết"
+          exit 1
+
+  deploy:
+    needs: pipeline
+    if: always() && needs.pipeline.result != 'cancelled'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

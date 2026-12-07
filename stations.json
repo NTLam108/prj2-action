@@ -1,0 +1,33 @@
+{
+  "_note": "Danh mục trạm WAQI cần thu thập. uid lấy từ https://api.waqi.info/v2/map/bounds (uid âm = mạng cảm biến, vẫn gọi bằng feed/@<uid>). active=false để tạm ngừng thu thập một trạm.",
+  "regions": ["Miền Bắc", "Miền Trung – Tây Nguyên", "Miền Nam"],
+  "stations": [
+    {"uid": -477292, "name": "Hà Nội – CV Nhân Chính (Khuất Duy Tiến)", "province": "Hà Nội", "region": "Miền Bắc", "active": true},
+    {"uid": 13026,   "name": "Hà Nội – Chi cục BVMT", "province": "Hà Nội", "region": "Miền Bắc", "active": true},
+    {"uid": 13251,   "name": "Hà Nội – UBND P. Minh Khai (Bắc Từ Liêm)", "province": "Hà Nội", "region": "Miền Bắc", "active": true},
+    {"uid": 8641,    "name": "Hà Nội – Đại sứ quán Mỹ", "province": "Hà Nội", "region": "Miền Bắc", "active": true},
+    {"uid": 8688,    "name": "Hà Nội – Trường Quốc tế LHQ (UNIS)", "province": "Hà Nội", "region": "Miền Bắc", "active": true},
+    {"uid": 1583,    "name": "Hà Nội – Trạm trung tâm (WAQI)", "province": "Hà Nội", "region": "Miền Bắc", "active": true},
+    {"uid": -476293, "name": "Bắc Giang – Khu liên cơ quan tỉnh", "province": "Bắc Giang", "region": "Miền Bắc", "active": true},
+    {"uid": -476188, "name": "Hà Nam – CV Nam Cao (Phủ Lý)", "province": "Hà Nam", "region": "Miền Bắc", "active": true},
+    {"uid": -476158, "name": "Hưng Yên – 437 Nguyễn Văn Linh", "province": "Hưng Yên", "region": "Miền Bắc", "active": true},
+    {"uid": -476842, "name": "Thái Bình – Cầu Thái Bình", "province": "Thái Bình", "region": "Miền Bắc", "active": true},
+    {"uid": 13444,   "name": "Quảng Ninh – K11 Minh Thành", "province": "Quảng Ninh", "region": "Miền Bắc", "active": true},
+    {"uid": 13446,   "name": "Quảng Ninh – TT VHTT Cẩm Phả", "province": "Quảng Ninh", "region": "Miền Bắc", "active": true},
+    {"uid": 5506,    "name": "Phú Thọ – TP Việt Trì", "province": "Phú Thọ", "region": "Miền Bắc", "active": true},
+    {"uid": 14925,   "name": "Hà Tĩnh – Trạm Kỳ Phương", "province": "Hà Tĩnh", "region": "Miền Trung – Tây Nguyên", "active": true},
+    {"uid": 12488,   "name": "Huế – 83 Hùng Vương", "province": "Thừa Thiên Huế", "region": "Miền Trung – Tây Nguyên", "active": true},
+    {"uid": 1584,    "name": "Đà Nẵng – Trạm trung tâm (WAQI)", "province": "Đà Nẵng", "region": "Miền Trung – Tây Nguyên", "active": true},
+    {"uid": -476155, "name": "Đà Nẵng – ĐH Sư phạm", "province": "Đà Nẵng", "region": "Miền Trung – Tây Nguyên", "active": true},
+    {"uid": -476308, "name": "Quảng Nam – Đường Hùng Vương", "province": "Quảng Nam", "region": "Miền Trung – Tây Nguyên", "active": true},
+    {"uid": -476317, "name": "Quảng Ngãi – UBND P. Nguyễn Nghiêm", "province": "Quảng Ngãi", "region": "Miền Trung – Tây Nguyên", "active": true},
+    {"uid": -476452, "name": "Lâm Đồng – Đà Lạt (Phường 6)", "province": "Lâm Đồng", "region": "Miền Trung – Tây Nguyên", "active": true},
+    {"uid": -476182, "name": "TP.HCM – 20 Lý Chính Thắng (Q.3)", "province": "TP. Hồ Chí Minh", "region": "Miền Nam", "active": true},
+    {"uid": -476167, "name": "TP.HCM – Lê Hữu Kiều (TP Thủ Đức)", "province": "TP. Hồ Chí Minh", "region": "Miền Nam", "active": true},
+    {"uid": -102721, "name": "TP.HCM – Ngô Quang Thắm (Nhà Bè)", "province": "TP. Hồ Chí Minh", "region": "Miền Nam", "active": true},
+    {"uid": -476137, "name": "Bình Dương – 593 ĐL Bình Dương", "province": "Bình Dương", "region": "Miền Nam", "active": true},
+    {"uid": -476272, "name": "Long An – UBND TP Tân An", "province": "Long An", "region": "Miền Nam", "active": true},
+    {"uid": -477553, "name": "Vũng Tàu – Huyền Trân Công Chúa", "province": "Bà Rịa – Vũng Tàu", "region": "Miền Nam", "active": true},
+    {"uid": -2186455, "name": "Tây Ninh – Trần Hưng Đạo", "province": "Tây Ninh", "region": "Miền Nam", "active": true}
+  ]
+}

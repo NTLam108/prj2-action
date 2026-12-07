@@ -1,0 +1,7 @@
+requests
+pandas
+numpy
+matplotlib
+pydantic>=2
+google-genai>=2.14
+python-dotenv

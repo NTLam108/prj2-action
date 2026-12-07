@@ -1,0 +1,183 @@
+{
+ "generated_at": "2026-12-08T02:40:02+07:00",
+ "window_days": 28,
+ "data_range": [
+  "2026-12-07 22:00:00",
+  "2026-12-08 02:30:23"
+ ],
+ "status": "insufficient",
+ "days_available": 0,
+ "days_required": 7,
+ "areas": {
+  "Toàn mạng lưới": {
+   "days_covered": 0,
+   "n_hours": 1,
+   "status": "insufficient",
+   "type": "national",
+   "stations": [
+    "TP.HCM – Ngô Quang Thắm (Nhà Bè)",
+    "Tây Ninh – Trần Hưng Đạo"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      null,
+      40.2,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Miền Nam": {
+   "days_covered": 0,
+   "n_hours": 1,
+   "status": "insufficient",
+   "type": "region",
+   "stations": [
+    "TP.HCM – Ngô Quang Thắm (Nhà Bè)",
+    "Tây Ninh – Trần Hưng Đạo"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      null,
+      40.2,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "TP. Hồ Chí Minh": {
+   "days_covered": 0,
+   "n_hours": 1,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "TP.HCM – Ngô Quang Thắm (Nhà Bè)"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      null,
+      11.5,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Tây Ninh": {
+   "days_covered": 0,
+   "n_hours": 1,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Tây Ninh – Trần Hưng Đạo"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      null,
+      69.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  }
+ }
+}
