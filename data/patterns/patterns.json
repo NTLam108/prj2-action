@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T02:46:32+07:00",
+ "generated_at": "2026-12-08T13:44:38+07:00",
  "window_days": 28,
  "data_range": [
   "2026-12-07 22:00:00",
-  "2026-12-08 02:40:23"
+  "2026-12-08 13:40:23"
  ],
  "status": "insufficient",
  "days_available": 0,
@@ -11,22 +11,45 @@
  "areas": {
   "Toàn mạng lưới": {
    "days_covered": 0,
-   "n_hours": 1,
+   "n_hours": 12,
    "status": "insufficient",
    "type": "national",
    "stations": [
+    "Bình Dương – 593 ĐL Bình Dương",
+    "Bắc Giang – Khu liên cơ quan tỉnh",
+    "Huế – 83 Hùng Vương",
+    "Hà Nam – CV Nam Cao (Phủ Lý)",
+    "Hà Nội – CV Nhân Chính (Khuất Duy Tiến)",
+    "Hà Nội – Chi cục BVMT",
+    "Hà Nội – Trường Quốc tế LHQ (UNIS)",
+    "Hà Nội – UBND P. Minh Khai (Bắc Từ Liêm)",
+    "Hà Tĩnh – Trạm Kỳ Phương",
+    "Hưng Yên – 437 Nguyễn Văn Linh",
+    "Long An – UBND TP Tân An",
+    "Lâm Đồng – Đà Lạt (Phường 6)",
+    "Phú Thọ – TP Việt Trì",
+    "Quảng Nam – Đường Hùng Vương",
+    "Quảng Ngãi – UBND P. Nguyễn Nghiêm",
+    "Quảng Ninh – K11 Minh Thành",
+    "Quảng Ninh – TT VHTT Cẩm Phả",
+    "TP.HCM – 20 Lý Chính Thắng (Q.3)",
+    "TP.HCM – Lê Hữu Kiều (TP Thủ Đức)",
     "TP.HCM – Ngô Quang Thắm (Nhà Bè)",
-    "Tây Ninh – Trần Hưng Đạo"
+    "Thái Bình – Cầu Thái Bình",
+    "Tây Ninh – Trần Hưng Đạo",
+    "Vũng Tàu – Huyền Trân Công Chúa",
+    "Đà Nẵng – Trạm trung tâm (WAQI)",
+    "Đà Nẵng – ĐH Sư phạm"
    ],
    "heatmap": {
     "dates": [
+     "2026-12-07",
      "2026-12-08"
     ],
     "values": [
      [
       null,
       null,
-      40.2,
       null,
       null,
       null,
@@ -38,6 +61,112 @@
       null,
       null,
       null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      114.5,
+      104.0
+     ],
+     [
+      102.1,
+      77.9,
+      38.5,
+      38.8,
+      39.5,
+      38.7,
+      null,
+      null,
+      null,
+      91.5,
+      161.0,
+      null,
+      80.0,
+      46.2,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Miền Bắc": {
+   "days_covered": 0,
+   "n_hours": 12,
+   "status": "insufficient",
+   "type": "region",
+   "stations": [
+    "Bắc Giang – Khu liên cơ quan tỉnh",
+    "Hà Nam – CV Nam Cao (Phủ Lý)",
+    "Hà Nội – CV Nhân Chính (Khuất Duy Tiến)",
+    "Hà Nội – Chi cục BVMT",
+    "Hà Nội – Trường Quốc tế LHQ (UNIS)",
+    "Hà Nội – UBND P. Minh Khai (Bắc Từ Liêm)",
+    "Hưng Yên – 437 Nguyễn Văn Linh",
+    "Phú Thọ – TP Việt Trì",
+    "Quảng Ninh – K11 Minh Thành",
+    "Quảng Ninh – TT VHTT Cẩm Phả",
+    "Thái Bình – Cầu Thái Bình"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-07",
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      132.4,
+      116.9
+     ],
+     [
+      114.3,
+      103.4,
+      52.3,
+      53.6,
+      53.8,
+      51.5,
+      null,
+      null,
+      null,
+      91.5,
+      161.0,
+      null,
+      80.0,
+      51.3,
       null,
       null,
       null,
@@ -54,12 +183,134 @@
   },
   "Miền Nam": {
    "days_covered": 0,
-   "n_hours": 1,
+   "n_hours": 6,
    "status": "insufficient",
    "type": "region",
    "stations": [
+    "Bình Dương – 593 ĐL Bình Dương",
+    "Long An – UBND TP Tân An",
+    "TP.HCM – 20 Lý Chính Thắng (Q.3)",
+    "TP.HCM – Lê Hữu Kiều (TP Thủ Đức)",
     "TP.HCM – Ngô Quang Thắm (Nhà Bè)",
-    "Tây Ninh – Trần Hưng Đạo"
+    "Tây Ninh – Trần Hưng Đạo",
+    "Vũng Tàu – Huyền Trân Công Chúa"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      32.0,
+      30.4,
+      31.0,
+      31.6,
+      32.6,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      36.9,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Miền Trung – Tây Nguyên": {
+   "days_covered": 0,
+   "n_hours": 9,
+   "status": "insufficient",
+   "type": "region",
+   "stations": [
+    "Huế – 83 Hùng Vương",
+    "Hà Tĩnh – Trạm Kỳ Phương",
+    "Lâm Đồng – Đà Lạt (Phường 6)",
+    "Quảng Nam – Đường Hùng Vương",
+    "Quảng Ngãi – UBND P. Nguyễn Nghiêm",
+    "Đà Nẵng – Trạm trung tâm (WAQI)",
+    "Đà Nẵng – ĐH Sư phạm"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-07",
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      25.0,
+      26.9
+     ],
+     [
+      28.7,
+      33.5,
+      34.0,
+      35.5,
+      36.9,
+      35.1,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      50.6,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Bà Rịa – Vũng Tàu": {
+   "days_covered": 0,
+   "n_hours": 5,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Vũng Tàu – Huyền Trân Công Chúa"
    ],
    "heatmap": {
     "dates": [
@@ -69,7 +320,176 @@
      [
       null,
       null,
-      40.2,
+      13.0,
+      14.4,
+      15.7,
+      17.1,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      28.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Bình Dương": {
+   "days_covered": 0,
+   "n_hours": 5,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Bình Dương – 593 ĐL Bình Dương"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      null,
+      23.0,
+      24.1,
+      25.2,
+      26.3,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      35.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Bắc Giang": {
+   "days_covered": 0,
+   "n_hours": 5,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Bắc Giang – Khu liên cơ quan tỉnh"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      null,
+      55.0,
+      56.3,
+      57.5,
+      58.8,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      69.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Hà Nam": {
+   "days_covered": 0,
+   "n_hours": 5,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Hà Nam – CV Nam Cao (Phủ Lý)"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      null,
+      52.0,
+      54.2,
+      56.4,
+      58.5,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      76.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Hà Nội": {
+   "days_covered": 0,
+   "n_hours": 11,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Hà Nội – CV Nhân Chính (Khuất Duy Tiến)",
+    "Hà Nội – Chi cục BVMT",
+    "Hà Nội – Trường Quốc tế LHQ (UNIS)",
+    "Hà Nội – UBND P. Minh Khai (Bắc Từ Liêm)"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-07",
+     "2026-12-08"
+    ],
+    "values": [
+     [
       null,
       null,
       null,
@@ -81,6 +501,426 @@
       null,
       null,
       null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      141.0,
+      138.6
+     ],
+     [
+      136.2,
+      133.8,
+      89.0,
+      81.3,
+      73.5,
+      65.8,
+      null,
+      null,
+      null,
+      91.5,
+      161.0,
+      null,
+      null,
+      4.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Hà Tĩnh": {
+   "days_covered": 0,
+   "n_hours": 5,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Hà Tĩnh – Trạm Kỳ Phương"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      52.0,
+      54.0,
+      56.0,
+      58.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      76.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Hưng Yên": {
+   "days_covered": 0,
+   "n_hours": 5,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Hưng Yên – 437 Nguyễn Văn Linh"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      54.0,
+      56.4,
+      58.7,
+      61.1,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      80.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Long An": {
+   "days_covered": 0,
+   "n_hours": 5,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Long An – UBND TP Tân An"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      32.0,
+      31.3,
+      30.7,
+      30.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      24.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Lâm Đồng": {
+   "days_covered": 0,
+   "n_hours": 5,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Lâm Đồng – Đà Lạt (Phường 6)"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      null,
+      27.0,
+      25.5,
+      23.9,
+      22.4,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      10.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Phú Thọ": {
+   "days_covered": 0,
+   "n_hours": 5,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Phú Thọ – TP Việt Trì"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-07",
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      165.0,
+      161.8
+     ],
+     [
+      158.6,
+      155.4,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      117.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Quảng Nam": {
+   "days_covered": 0,
+   "n_hours": 5,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Quảng Nam – Đường Hùng Vương"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      null,
+      26.0,
+      28.9,
+      31.8,
+      34.7,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      58.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Quảng Ngãi": {
+   "days_covered": 0,
+   "n_hours": 5,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Quảng Ngãi – UBND P. Nguyễn Nghiêm"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      null,
+      29.0,
+      30.1,
+      31.2,
+      32.3,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      41.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Quảng Ninh": {
+   "days_covered": 0,
+   "n_hours": 6,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Quảng Ninh – K11 Minh Thành",
+    "Quảng Ninh – TT VHTT Cẩm Phả"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-07",
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      74.0,
+      61.9
+     ],
+     [
+      59.2,
+      56.6,
+      46.6,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      24.5,
       null,
       null,
       null,
@@ -97,10 +937,12 @@
   },
   "TP. Hồ Chí Minh": {
    "days_covered": 0,
-   "n_hours": 1,
+   "n_hours": 5,
    "status": "insufficient",
    "type": "province",
    "stations": [
+    "TP.HCM – 20 Lý Chính Thắng (Q.3)",
+    "TP.HCM – Lê Hữu Kiều (TP Thủ Đức)",
     "TP.HCM – Ngô Quang Thắm (Nhà Bè)"
    ],
    "heatmap": {
@@ -111,7 +953,89 @@
      [
       null,
       null,
-      11.3,
+      25.4,
+      26.2,
+      27.0,
+      27.8,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      34.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Thái Bình": {
+   "days_covered": 0,
+   "n_hours": 5,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Thái Bình – Cầu Thái Bình"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      null,
+      15.0,
+      17.6,
+      20.3,
+      22.9,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      44.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    ]
+   }
+  },
+  "Thừa Thiên Huế": {
+   "days_covered": 0,
+   "n_hours": 5,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Huế – 83 Hùng Vương"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-07",
+     "2026-12-08"
+    ],
+    "values": [
+     [
       null,
       null,
       null,
@@ -123,6 +1047,35 @@
       null,
       null,
       null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      25.0,
+      26.9
+     ],
+     [
+      28.7,
+      30.6,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      53.0,
       null,
       null,
       null,
@@ -139,7 +1092,7 @@
   },
   "Tây Ninh": {
    "days_covered": 0,
-   "n_hours": 1,
+   "n_hours": 5,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -154,6 +1107,17 @@
       null,
       null,
       69.0,
+      69.0,
+      69.0,
+      69.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      69.0,
       null,
       null,
       null,
@@ -163,8 +1127,40 @@
       null,
       null,
       null,
+      null
+     ]
+    ]
+   }
+  },
+  "Đà Nẵng": {
+   "days_covered": 0,
+   "n_hours": 6,
+   "status": "insufficient",
+   "type": "province",
+   "stations": [
+    "Đà Nẵng – Trạm trung tâm (WAQI)",
+    "Đà Nẵng – ĐH Sư phạm"
+   ],
+   "heatmap": {
+    "dates": [
+     "2026-12-08"
+    ],
+    "values": [
+     [
+      null,
+      18.0,
+      34.0,
+      36.2,
+      38.4,
+      51.1,
       null,
       null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      58.0,
       null,
       null,
       null,
