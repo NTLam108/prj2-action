@@ -1,0 +1,115 @@
+{
+ "meta": {
+  "id": "20261216-032738-daily",
+  "kind": "daily",
+  "created_at": "2026-12-16T03:27:38+07:00",
+  "data_range": [
+   "2026-12-08 12:00:00",
+   "2026-12-15 11:50:23"
+  ],
+  "n_stations": 27,
+  "model": "gemini-4-hydrogen",
+  "status": "ok",
+  "duration_s": 70.4,
+  "input_tokens": 35634,
+  "output_tokens": 7191,
+  "finish_reason": "STOP",
+  "headline": "Toàn mạng lưới ở mức Tốt–Trung bình, riêng Hà Nội (UNIS) duy trì mức Kém–Xấu kéo dài.",
+  "overall_level": "Trung bình",
+  "risk_score": 46,
+  "n_alerts": 0
+ },
+ "headline": "Toàn mạng lưới ở mức Tốt–Trung bình, riêng Hà Nội (UNIS) duy trì mức Kém–Xấu kéo dài.",
+ "overall_level": "Trung bình",
+ "risk_score": 46,
+ "summary": "Trong kỳ quan trắc 7 ngày (08/12–15/12/2026), AQI trung bình toàn mạng lưới đạt 51,7 (mức Trung bình) và giảm xuống 39,8 (mức Tốt) trong 24 giờ gần nhất. Điểm nóng nổi bật nhất là trạm Hà Nội – Trường Quốc tế LHQ (UNIS) với AQI trung bình 138,4 (Kém), đỉnh 180,0 (Xấu) lúc 19:00 ngày 13/12 và 100% số giờ ở mức Kém–Xấu. Các tỉnh Miền Bắc khác ghi nhận các đợt ô nhiễm cục bộ giai đoạn 08–13/12 nhưng đã dịu lại trong ngày 14–15/12, trong khi Miền Trung – Tây Nguyên và Miền Nam nhìn chung duy trì mức Tốt. Độ tin cậy phân tích bị giới hạn đáng kể do dữ liệu rời rạc (chỉ 5–45 giờ/trạm), trễ cập nhật 15,6 giờ so với thời điểm hiện tại (03:27 ngày 16/12) và toàn bộ 27 trạm không đủ dữ liệu để chạy mô hình dự báo 24 giờ.",
+ "key_findings": [
+  "Hà Nội – Trường Quốc tế LHQ (UNIS, trạng thái live) là trạm ô nhiễm nhất mạng lưới: AQI trung bình 7 ngày đạt 138,4 (Kém), P95 = 170,8, đỉnh 180,0 (Xấu, 19:00 ngày 13/12); 56,1% thời gian ở mức Kém và 43,9% ở mức Xấu; quan trắc gần nhất lúc 10:00 ngày 15/12 vẫn ở mức 133,0.",
+  "Hà Nội có sự phân hóa nội đô rất lớn (chênh lệch PM2.5 trung bình 123,8 đơn vị AQI): UNIS đạt 135,0 trong khi CV Nhân Chính chỉ đạt 15,1 (AQI trung bình 23,3; giá trị cuối 2,0); hai trạm nội đô khác là Bắc Từ Liêm (76,0) và Chi cục BVMT (72,8) đang ở trạng thái delayed (trễ 21,94 giờ).",
+  "Các tỉnh đồng bằng và trung du Bắc Bộ đạt đỉnh ô nhiễm mức Xấu trong các ngày 08–13/12: Phú Thọ – TP Việt Trì (178,0 lúc 23:00 ngày 08/12), Thái Bình – Cầu Thái Bình (161,0 lúc 02:00 ngày 12/12), Quảng Ninh – K11 Minh Thành (158,0 lúc 21:00 ngày 13/12) và Hà Nam – CV Nam Cao (151,0 lúc 09:00 ngày 13/12) trước khi hạ về 51,0–60,0 vào ngày 15/12.",
+  "Miền Trung – Tây Nguyên phổ biến ở mức Tốt vào cuối kỳ: Đà Nẵng – ĐH Sư phạm (trung bình 41,4; cuối kỳ 45,0), Quảng Nam (35,8; cuối kỳ 39,0), Quảng Ngãi (34,0; cuối kỳ 36,0) và Đà Lạt sạch nhất cả nước (12,4; 100% thời gian Tốt); Huế (60,2) và Hà Tĩnh (51,4) đã giảm về 33,0 và 16,0 nhưng đang delayed 4,95 giờ.",
+  "Tại Miền Nam, phần lớn trạm đạt mức Tốt nhưng có dấu hiệu tăng nhẹ vào sáng 15/12 tại TP.HCM – Lê Hữu Kiều (đạt đỉnh kỳ 74,0 lúc 11:00 ngày 15/12) và Bình Dương – 593 ĐL Bình Dương (đạt 63,0 lúc 10:00 ngày 15/12); TP.HCM – Nhà Bè từng ghi nhận đột biến ngắn lên 125,0 lúc 00:00 ngày 14/12 trước khi về 15,0.",
+  "Trạm Tây Ninh – Trần Hưng Đạo ghi nhận AQI và PM2.5 cố định ở mức 69,0, PM10 cố định 19,0 và nhiệt độ/độ ẩm bằng 0,0 suốt 45 giờ quan trắc — dấu hiệu lỗi cảm biến/giá trị mặc định, không phản ánh chất lượng không khí thực tế.",
+  "PM2.5 là thông số chi phối AQI ở hầu hết các trạm (tương quan r = 0,86–1,00), ngoại trừ Bình Dương, Quảng Ninh – Cẩm Phả và Đà Nẵng WAQI nơi PM10 tương quan r = 1,00."
+ ],
+ "areas": [
+  {
+   "area": "Hà Nội",
+   "level": "Kém (nhóm nhạy cảm)",
+   "trend": "giảm",
+   "comment": "Phân hóa cực mạnh giữa UNIS (live, AQI TB 138,4; cuối kỳ 133,0 lúc 10:00 ngày 15/12; xu hướng -2,21/ngày) và CV Nhân Chính (TB 23,3; cuối kỳ 2,0). Hai trạm Minh Khai (76,0) và Chi cục BVMT (72,8) trễ 21,94 giờ nên không phản ánh hiện trạng; trạm ĐSQ Mỹ thiếu toàn bộ dữ liệu AQI."
+  },
+  {
+   "area": "Miền Bắc (ngoài Hà Nội)",
+   "level": "Trung bình",
+   "trend": "giảm",
+   "comment": "Ghi nhận nhiều đỉnh mức Xấu giai đoạn 08–13/12 tại Việt Trì (178,0), Cầu Thái Bình (161,0), K11 Minh Thành (158,0) và Phủ Lý (151,0). Đến ngày 15/12, các trạm live đã giảm về mức Trung bình–Tốt như Hưng Yên (59,0), Hà Nam (57,0), Thái Bình (51,0) và Bắc Giang (46,0)."
+  },
+  {
+   "area": "Miền Trung – Tây Nguyên",
+   "level": "Tốt",
+   "trend": "giảm",
+   "comment": "Các trạm live đều ở mức Tốt: Đà Lạt (TB 12,4; cuối kỳ 13,0), Quảng Ngãi (34,0; cuối kỳ 36,0), Quảng Nam (35,8; cuối kỳ 39,0) và Đà Nẵng – ĐH Sư phạm (41,4; cuối kỳ 45,0). Huế (TB 60,2; xu hướng -6,89/ngày) và Hà Tĩnh (TB 51,4; xu hướng -9,99/ngày) đang delayed 4,95 giờ với giá trị cuối lần lượt là 33,0 và 16,0."
+  },
+  {
+   "area": "Miền Nam",
+   "level": "Tốt",
+   "trend": "tăng",
+   "comment": "Chất lượng không khí nhìn chung Tốt (Vũng Tàu TB 23,2; Nhà Bè 20,7; Long An 30,1; TP.HCM Q.3 43,5), nhưng có xu hướng nhích lên trong sáng 15/12 tại TP.HCM Thủ Đức (đỉnh 74,0 lúc 11:00) và Bình Dương (63,0 lúc 10:00). Trạm Tây Ninh (69,0) bị kẹt số liệu cố định."
+  }
+ ],
+ "forecast_alerts": [],
+ "recommendations": [
+  {
+   "audience": "Nhóm nhạy cảm",
+   "priority": "Cao",
+   "action": "Hạn chế tối đa hoạt động ngoài trời kéo dài, đóng cửa sổ và sử dụng máy lọc không khí nếu ở gần khu vực Tây Hồ – Xuân Đỉnh (quanh trạm Hà Nội UNIS); đeo khẩu trang lọc bụi mịn PM2.5 (N95/KN95) khi ra ngoài.",
+   "when": "Đặc biệt khung 19:00–05:00 hằng ngày (AQI PM2.5 tại UNIS trung bình ban đêm đạt 161,6, cao nhất lúc 19:00 đạt 180,0)",
+   "reason": "Trạm Hà Nội – UNIS duy trì 100% thời gian ở mức Kém–Xấu (TB 138,4; cuối kỳ 133,0), tương quan nghịch chặt với tốc độ gió (r = -0,77)."
+  },
+  {
+   "audience": "Người dân",
+   "priority": "Trung bình",
+   "action": "Theo dõi chỉ số PM2.5 trước khi tập thể dục sáng sớm hoặc ra đường vào giờ cao điểm tại các đô thị đồng bằng Bắc Bộ (Hà Nam, Hưng Yên, Thái Bình) và khu vực TP Thủ Đức, Bình Dương.",
+   "when": "Khung 08:00–11:00 (giờ đạt đỉnh ngày tại Hà Nam, Thái Bình, TP Thủ Đức, Bình Dương)",
+   "reason": "Dữ liệu cho thấy đỉnh trong ngày thường xuất hiện vào 09:00–11:00 sáng (Hà Nam 132,5 và Thái Bình 139,0 lúc 09:00; Thủ Đức tăng lên 74,0 lúc 11:00 ngày 15/12)."
+  },
+  {
+   "audience": "Chính quyền địa phương",
+   "priority": "Cao",
+   "action": "Tăng cường kiểm tra, kiểm soát phát thải bụi công trình, giao thông và đốt rác/phụ phẩm nông nghiệp về đêm và sáng sớm tại khu vực Bắc Hà Nội (UNIS), Hà Nam, Hưng Yên, Thái Bình và Phú Thọ.",
+   "when": "Triển khai ngay trong các ngày lặng gió ban đêm (19:00–08:00) tuần từ 16/12",
+   "reason": "Các tỉnh Bắc Bộ đồng loạt ghi nhận AQI vượt 150 (Xấu) khi gió yếu/về đêm và sáng sớm (UNIS 180,0 lúc 19:00; Việt Trì 178,0 lúc 23:00; Thái Bình 161,0 lúc 02:00)."
+  },
+  {
+   "audience": "Vận hành mạng quan trắc",
+   "priority": "Cao",
+   "action": "Khắc phục ngay sự cố truyền dữ liệu khiến toàn bộ chuỗi quan trắc bị gián đoạn 15,6 giờ (không có dữ liệu từ sau 11:50 ngày 15/12 đến 03:27 ngày 16/12) và khôi phục 10 trạm delayed, đặc biệt là Hà Nội – Chi cục BVMT, Bắc Từ Liêm (trễ 21,94 giờ) và ĐSQ Mỹ (thiếu dữ liệu AQI).",
+   "when": "Trong ngày 16/12/2026",
+   "reason": "Mỗi trạm chỉ có 0–2 bản ghi trong 24 giờ qua và tối đa 45 giờ trong 7 ngày, làm toàn bộ 27 trạm không đủ 72 giờ để tạo dự báo."
+  },
+  {
+   "audience": "Vận hành mạng quan trắc",
+   "priority": "Cao",
+   "action": "Kiểm tra, hiệu chuẩn lại cảm biến tại trạm Tây Ninh – Trần Hưng Đạo (giá trị đóng băng suốt 45 giờ), các cảm biến CO/NO2/SO2/O3 có giá trị hằng số và khắc phục lỗi chuẩn hóa thang đo ở 7 chuỗi dữ liệu bị loại (PM10 tại Long An; NO2 tại Bình Dương, Đà Lạt, Thủ Đức; O3 tại Bình Dương, Bắc Giang, TP.HCM Q.3).",
+   "when": "Trong tuần từ 16/12/2026",
+   "reason": "Tây Ninh bị kẹt AQI = 69,0 và nhiệt độ/độ ẩm = 0,0; 7 chuỗi nồng độ thô không chuyển đổi sang thang AQI US-EPA đã phải loại khỏi phân tích."
+  },
+  {
+   "audience": "Nhóm nhạy cảm",
+   "priority": "Thấp",
+   "action": "Duy trì sinh hoạt ngoài trời bình thường tại Miền Trung – Tây Nguyên (Đà Nẵng, Quảng Nam, Quảng Ngãi, Đà Lạt) và phần lớn Miền Nam (Long An, Vũng Tàu, Nhà Bè), nhưng tránh khu vực sát trục giao thông lớn giờ cao điểm.",
+   "when": "Áp dụng hằng ngày khi AQI duy trì dưới 50",
+   "reason": "Các trạm này ghi nhận AQI mức Tốt chiếm 73,3%–100% thời gian trong kỳ."
+  }
+ ],
+ "data_quality_notes": [
+  "Độ trễ hệ thống lớn: thời điểm bản tin là 2026-12-16 03:27 nhưng dữ liệu gần nhất chỉ đến 2026-12-15 11:50:23 (data_age_hours = 15,6 giờ). Trong last_24h_by_station, mỗi trạm chỉ có 0–2 quan trắc (n_obs), không đủ đại diện cho chu kỳ 24 giờ đầy đủ.",
+  "Chuỗi dữ liệu thưa thớt làm mất khả năng dự báo: mặc dù cửa sổ phân tích là 7 ngày (312 bản ghi tổng cộng), hầu hết các trạm chỉ có 45 giờ quan trắc (Bình Dương 25 giờ, Bắc Từ Liêm 33 giờ, Chi cục BVMT 37 giờ, UNIS 41 giờ, Hà Nội WAQI chỉ 5 giờ tương đương độ phủ AQI 18,2%). Do không trạm nào đạt tối thiểu 72 giờ, mô hình dự báo bị bỏ qua tại 27/27 trạm.",
+  "10 trạm đang ở trạng thái delayed: Hà Nội – Chi cục BVMT và Hà Nội – UBND P. Minh Khai (trễ 21,94 giờ; lần cuối 14:00 ngày 14/12, cách hiện tại 37 giờ); Huế, Quảng Ninh (2 trạm), Hà Tĩnh, Hà Nội WAQI, Đà Nẵng WAQI, Phú Thọ và Hà Nội – ĐSQ Mỹ (trễ 4,94–4,95 giờ). Các trạm này không được coi là phản ánh hiện trạng. Riêng Hà Nội – ĐSQ Mỹ thiếu hoàn toàn dữ liệu AQI và PM2.5.",
+  "Cảm biến bị kẹt/mặc định: trạm Tây Ninh – Trần Hưng Đạo trả giá trị không đổi suốt 45 giờ (AQI = 69,0, PM2.5 = 69,0, PM10 = 19,0, nhiệt độ = 0,0, độ ẩm = 0,0). Nhiều trạm khác có cảnh báo hằng số đối với CO, NO2, SO2 hoặc O3 (như Bình Dương, Bắc Giang, Hà Nam, Nhân Chính, Hưng Yên, Long An, Đà Lạt, Quảng Nam, Quảng Ngãi, Vũng Tàu, TP.HCM Q.3 và Thủ Đức, Đà Nẵng ĐH Sư phạm).",
+  "7 chuỗi dữ liệu đã bị loại khỏi tính toán (excluded_series) do trả nồng độ thô thay vì chỉ số AQI US-EPA (tỷ lệ vượt AQI chung cao): PM10 tại Long An (91,7%); NO2 tại Bình Dương (100,0%), Đà Lạt (100,0%), TP.HCM Thủ Đức (58,3%); O3 tại Bình Dương (57,1%), TP.HCM Q.3 (50,0%), Bắc Giang (41,7%).",
+  "Trạm Đà Nẵng – Trạm trung tâm (WAQI) không có dữ liệu PM2.5, AQI được tính hoàn toàn theo PM10 (tương quan r = 1,00)."
+ ],
+ "report_markdown": "## 1. Tóm tắt\nTrong tuần quan trắc từ 08/12 đến 15/12/2026 (tính đến 03:27 ngày 16/12/2026), chất lượng không khí trên toàn mạng lưới ở mức **Trung bình** với AQI trung bình 7 ngày đạt **51,7**, cải thiện về mức **Tốt** (**39,8**) trong 24 giờ gần nhất. Tuy nhiên, bức tranh toàn mạng lưới có sự phân hóa rõ rệt theo vùng và từng điểm đo:\n- **Điểm nóng kéo dài:** Trạm **Hà Nội – Trường Quốc tế LHQ (UNIS)** (trạng thái `live`) duy trì mức **Kém đến Xấu** suốt 100% thời gian quan trắc (trung bình **138,4**, đỉnh **180,0**).\n- **Miền Bắc ngoài Hà Nội:** Xuất hiện nhiều đợt ô nhiễm PM2.5 mức Xấu (151,0–178,0) trong giai đoạn 08–13/12 tại Phú Thọ, Thái Bình, Quảng Ninh và Hà Nam, nhưng đã hạ nhiệt rõ rệt vào ngày 14–15/12.\n- **Miền Trung – Tây Nguyên và Miền Nam:** Phổ biến ở mức **Tốt**, ngoại trừ tín hiệu tăng cục bộ vào sáng 15/12 tại TP.HCM – Thủ Đức (**74,0**) và Bình Dương (**63,0**).\n- **Cảnh báo độ tin cậy:** Dữ liệu hiện có độ trễ **15,6 giờ** so với thời điểm hiện tại, chỉ có 0–2 quan trắc/trạm trong 24 giờ qua và toàn bộ **27/27 trạm** đều không đủ 72 giờ dữ liệu để chạy mô hình dự báo.\n\n## 2. Hiện trạng 24 giờ qua\nLưu ý quan trọng: Trong cửa sổ 24 giờ gần nhất (`last_24h_by_station`), mỗi trạm chỉ ghi nhận 1–2 lần đo (chủ yếu trong sáng ngày 15/12, kết thúc lúc 11:50 ngày 15/12). Đối với 10 trạm ở trạng thái `delayed`, số liệu không được coi là hiện trạng thời gian thực.\n\n| Trạm quan trắc | Khu vực | Trạng thái (trễ) | Số obs 24h | AQI TB 24h | Giá trị gần nhất (giờ VN) | Mức hiện tại |\n| :--- | :--- | :--- | :---: | :---: | :---: | :--- |\n| Hà Nội – Trường Quốc tế LHQ (UNIS) | Miền Bắc | `live` (1,46h) | 2 | 117,5 | 133,0 (15/12 10:00) | Kém (nhóm nhạy cảm) |\n| TP.HCM – Lê Hữu Kiều (TP Thủ Đức) | Miền Nam | `live` (0,95h) | 2 | 51,0 | 74,0 (15/12 11:00) | Trung bình |\n| Bình Dương – 593 ĐL Bình Dương | Miền Nam | `live` (1,95h) | 1 | 63,0 | 63,0 (15/12 10:00) | Trung bình |\n| Hưng Yên – 437 Nguyễn Văn Linh | Miền Bắc | `live` (0,94h) | 2 | 59,0 | 59,0 (15/12 11:00) | Trung bình |\n| Hà Nam – CV Nam Cao (Phủ Lý) | Miền Bắc | `live` (0,94h) | 2 | 54,0 | 57,0 (15/12 11:00) | Trung bình |\n| Thái Bình – Cầu Thái Bình | Miền Bắc | `live` (0,94h) | 2 | 44,0 | 51,0 (15/12 11:00) | Trung bình |\n| Bắc Giang – Khu liên cơ quan tỉnh | Miền Bắc | `live` (0,94h) | 2 | 30,5 | 46,0 (15/12 11:00) | Tốt |\n| Đà Nẵng – ĐH Sư phạm | Miền Trung – TN | `live` (0,95h) | 2 | 30,5 | 45,0 (15/12 11:00) | Tốt |\n| TP.HCM – 20 Lý Chính Thắng (Q.3) | Miền Nam | `live` (0,95h) | 2 | 38,0 | 44,0 (15/12 11:00) | Tốt |\n| Quảng Nam – Đường Hùng Vương | Miền Trung – TN | `live` (0,95h) | 2 | 27,5 | 39,0 (15/12 11:00) | Tốt |\n| Long An – UBND TP Tân An | Miền Nam | `live` (0,95h) | 2 | 37,5 | 38,0 (15/12 11:00) | Tốt |\n| Quảng Ngãi – UBND P. Nguyễn Nghiêm | Miền Trung – TN | `live` (0,95h) | 2 | 29,5 | 36,0 (15/12 11:00) | Tốt |\n| Vũng Tàu – Huyền Trân Công Chúa | Miền Nam | `live` (0,95h) | 2 | 27,0 | 29,0 (15/12 11:00) | Tốt |\n| TP.HCM – Ngô Quang Thắm (Nhà Bè) | Miền Nam | `live` (0,95h) | 2 | 13,5 | 15,0 (15/12 11:00) | Tốt |\n| Lâm Đồng – Đà Lạt (Phường 6) | Miền Trung – TN | `live` (0,95h) | 2 | 12,0 | 13,0 (15/12 11:00) | Tốt |\n| Hà Nội – CV Nhân Chính | Miền Bắc | `live` (0,94h) | 2 | 2,5 | 2,0 (15/12 11:00) | Tốt |\n| Tây Ninh – Trần Hưng Đạo | Miền Nam | `live` (0,11h) | 2 | 69,0* | 69,0* (15/12 11:00) | *Lỗi cảm biến (hằng số)* |\n| Phú Thọ – TP Việt Trì | Miền Bắc | `delayed` (4,94h) | 2 | 63,0 | 60,0 (15/12 07:00) | Không tính hiện trạng |\n| Hà Nội – Chi cục BVMT | Miền Bắc | `delayed` (21,94h) | 1 | 67,0 | 67,0 (14/12 14:00) | Không tính hiện trạng |\n| Hà Nội – UBND P. Minh Khai | Miền Bắc | `delayed` (21,94h) | 1 | 37,0 | 37,0 (14/12 14:00) | Không tính hiện trạng |\n| Huế – 83 Hùng Vương | Miền Trung – TN | `delayed` (4,95h) | 2 | 36,5 | 33,0 (15/12 07:00) | Không tính hiện trạng |\n| Đà Nẵng – Trạm trung tâm (WAQI) | Miền Trung – TN | `delayed` (4,95h) | 2 | 27,5 | 45,0 (15/12 07:00) | Không tính hiện trạng |\n| Quảng Ninh – TT VHTT Cẩm Phả | Miền Bắc | `delayed` (4,94h) | 2 | 40,0 | 30,0 (15/12 07:00) | Không tính hiện trạng |\n| Quảng Ninh – K11 Minh Thành | Miền Bắc | `delayed` (4,94h) | 2 | 38,0 | 21,0 (15/12 07:00) | Không tính hiện trạng |\n| Hà Tĩnh – Trạm Kỳ Phương | Miền Trung – TN | `delayed` (4,95h) | 2 | 21,5 | 16,0 (15/12 07:00) | Không tính hiện trạng |\n| Hà Nội – Trạm trung tâm (WAQI) | Miền Bắc | `delayed` (4,94h) | 1 | 5,0 | 5,0 (14/12 12:00) | Không tính hiện trạng |\n\n## 3. Điểm nóng & diễn biến\nDựa trên biểu đồ xếp hạng trạm (`station_ranking.png`) và bản đồ nhiệt theo ngày (`daily_aqi_all_stations.png`) giai đoạn 08/12–15/12:\n1. **Hà Nội – Trường Quốc tế LHQ (UNIS):** Là điểm nóng nghiêm trọng nhất và duy nhất có thanh màu cam (AQI trung bình 7 ngày = **138,4**; trung vị **134,2**; P95 = **170,8**; thấp nhất đã là **102,0**). Trạm có 3 ngày vượt ngưỡng 150 (cao nhất ngày 13/12 đạt trung bình **171,2**, đỉnh giờ **180,0** lúc 19:00; ngày 09/12 đạt **155,7**). Biên độ ngày rất lớn (**78,0**): trung bình ban đêm (19h–6h) lên tới **161,6**, cao hơn hẳn ban ngày (7h–18h) là **117,1**.\n2. **Chênh lệch nội đô Hà Nội và Quảng Ninh:** Tại Hà Nội, độ chênh lệch PM2.5 trung bình giữa trạm cao nhất (UNIS: **135,0**) và thấp nhất (WAQI: **11,2**; CV Nhân Chính: **15,1**) lên tới **123,8** đơn vị AQI. Hai trạm Bắc Từ Liêm (TB **76,0**, đỉnh **119,0** ngày 08/12) và Chi cục BVMT (TB **72,8**, đỉnh **101,0** ngày 13/12) nằm ở nhóm Trung bình trước khi ngừng cập nhật từ 14:00 ngày 14/12. Tại Quảng Ninh, chênh lệch giữa K11 Minh Thành (PM2.5 TB **52,5**, đỉnh **158,0** lúc 21:00 ngày 13/12) và Cẩm Phả (**26,4**) là **26,1**.\n3. **Các điểm nóng ngắn hạn ở Đồng bằng & Trung du Bắc Bộ:**\n   - **Phú Thọ – TP Việt Trì** (đứng thứ 2 toàn mạng lưới): AQI TB **89,6**, P95 = **165,5**, đỉnh **178,0** lúc 23:00 ngày 08/12 (những ngày 08–09/12 đều > 133), sau đó giảm mạnh với tốc độ **-10,34 AQI/ngày**.\n   - **Hà Nam – CV Nam Cao (Phủ Lý):** AQI TB **81,6**, P95 = **138,7**, đỉnh **151,0** lúc 09:00 ngày 13/12 (trung bình ngày 13/12 lên **142,6**).\n   - **Thái Bình – Cầu Thái Bình:** AQI TB **71,1**, P95 = **155,6**, đỉnh **161,0** lúc 02:00 ngày 12/12 (trung bình ngày 11/12 đạt **155,5**).\n   - **Hưng Yên – 437 Nguyễn Văn Linh:** AQI TB **74,8**, P95 = **115,7**, đỉnh **120,0** lúc 02:00 ngày 12/12; 26,7% thời gian ở mức Kém.\n   - **Bắc Giang – Khu liên cơ quan tỉnh:** AQI TB **57,7**, P95 = **96,0**, đạt đỉnh **111,0** lúc 00:00 ngày 14/12.\n4. **Miền Trung & Miền Nam:** Huế (TB **60,2**, đỉnh **105,0** lúc 23:00 ngày 08/12) và Hà Tĩnh (TB **51,4**, đỉnh **97,0** lúc 23:00 ngày 09/12) có xu hướng cải thiện mạnh (-6,89 và -9,99 AQI/ngày). Tại TP.HCM, Nhà Bè ghi nhận một đỉnh đột biến vào lúc 00:00 ngày 14/12 (**125,0**), trong khi trạm TP Thủ Đức lại tăng lên mức cao nhất tuần (**74,0**) vào 11:00 ngày 15/12.\n\n## 4. Dự báo 24 giờ tới\n- **Trạng thái mô hình:** Toàn bộ **27/27 trạm** đều bị hệ thống bỏ qua bước dự báo (`forecast.skipped: "
+}
