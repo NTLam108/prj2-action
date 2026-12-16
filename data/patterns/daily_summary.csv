@@ -4,7 +4,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-10,Bình Dương – 593 ĐL Bình Dương,station,8,False,38.5,36.0,40.6,39.5,18,15,0,Tốt
 2026-12-11,Bình Dương – 593 ĐL Bình Dương,station,4,False,62.0,62.0,62.0,62.0,11,8,0,Trung bình
 2026-12-15,Bình Dương – 593 ĐL Bình Dương,station,4,False,63.1,63.0,63.3,63.3,13,10,0,Trung bình
-2026-12-16,Bình Dương – 593 ĐL Bình Dương,station,5,False,60.4,50.0,65.0,64.5,7,18,0,Trung bình
+2026-12-16,Bình Dương – 593 ĐL Bình Dương,station,8,False,55.8,47.3,65.0,64.0,7,21,0,Trung bình
+2026-12-17,Bình Dương – 593 ĐL Bình Dương,station,1,False,42.0,42.0,42.0,42.0,3,3,0,Tốt
 2026-12-08,Bắc Giang – Khu liên cơ quan tỉnh,station,8,False,61.5,55.0,69.0,67.7,13,2,0,Trung bình
 2026-12-09,Bắc Giang – Khu liên cơ quan tỉnh,station,8,False,56.7,44.0,67.0,66.3,11,2,0,Trung bình
 2026-12-10,Bắc Giang – Khu liên cơ quan tỉnh,station,8,False,38.5,23.0,54.0,52.4,1,15,0,Tốt
@@ -13,7 +14,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Bắc Giang – Khu liên cơ quan tỉnh,station,4,False,60.6,55.0,66.2,65.1,12,9,0,Trung bình
 2026-12-14,Bắc Giang – Khu liên cơ quan tỉnh,station,8,False,59.0,15.0,111.0,106.2,0,14,2,Trung bình
 2026-12-15,Bắc Giang – Khu liên cơ quan tỉnh,station,4,False,43.5,41.0,46.0,45.5,11,14,0,Tốt
-2026-12-16,Bắc Giang – Khu liên cơ quan tỉnh,station,5,False,15.7,15.0,16.0,16.0,5,19,0,Tốt
+2026-12-16,Bắc Giang – Khu liên cơ quan tỉnh,station,8,False,15.1,13.7,16.0,15.9,5,22,0,Tốt
+2026-12-17,Bắc Giang – Khu liên cơ quan tỉnh,station,1,False,11.0,11.0,11.0,11.0,4,4,0,Tốt
 2026-12-07,Huế – 83 Hùng Vương,station,2,False,25.9,25.0,26.9,26.7,23,22,0,Tốt
 2026-12-08,Huế – 83 Hùng Vương,station,7,False,58.2,28.7,105.0,83.2,23,0,1,Trung bình
 2026-12-09,Huế – 83 Hùng Vương,station,8,False,90.0,83.0,102.8,101.3,0,9,2,Trung bình
@@ -23,7 +25,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Huế – 83 Hùng Vương,station,7,False,40.8,37.0,45.0,44.8,21,7,0,Tốt
 2026-12-14,Huế – 83 Hùng Vương,station,5,False,40.4,38.9,44.0,42.4,0,15,0,Tốt
 2026-12-15,Huế – 83 Hùng Vương,station,4,False,32.7,32.4,33.0,32.9,7,10,0,Tốt
-2026-12-16,Huế – 83 Hùng Vương,station,5,False,32.8,28.0,44.0,39.2,19,7,0,Tốt
+2026-12-16,Huế – 83 Hùng Vương,station,8,False,36.2,28.0,44.0,43.3,19,7,0,Tốt
+2026-12-17,Huế – 83 Hùng Vương,station,1,False,35.0,35.0,35.0,35.0,4,4,0,Tốt
 2026-12-08,Hà Nam – CV Nam Cao (Phủ Lý),station,8,False,65.6,52.0,76.0,75.9,13,2,0,Trung bình
 2026-12-09,Hà Nam – CV Nam Cao (Phủ Lý),station,8,False,80.9,75.0,88.0,86.5,11,2,0,Trung bình
 2026-12-10,Hà Nam – CV Nam Cao (Phủ Lý),station,8,False,59.8,57.0,66.8,64.8,17,1,0,Trung bình
@@ -32,7 +35,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Hà Nam – CV Nam Cao (Phủ Lý),station,4,False,142.6,134.2,151.0,149.3,9,12,4,Kém (nhóm nhạy cảm)
 2026-12-14,Hà Nam – CV Nam Cao (Phủ Lý),station,8,False,58.4,51.0,67.0,66.2,0,14,0,Trung bình
 2026-12-15,Hà Nam – CV Nam Cao (Phủ Lý),station,4,False,56.3,55.6,57.0,56.9,11,14,0,Trung bình
-2026-12-16,Hà Nam – CV Nam Cao (Phủ Lý),station,5,False,44.7,37.0,48.0,47.6,7,19,0,Tốt
+2026-12-16,Hà Nam – CV Nam Cao (Phủ Lý),station,8,False,39.9,29.3,48.0,47.4,7,22,0,Tốt
+2026-12-17,Hà Nam – CV Nam Cao (Phủ Lý),station,1,False,14.0,14.0,14.0,14.0,4,4,0,Tốt
 2026-12-08,Hà Nội – CV Nhân Chính (Khuất Duy Tiến),station,8,False,45.6,4.0,89.0,83.6,2,13,0,Tốt
 2026-12-09,Hà Nội – CV Nhân Chính (Khuất Duy Tiến),station,8,False,88.8,84.6,93.0,91.0,11,14,0,Trung bình
 2026-12-10,Hà Nội – CV Nhân Chính (Khuất Duy Tiến),station,8,False,26.8,4.7,54.0,51.5,1,18,0,Tốt
@@ -41,7 +45,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Hà Nội – CV Nhân Chính (Khuất Duy Tiến),station,4,False,2.1,2.0,2.2,2.2,12,9,0,Tốt
 2026-12-14,Hà Nội – CV Nhân Chính (Khuất Duy Tiến),station,8,False,3.0,2.9,3.0,3.0,0,17,0,Tốt
 2026-12-15,Hà Nội – CV Nhân Chính (Khuất Duy Tiến),station,4,False,2.0,2.0,2.0,2.0,11,11,0,Tốt
-2026-12-16,Hà Nội – CV Nhân Chính (Khuất Duy Tiến),station,5,False,2.0,2.0,2.0,2.0,7,7,0,Tốt
+2026-12-16,Hà Nội – CV Nhân Chính (Khuất Duy Tiến),station,8,False,2.2,2.0,2.7,2.5,22,7,0,Tốt
+2026-12-17,Hà Nội – CV Nhân Chính (Khuất Duy Tiến),station,1,False,4.0,4.0,4.0,4.0,4,4,0,Tốt
 2026-12-07,Hà Nội – Chi cục BVMT,station,2,False,95.1,94.2,96.0,95.8,22,23,0,Trung bình
 2026-12-08,Hà Nội – Chi cục BVMT,station,10,False,83.2,76.0,92.4,90.7,0,9,0,Trung bình
 2026-12-09,Hà Nội – Chi cục BVMT,station,4,False,76.9,75.9,78.0,77.8,9,12,0,Trung bình
@@ -61,10 +66,12 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Hà Nội – Trường Quốc tế LHQ (UNIS),station,8,False,171.2,166.2,180.0,176.8,19,22,8,Xấu
 2026-12-14,Hà Nội – Trường Quốc tế LHQ (UNIS),station,4,False,104.1,102.0,106.2,105.8,15,12,4,Kém (nhóm nhạy cảm)
 2026-12-15,Hà Nội – Trường Quốc tế LHQ (UNIS),station,4,False,129.4,125.9,133.0,132.3,10,13,4,Kém (nhóm nhạy cảm)
-2026-12-16,Hà Nội – Trường Quốc tế LHQ (UNIS),station,5,False,73.7,53.0,83.0,81.9,7,18,0,Trung bình
+2026-12-16,Hà Nội – Trường Quốc tế LHQ (UNIS),station,8,False,63.6,43.7,83.0,81.1,7,21,0,Trung bình
+2026-12-17,Hà Nội – Trường Quốc tế LHQ (UNIS),station,1,False,22.0,22.0,22.0,22.0,4,4,0,Tốt
 2026-12-12,Hà Nội – Trạm trung tâm (WAQI),station,4,False,9.8,9.7,10.0,10.0,12,15,0,Tốt
 2026-12-14,Hà Nội – Trạm trung tâm (WAQI),station,4,False,5.3,5.0,5.6,5.5,15,12,0,Tốt
-2026-12-16,Hà Nội – Trạm trung tâm (WAQI),station,5,False,13.9,13.0,16.0,15.1,19,7,0,Tốt
+2026-12-16,Hà Nội – Trạm trung tâm (WAQI),station,8,False,14.4,13.0,16.0,15.8,19,7,0,Tốt
+2026-12-17,Hà Nội – Trạm trung tâm (WAQI),station,1,False,13.0,13.0,13.0,13.0,4,4,0,Tốt
 2026-12-07,Hà Nội – UBND P. Minh Khai (Bắc Từ Liêm),station,2,False,162.4,159.7,165.0,164.5,22,23,2,Xấu
 2026-12-08,Hà Nội – UBND P. Minh Khai (Bắc Từ Liêm),station,10,False,121.6,107.0,154.5,149.7,0,9,10,Kém (nhóm nhạy cảm)
 2026-12-09,Hà Nội – UBND P. Minh Khai (Bắc Từ Liêm),station,4,False,108.5,103.0,114.0,112.9,9,12,4,Kém (nhóm nhạy cảm)
@@ -83,7 +90,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Hà Tĩnh – Trạm Kỳ Phương,station,7,False,49.7,37.6,61.0,59.9,9,23,0,Tốt
 2026-12-14,Hà Tĩnh – Trạm Kỳ Phương,station,5,False,28.2,25.1,36.9,32.9,0,17,0,Tốt
 2026-12-15,Hà Tĩnh – Trạm Kỳ Phương,station,4,False,15.6,15.1,16.0,15.9,7,10,0,Tốt
-2026-12-16,Hà Tĩnh – Trạm Kỳ Phương,station,5,False,9.3,9.0,10.0,9.7,19,7,0,Tốt
+2026-12-16,Hà Tĩnh – Trạm Kỳ Phương,station,8,False,9.4,9.0,10.0,9.8,19,7,0,Tốt
+2026-12-17,Hà Tĩnh – Trạm Kỳ Phương,station,1,False,8.0,8.0,8.0,8.0,4,4,0,Tốt
 2026-12-08,Hưng Yên – 437 Nguyễn Văn Linh,station,8,False,67.8,54.0,80.0,79.1,12,1,0,Trung bình
 2026-12-09,Hưng Yên – 437 Nguyễn Văn Linh,station,8,False,75.4,64.0,87.0,85.1,10,1,0,Trung bình
 2026-12-10,Hưng Yên – 437 Nguyễn Văn Linh,station,8,False,54.4,47.0,64.3,62.6,17,1,0,Trung bình
@@ -92,7 +100,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Hưng Yên – 437 Nguyễn Văn Linh,station,4,False,111.3,102.6,120.0,118.3,9,12,4,Kém (nhóm nhạy cảm)
 2026-12-14,Hưng Yên – 437 Nguyễn Văn Linh,station,8,False,47.4,33.0,59.0,59.0,14,0,0,Tốt
 2026-12-15,Hưng Yên – 437 Nguyễn Văn Linh,station,4,False,58.3,57.6,59.0,58.9,11,14,0,Trung bình
-2026-12-16,Hưng Yên – 437 Nguyễn Văn Linh,station,5,False,45.2,34.0,50.0,49.5,7,19,0,Tốt
+2026-12-16,Hưng Yên – 437 Nguyễn Văn Linh,station,8,False,39.5,28.0,50.0,49.1,7,22,0,Tốt
+2026-12-17,Hưng Yên – 437 Nguyễn Văn Linh,station,1,False,16.0,16.0,16.0,16.0,4,4,0,Tốt
 2026-12-08,Long An – UBND TP Tân An,station,8,False,27.2,22.8,32.0,31.5,1,16,0,Tốt
 2026-12-09,Long An – UBND TP Tân An,station,8,False,25.6,19.0,32.0,31.1,11,1,0,Tốt
 2026-12-10,Long An – UBND TP Tân An,station,8,False,25.0,15.0,34.0,33.5,15,1,0,Tốt
@@ -101,7 +110,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Long An – UBND TP Tân An,station,4,False,72.2,64.4,80.0,78.4,9,12,0,Trung bình
 2026-12-14,Long An – UBND TP Tân An,station,8,False,21.4,2.0,37.1,37.1,17,0,0,Tốt
 2026-12-15,Long An – UBND TP Tân An,station,4,False,37.2,36.5,38.0,37.9,11,14,0,Tốt
-2026-12-16,Long An – UBND TP Tân An,station,5,False,30.4,28.0,36.0,33.6,19,7,0,Tốt
+2026-12-16,Long An – UBND TP Tân An,station,8,False,32.2,28.0,36.0,35.7,19,7,0,Tốt
+2026-12-17,Long An – UBND TP Tân An,station,1,False,32.0,32.0,32.0,32.0,4,4,0,Tốt
 2026-12-08,Lâm Đồng – Đà Lạt (Phường 6),station,8,False,17.1,9.1,27.0,25.9,2,16,0,Tốt
 2026-12-09,Lâm Đồng – Đà Lạt (Phường 6),station,8,False,11.6,6.0,16.0,15.8,11,2,0,Tốt
 2026-12-10,Lâm Đồng – Đà Lạt (Phường 6),station,8,False,11.7,11.0,12.6,12.5,17,1,0,Tốt
@@ -110,7 +120,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Lâm Đồng – Đà Lạt (Phường 6),station,4,False,17.5,17.0,18.0,17.9,9,12,0,Tốt
 2026-12-14,Lâm Đồng – Đà Lạt (Phường 6),station,8,False,12.0,11.0,13.0,12.9,0,14,0,Tốt
 2026-12-15,Lâm Đồng – Đà Lạt (Phường 6),station,4,False,12.9,12.7,13.0,13.0,11,14,0,Tốt
-2026-12-16,Lâm Đồng – Đà Lạt (Phường 6),station,5,False,12.5,11.0,16.0,14.5,19,7,0,Tốt
+2026-12-16,Lâm Đồng – Đà Lạt (Phường 6),station,8,False,14.2,11.0,17.7,17.3,22,7,0,Tốt
+2026-12-17,Lâm Đồng – Đà Lạt (Phường 6),station,1,False,21.0,21.0,21.0,21.0,4,4,0,Tốt
 2026-12-07,Phú Thọ – TP Việt Trì,station,2,False,163.4,161.8,165.0,164.7,22,23,2,Xấu
 2026-12-08,Phú Thọ – TP Việt Trì,station,7,False,142.4,117.0,178.0,166.4,23,13,7,Kém (nhóm nhạy cảm)
 2026-12-09,Phú Thọ – TP Việt Trì,station,8,False,133.6,96.0,172.3,168.3,0,23,7,Kém (nhóm nhạy cảm)
@@ -120,7 +131,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Phú Thọ – TP Việt Trì,station,8,False,59.6,53.0,65.2,65.1,22,4,0,Trung bình
 2026-12-14,Phú Thọ – TP Việt Trì,station,4,False,65.5,64.9,66.0,65.9,14,17,0,Trung bình
 2026-12-15,Phú Thọ – TP Việt Trì,station,4,False,58.4,56.9,60.0,59.7,7,10,0,Trung bình
-2026-12-16,Phú Thọ – TP Việt Trì,station,5,False,59.1,36.0,115.0,90.7,19,6,1,Trung bình
+2026-12-16,Phú Thọ – TP Việt Trì,station,8,False,72.5,36.0,115.0,107.9,19,6,2,Trung bình
+2026-12-17,Phú Thọ – TP Việt Trì,station,1,False,24.0,24.0,24.0,24.0,4,4,0,Tốt
 2026-12-08,Quảng Nam – Đường Hùng Vương,station,8,False,43.6,26.0,58.0,57.5,13,2,0,Tốt
 2026-12-09,Quảng Nam – Đường Hùng Vương,station,8,False,60.6,48.0,74.0,71.6,11,2,0,Trung bình
 2026-12-10,Quảng Nam – Đường Hùng Vương,station,8,False,31.9,27.0,36.0,35.9,14,1,0,Tốt
@@ -129,7 +141,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Quảng Nam – Đường Hùng Vương,station,4,False,24.3,23.0,25.6,25.3,12,9,0,Tốt
 2026-12-14,Quảng Nam – Đường Hùng Vương,station,8,False,25.8,16.0,36.0,35.0,0,14,0,Tốt
 2026-12-15,Quảng Nam – Đường Hùng Vương,station,4,False,38.0,37.0,39.0,38.8,11,14,0,Tốt
-2026-12-16,Quảng Nam – Đường Hùng Vương,station,5,False,26.6,26.0,28.0,27.4,19,7,0,Tốt
+2026-12-16,Quảng Nam – Đường Hùng Vương,station,8,False,28.7,26.0,34.3,32.9,22,7,0,Tốt
+2026-12-17,Quảng Nam – Đường Hùng Vương,station,1,False,47.0,47.0,47.0,47.0,4,4,0,Tốt
 2026-12-08,Quảng Ngãi – UBND P. Nguyễn Nghiêm,station,8,False,35.4,29.0,41.0,40.6,13,2,0,Tốt
 2026-12-09,Quảng Ngãi – UBND P. Nguyễn Nghiêm,station,8,False,32.1,29.2,34.0,33.8,2,14,0,Tốt
 2026-12-10,Quảng Ngãi – UBND P. Nguyễn Nghiêm,station,8,False,27.6,19.0,35.2,34.9,18,1,0,Tốt
@@ -138,7 +151,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Quảng Ngãi – UBND P. Nguyễn Nghiêm,station,4,False,35.2,34.0,36.4,36.2,12,9,0,Tốt
 2026-12-14,Quảng Ngãi – UBND P. Nguyễn Nghiêm,station,8,False,33.7,23.0,46.0,44.8,0,14,0,Tốt
 2026-12-15,Quảng Ngãi – UBND P. Nguyễn Nghiêm,station,4,False,35.3,34.6,36.0,35.9,11,14,0,Tốt
-2026-12-16,Quảng Ngãi – UBND P. Nguyễn Nghiêm,station,5,False,28.2,27.0,31.0,29.8,19,7,0,Tốt
+2026-12-16,Quảng Ngãi – UBND P. Nguyễn Nghiêm,station,8,False,29.3,27.0,31.3,31.3,22,7,0,Tốt
+2026-12-17,Quảng Ngãi – UBND P. Nguyễn Nghiêm,station,1,False,32.0,32.0,32.0,32.0,4,4,0,Tốt
 2026-12-07,Quảng Ninh – K11 Minh Thành,station,2,False,72.4,70.8,74.0,73.7,22,23,0,Trung bình
 2026-12-08,Quảng Ninh – K11 Minh Thành,station,7,False,44.5,26.0,67.6,65.7,0,13,0,Tốt
 2026-12-09,Quảng Ninh – K11 Minh Thành,station,7,False,61.1,57.1,70.0,67.6,12,0,0,Trung bình
@@ -148,7 +162,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Quảng Ninh – K11 Minh Thành,station,7,False,98.4,44.0,158.0,154.4,21,9,3,Trung bình
 2026-12-14,Quảng Ninh – K11 Minh Thành,station,5,False,69.6,49.0,139.8,105.9,0,17,1,Trung bình
 2026-12-15,Quảng Ninh – K11 Minh Thành,station,4,False,22.6,21.0,24.2,23.9,10,7,0,Tốt
-2026-12-16,Quảng Ninh – K11 Minh Thành,station,5,False,35.9,10.0,47.0,45.8,7,19,0,Tốt
+2026-12-16,Quảng Ninh – K11 Minh Thành,station,8,False,25.9,8.7,47.0,44.8,7,22,0,Tốt
+2026-12-17,Quảng Ninh – K11 Minh Thành,station,1,False,6.0,6.0,6.0,6.0,4,4,0,Tốt
 2026-12-07,Quảng Ninh – TT VHTT Cẩm Phả,station,1,False,53.0,53.0,53.0,53.0,23,23,0,Trung bình
 2026-12-08,Quảng Ninh – TT VHTT Cẩm Phả,station,8,False,31.2,16.0,50.9,49.4,0,23,0,Tốt
 2026-12-09,Quảng Ninh – TT VHTT Cẩm Phả,station,8,False,29.9,17.1,62.0,42.7,23,0,0,Tốt
@@ -158,7 +173,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Quảng Ninh – TT VHTT Cẩm Phả,station,7,False,54.9,54.4,55.0,55.0,9,23,0,Trung bình
 2026-12-14,Quảng Ninh – TT VHTT Cẩm Phả,station,5,False,49.4,46.5,54.1,52.5,0,17,0,Tốt
 2026-12-15,Quảng Ninh – TT VHTT Cẩm Phả,station,4,False,29.4,28.8,30.0,29.9,7,10,0,Tốt
-2026-12-16,Quảng Ninh – TT VHTT Cẩm Phả,station,5,False,18.8,16.0,20.0,19.9,7,19,0,Tốt
+2026-12-16,Quảng Ninh – TT VHTT Cẩm Phả,station,8,False,19.3,16.0,22.3,20.9,22,19,0,Tốt
+2026-12-17,Quảng Ninh – TT VHTT Cẩm Phả,station,1,False,35.0,35.0,35.0,35.0,4,4,0,Tốt
 2026-12-08,TP.HCM – 20 Lý Chính Thắng (Q.3),station,8,False,32.8,29.0,41.6,39.1,16,2,0,Tốt
 2026-12-09,TP.HCM – 20 Lý Chính Thắng (Q.3),station,8,False,49.6,30.0,77.0,73.3,2,11,0,Tốt
 2026-12-10,TP.HCM – 20 Lý Chính Thắng (Q.3),station,8,False,43.2,30.0,54.8,54.4,18,1,0,Tốt
@@ -167,7 +183,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,TP.HCM – 20 Lý Chính Thắng (Q.3),station,4,False,48.9,48.0,49.8,49.6,12,9,0,Tốt
 2026-12-14,TP.HCM – 20 Lý Chính Thắng (Q.3),station,8,False,43.6,32.0,57.0,55.8,0,14,0,Tốt
 2026-12-15,TP.HCM – 20 Lý Chính Thắng (Q.3),station,4,False,42.3,40.5,44.0,43.7,11,14,0,Tốt
-2026-12-16,TP.HCM – 20 Lý Chính Thắng (Q.3),station,5,False,37.8,21.0,77.0,60.2,19,7,0,Tốt
+2026-12-16,TP.HCM – 20 Lý Chính Thắng (Q.3),station,8,False,49.4,21.0,77.0,74.1,19,7,0,Tốt
+2026-12-17,TP.HCM – 20 Lý Chính Thắng (Q.3),station,1,False,40.0,40.0,40.0,40.0,4,4,0,Tốt
 2026-12-08,TP.HCM – Lê Hữu Kiều (TP Thủ Đức),station,8,False,50.1,36.0,65.0,62.8,13,2,0,Trung bình
 2026-12-09,TP.HCM – Lê Hữu Kiều (TP Thủ Đức),station,8,False,39.5,24.0,52.0,51.2,11,2,0,Tốt
 2026-12-10,TP.HCM – Lê Hữu Kiều (TP Thủ Đức),station,8,False,44.4,37.0,52.0,51.3,18,1,0,Tốt
@@ -176,7 +193,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,TP.HCM – Lê Hữu Kiều (TP Thủ Đức),station,4,False,36.1,35.2,37.0,36.8,9,12,0,Tốt
 2026-12-14,TP.HCM – Lê Hữu Kiều (TP Thủ Đức),station,8,False,29.6,28.0,34.6,33.0,17,0,0,Tốt
 2026-12-15,TP.HCM – Lê Hữu Kiều (TP Thủ Đức),station,4,False,72.3,70.7,74.0,73.7,11,14,0,Trung bình
-2026-12-16,TP.HCM – Lê Hữu Kiều (TP Thủ Đức),station,5,False,49.9,45.0,52.0,51.8,7,19,0,Tốt
+2026-12-16,TP.HCM – Lê Hữu Kiều (TP Thủ Đức),station,8,False,49.7,45.0,52.0,51.8,7,19,0,Tốt
+2026-12-17,TP.HCM – Lê Hữu Kiều (TP Thủ Đức),station,1,False,65.0,65.0,65.0,65.0,4,4,0,Trung bình
 2026-12-08,TP.HCM – Ngô Quang Thắm (Nhà Bè),station,8,False,8.2,5.8,11.3,11.0,2,16,0,Tốt
 2026-12-09,TP.HCM – Ngô Quang Thắm (Nhà Bè),station,8,False,7.5,5.0,9.6,9.5,14,2,0,Tốt
 2026-12-10,TP.HCM – Ngô Quang Thắm (Nhà Bè),station,8,False,12.9,12.0,14.0,13.8,15,1,0,Tốt
@@ -185,7 +203,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,TP.HCM – Ngô Quang Thắm (Nhà Bè),station,4,False,22.4,11.0,33.8,31.5,12,9,0,Tốt
 2026-12-14,TP.HCM – Ngô Quang Thắm (Nhà Bè),station,8,False,62.6,12.0,125.0,119.3,0,14,4,Trung bình
 2026-12-15,TP.HCM – Ngô Quang Thắm (Nhà Bè),station,4,False,15.0,15.0,15.0,15.0,11,11,0,Tốt
-2026-12-16,TP.HCM – Ngô Quang Thắm (Nhà Bè),station,5,False,12.9,8.0,15.0,14.8,7,19,0,Tốt
+2026-12-16,TP.HCM – Ngô Quang Thắm (Nhà Bè),station,8,False,11.7,8.0,15.0,14.6,7,19,0,Tốt
+2026-12-17,TP.HCM – Ngô Quang Thắm (Nhà Bè),station,1,False,16.0,16.0,16.0,16.0,4,4,0,Tốt
 2026-12-08,Thái Bình – Cầu Thái Bình,station,8,False,31.2,15.0,44.0,43.7,13,2,0,Tốt
 2026-12-09,Thái Bình – Cầu Thái Bình,station,8,False,46.8,39.0,53.0,52.7,11,2,0,Tốt
 2026-12-10,Thái Bình – Cầu Thái Bình,station,8,False,70.4,47.0,95.8,93.1,18,1,0,Trung bình
@@ -194,7 +213,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Thái Bình – Cầu Thái Bình,station,4,False,112.9,102.8,123.0,121.0,9,12,4,Kém (nhóm nhạy cảm)
 2026-12-14,Thái Bình – Cầu Thái Bình,station,8,False,30.8,22.0,39.0,38.5,17,0,0,Tốt
 2026-12-15,Thái Bình – Cầu Thái Bình,station,4,False,51.5,51.0,51.9,51.8,14,11,0,Trung bình
-2026-12-16,Thái Bình – Cầu Thái Bình,station,5,False,55.5,52.0,57.0,56.8,7,19,0,Trung bình
+2026-12-16,Thái Bình – Cầu Thái Bình,station,8,False,51.9,42.7,57.0,56.7,7,22,0,Trung bình
+2026-12-17,Thái Bình – Cầu Thái Bình,station,1,False,24.0,24.0,24.0,24.0,4,4,0,Tốt
 2026-12-08,Tây Ninh – Trần Hưng Đạo,station,8,False,69.0,69.0,69.0,69.0,2,2,0,Trung bình
 2026-12-09,Tây Ninh – Trần Hưng Đạo,station,8,False,69.0,69.0,69.0,69.0,2,2,0,Trung bình
 2026-12-10,Tây Ninh – Trần Hưng Đạo,station,8,False,69.0,69.0,69.0,69.0,1,1,0,Trung bình
@@ -203,7 +223,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Tây Ninh – Trần Hưng Đạo,station,4,False,69.0,69.0,69.0,69.0,9,9,0,Trung bình
 2026-12-14,Tây Ninh – Trần Hưng Đạo,station,8,False,69.0,69.0,69.0,69.0,0,0,0,Trung bình
 2026-12-15,Tây Ninh – Trần Hưng Đạo,station,4,False,69.0,69.0,69.0,69.0,11,11,0,Trung bình
-2026-12-16,Tây Ninh – Trần Hưng Đạo,station,5,False,69.0,69.0,69.0,69.0,7,7,0,Trung bình
+2026-12-16,Tây Ninh – Trần Hưng Đạo,station,8,False,69.0,69.0,69.0,69.0,7,7,0,Trung bình
+2026-12-17,Tây Ninh – Trần Hưng Đạo,station,1,False,69.0,69.0,69.0,69.0,4,4,0,Trung bình
 2026-12-08,Vũng Tàu – Huyền Trân Công Chúa,station,8,False,20.7,13.0,28.0,27.2,13,2,0,Tốt
 2026-12-09,Vũng Tàu – Huyền Trân Công Chúa,station,8,False,16.6,13.0,19.2,19.2,14,2,0,Tốt
 2026-12-10,Vũng Tàu – Huyền Trân Công Chúa,station,8,False,22.4,20.0,24.8,24.6,18,1,0,Tốt
@@ -212,7 +233,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Vũng Tàu – Huyền Trân Công Chúa,station,4,False,26.9,25.8,28.0,27.8,9,12,0,Tốt
 2026-12-14,Vũng Tàu – Huyền Trân Công Chúa,station,8,False,21.6,17.0,25.6,25.4,17,0,0,Tốt
 2026-12-15,Vũng Tàu – Huyền Trân Công Chúa,station,4,False,28.9,28.9,29.0,29.0,11,14,0,Tốt
-2026-12-16,Vũng Tàu – Huyền Trân Công Chúa,station,5,False,27.4,26.0,28.0,27.9,7,19,0,Tốt
+2026-12-16,Vũng Tàu – Huyền Trân Công Chúa,station,8,False,27.2,26.0,28.0,27.9,7,19,0,Tốt
+2026-12-17,Vũng Tàu – Huyền Trân Công Chúa,station,1,False,30.0,30.0,30.0,30.0,4,4,0,Tốt
 2026-12-08,Đà Nẵng – Trạm trung tâm (WAQI),station,9,False,34.7,18.0,54.0,51.6,13,1,0,Tốt
 2026-12-09,Đà Nẵng – Trạm trung tâm (WAQI),station,8,False,41.6,20.0,60.0,57.8,10,23,0,Tốt
 2026-12-10,Đà Nẵng – Trạm trung tâm (WAQI),station,7,False,26.8,20.8,31.0,30.9,13,0,0,Tốt
@@ -221,7 +243,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Đà Nẵng – Trạm trung tâm (WAQI),station,7,False,44.7,36.5,51.0,50.5,9,23,0,Tốt
 2026-12-14,Đà Nẵng – Trạm trung tâm (WAQI),station,5,False,17.4,10.0,34.7,27.3,0,14,0,Tốt
 2026-12-15,Đà Nẵng – Trạm trung tâm (WAQI),station,4,False,44.6,44.2,45.0,44.9,7,10,0,Tốt
-2026-12-16,Đà Nẵng – Trạm trung tâm (WAQI),station,5,False,36.3,30.0,39.0,38.7,7,19,0,Tốt
+2026-12-16,Đà Nẵng – Trạm trung tâm (WAQI),station,8,False,32.9,26.0,39.0,38.5,7,22,0,Tốt
+2026-12-17,Đà Nẵng – Trạm trung tâm (WAQI),station,1,False,18.0,18.0,18.0,18.0,4,4,0,Tốt
 2026-12-08,Đà Nẵng – ĐH Sư phạm,station,8,False,55.6,47.0,62.5,62.4,16,2,0,Trung bình
 2026-12-09,Đà Nẵng – ĐH Sư phạm,station,8,False,70.8,64.0,81.0,78.1,11,2,0,Trung bình
 2026-12-10,Đà Nẵng – ĐH Sư phạm,station,8,False,29.9,23.0,36.0,35.7,15,1,0,Tốt
@@ -230,7 +253,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Đà Nẵng – ĐH Sư phạm,station,4,False,42.8,42.0,43.6,43.4,12,9,0,Tốt
 2026-12-14,Đà Nẵng – ĐH Sư phạm,station,8,False,32.2,16.0,50.0,48.3,0,14,0,Tốt
 2026-12-15,Đà Nẵng – ĐH Sư phạm,station,4,False,43.5,42.0,45.0,44.7,11,14,0,Tốt
-2026-12-16,Đà Nẵng – ĐH Sư phạm,station,5,False,29.2,25.0,39.0,34.8,19,7,0,Tốt
+2026-12-16,Đà Nẵng – ĐH Sư phạm,station,8,False,32.6,25.0,39.0,38.8,19,7,0,Tốt
+2026-12-17,Đà Nẵng – ĐH Sư phạm,station,1,False,36.0,36.0,36.0,36.0,4,4,0,Tốt
 2026-12-07,Toàn mạng lưới,national,2,False,109.3,104.0,114.5,113.5,22,23,2,Kém (nhóm nhạy cảm)
 2026-12-08,Toàn mạng lưới,national,18,True,75.1,38.5,116.5,110.4,11,2,7,Trung bình
 2026-12-09,Toàn mạng lưới,national,13,True,64.9,45.8,88.8,86.7,0,4,0,Trung bình
@@ -240,7 +264,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Toàn mạng lưới,national,15,True,80.2,53.0,111.7,111.0,6,4,5,Trung bình
 2026-12-14,Toàn mạng lưới,national,13,True,47.2,34.4,64.6,63.6,11,16,0,Tốt
 2026-12-15,Toàn mạng lưới,national,11,False,40.8,33.8,49.7,47.7,10,9,0,Tốt
-2026-12-16,Toàn mạng lưới,national,8,False,33.1,16.0,51.5,40.1,18,5,0,Tốt
+2026-12-16,Toàn mạng lưới,national,11,False,33.3,16.0,51.5,35.6,18,5,0,Tốt
+2026-12-17,Toàn mạng lưới,national,2,False,34.4,26.9,42.0,40.5,3,4,0,Tốt
 2026-12-07,Miền Bắc,region,2,False,124.7,116.9,132.4,130.9,22,23,2,Kém (nhóm nhạy cảm)
 2026-12-08,Miền Bắc,region,18,True,83.1,51.5,116.5,114.7,11,5,8,Trung bình
 2026-12-09,Miền Bắc,region,13,True,81.6,66.0,100.6,92.3,0,4,1,Trung bình
@@ -250,7 +275,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Miền Bắc,region,15,True,97.7,53.0,170.6,112.2,8,4,9,Trung bình
 2026-12-14,Miền Bắc,region,13,True,52.2,43.4,64.6,63.6,11,17,0,Trung bình
 2026-12-15,Miền Bắc,region,11,False,45.4,36.7,60.7,57.6,10,9,0,Tốt
-2026-12-16,Miền Bắc,region,8,False,34.5,16.0,53.0,43.7,18,5,0,Tốt
+2026-12-16,Miền Bắc,region,11,False,33.5,16.0,53.0,39.7,18,5,0,Tốt
+2026-12-17,Miền Bắc,region,1,False,16.9,16.9,16.9,16.9,4,4,0,Tốt
 2026-12-08,Miền Nam,region,9,False,33.7,30.4,36.9,36.6,13,2,0,Tốt
 2026-12-09,Miền Nam,region,9,False,34.0,19.0,37.9,37.5,11,1,0,Tốt
 2026-12-10,Miền Nam,region,8,False,36.5,31.7,40.9,40.7,18,1,0,Tốt
@@ -259,7 +285,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Miền Nam,region,4,False,45.9,45.5,46.3,46.2,12,9,0,Tốt
 2026-12-14,Miền Nam,region,8,False,41.3,33.8,49.7,48.9,0,14,0,Tốt
 2026-12-15,Miền Nam,region,5,False,49.5,43.4,63.0,56.8,10,14,0,Tốt
-2026-12-16,Miền Nam,region,6,False,42.4,39.7,50.0,46.8,18,7,0,Tốt
+2026-12-16,Miền Nam,region,9,False,42.9,39.7,50.0,45.4,18,7,0,Tốt
+2026-12-17,Miền Nam,region,2,False,42.0,42.0,42.0,42.0,3,3,0,Tốt
 2026-12-07,Miền Trung – Tây Nguyên,region,2,False,25.9,25.0,26.9,26.7,23,22,0,Tốt
 2026-12-08,Miền Trung – Tây Nguyên,region,11,False,43.7,28.7,72.7,51.4,23,0,0,Tốt
 2026-12-09,Miền Trung – Tây Nguyên,region,13,True,59.3,39.4,87.5,77.5,9,3,0,Trung bình
@@ -269,7 +296,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Miền Trung – Tây Nguyên,region,9,False,38.6,37.0,41.3,40.6,21,7,0,Tốt
 2026-12-14,Miền Trung – Tây Nguyên,region,10,False,29.7,18.7,40.0,39.7,12,16,0,Tốt
 2026-12-15,Miền Trung – Tây Nguyên,region,8,False,31.7,30.6,33.2,32.9,11,10,0,Tốt
-2026-12-16,Miền Trung – Tây Nguyên,region,5,False,25.0,23.6,28.3,26.9,19,7,0,Tốt
+2026-12-16,Miền Trung – Tây Nguyên,region,8,False,26.2,23.6,28.3,28.3,19,7,0,Tốt
+2026-12-17,Miền Trung – Tây Nguyên,region,1,False,28.1,28.1,28.1,28.1,4,4,0,Tốt
 2026-12-08,Bà Rịa – Vũng Tàu,province,8,False,20.7,13.0,28.0,27.2,13,2,0,Tốt
 2026-12-09,Bà Rịa – Vũng Tàu,province,8,False,16.6,13.0,19.2,19.2,14,2,0,Tốt
 2026-12-10,Bà Rịa – Vũng Tàu,province,8,False,22.4,20.0,24.8,24.6,18,1,0,Tốt
@@ -278,13 +306,15 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Bà Rịa – Vũng Tàu,province,4,False,26.9,25.8,28.0,27.8,9,12,0,Tốt
 2026-12-14,Bà Rịa – Vũng Tàu,province,8,False,21.6,17.0,25.6,25.4,17,0,0,Tốt
 2026-12-15,Bà Rịa – Vũng Tàu,province,4,False,28.9,28.9,29.0,29.0,11,14,0,Tốt
-2026-12-16,Bà Rịa – Vũng Tàu,province,5,False,27.4,26.0,28.0,27.9,7,19,0,Tốt
+2026-12-16,Bà Rịa – Vũng Tàu,province,8,False,27.2,26.0,28.0,27.9,7,19,0,Tốt
+2026-12-17,Bà Rịa – Vũng Tàu,province,1,False,30.0,30.0,30.0,30.0,4,4,0,Tốt
 2026-12-08,Bình Dương,province,8,False,29.2,23.0,35.0,34.5,13,2,0,Tốt
 2026-12-09,Bình Dương,province,8,False,41.1,25.0,54.0,53.2,11,2,0,Tốt
 2026-12-10,Bình Dương,province,8,False,38.5,36.0,40.6,39.5,18,15,0,Tốt
 2026-12-11,Bình Dương,province,4,False,62.0,62.0,62.0,62.0,11,8,0,Trung bình
 2026-12-15,Bình Dương,province,4,False,63.1,63.0,63.3,63.3,13,10,0,Trung bình
-2026-12-16,Bình Dương,province,5,False,60.4,50.0,65.0,64.5,7,18,0,Trung bình
+2026-12-16,Bình Dương,province,8,False,55.8,47.3,65.0,64.0,7,21,0,Trung bình
+2026-12-17,Bình Dương,province,1,False,42.0,42.0,42.0,42.0,3,3,0,Tốt
 2026-12-08,Bắc Giang,province,8,False,61.5,55.0,69.0,67.7,13,2,0,Trung bình
 2026-12-09,Bắc Giang,province,8,False,56.7,44.0,67.0,66.3,11,2,0,Trung bình
 2026-12-10,Bắc Giang,province,8,False,38.5,23.0,54.0,52.4,1,15,0,Tốt
@@ -293,7 +323,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Bắc Giang,province,4,False,60.6,55.0,66.2,65.1,12,9,0,Trung bình
 2026-12-14,Bắc Giang,province,8,False,59.0,15.0,111.0,106.2,0,14,2,Trung bình
 2026-12-15,Bắc Giang,province,4,False,43.5,41.0,46.0,45.5,11,14,0,Tốt
-2026-12-16,Bắc Giang,province,5,False,15.7,15.0,16.0,16.0,5,19,0,Tốt
+2026-12-16,Bắc Giang,province,8,False,15.1,13.7,16.0,15.9,5,22,0,Tốt
+2026-12-17,Bắc Giang,province,1,False,11.0,11.0,11.0,11.0,4,4,0,Tốt
 2026-12-08,Hà Nam,province,8,False,65.6,52.0,76.0,75.9,13,2,0,Trung bình
 2026-12-09,Hà Nam,province,8,False,80.9,75.0,88.0,86.5,11,2,0,Trung bình
 2026-12-10,Hà Nam,province,8,False,59.8,57.0,66.8,64.8,17,1,0,Trung bình
@@ -302,7 +333,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Hà Nam,province,4,False,142.6,134.2,151.0,149.3,9,12,4,Kém (nhóm nhạy cảm)
 2026-12-14,Hà Nam,province,8,False,58.4,51.0,67.0,66.2,0,14,0,Trung bình
 2026-12-15,Hà Nam,province,4,False,56.3,55.6,57.0,56.9,11,14,0,Trung bình
-2026-12-16,Hà Nam,province,5,False,44.7,37.0,48.0,47.6,7,19,0,Tốt
+2026-12-16,Hà Nam,province,8,False,39.9,29.3,48.0,47.4,7,22,0,Tốt
+2026-12-17,Hà Nam,province,1,False,14.0,14.0,14.0,14.0,4,4,0,Tốt
 2026-12-07,Hà Nội,province,2,False,139.8,138.6,141.0,140.8,22,23,2,Kém (nhóm nhạy cảm)
 2026-12-08,Hà Nội,province,17,True,88.8,10.5,136.2,124.0,0,14,8,Trung bình
 2026-12-09,Hà Nội,province,12,True,113.8,84.6,156.2,152.7,1,14,8,Kém (nhóm nhạy cảm)
@@ -312,7 +344,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Hà Nội,province,13,True,95.2,2.0,170.6,169.5,8,9,8,Trung bình
 2026-12-14,Hà Nội,province,13,True,36.3,3.0,64.6,63.6,11,0,0,Tốt
 2026-12-15,Hà Nội,province,8,False,59.1,28.0,133.0,86.3,10,14,1,Trung bình
-2026-12-16,Hà Nội,province,6,False,30.5,9.0,53.0,42.8,18,19,0,Tốt
+2026-12-16,Hà Nội,province,9,False,27.5,8.8,53.0,36.7,18,22,0,Tốt
+2026-12-17,Hà Nội,province,1,False,13.0,13.0,13.0,13.0,4,4,0,Tốt
 2026-12-08,Hà Tĩnh,province,9,False,69.0,52.0,89.0,81.7,23,1,0,Trung bình
 2026-12-09,Hà Tĩnh,province,8,False,92.0,89.3,97.0,94.2,23,0,0,Trung bình
 2026-12-10,Hà Tĩnh,province,7,False,77.6,60.6,95.1,94.0,0,16,0,Trung bình
@@ -321,7 +354,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Hà Tĩnh,province,7,False,49.7,37.6,61.0,59.9,9,23,0,Tốt
 2026-12-14,Hà Tĩnh,province,5,False,28.2,25.1,36.9,32.9,0,17,0,Tốt
 2026-12-15,Hà Tĩnh,province,4,False,15.6,15.1,16.0,15.9,7,10,0,Tốt
-2026-12-16,Hà Tĩnh,province,5,False,9.3,9.0,10.0,9.7,19,7,0,Tốt
+2026-12-16,Hà Tĩnh,province,8,False,9.4,9.0,10.0,9.8,19,7,0,Tốt
+2026-12-17,Hà Tĩnh,province,1,False,8.0,8.0,8.0,8.0,4,4,0,Tốt
 2026-12-08,Hưng Yên,province,8,False,67.8,54.0,80.0,79.1,12,1,0,Trung bình
 2026-12-09,Hưng Yên,province,8,False,75.4,64.0,87.0,85.1,10,1,0,Trung bình
 2026-12-10,Hưng Yên,province,8,False,54.4,47.0,64.3,62.6,17,1,0,Trung bình
@@ -330,7 +364,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Hưng Yên,province,4,False,111.3,102.6,120.0,118.3,9,12,4,Kém (nhóm nhạy cảm)
 2026-12-14,Hưng Yên,province,8,False,47.4,33.0,59.0,59.0,14,0,0,Tốt
 2026-12-15,Hưng Yên,province,4,False,58.3,57.6,59.0,58.9,11,14,0,Trung bình
-2026-12-16,Hưng Yên,province,5,False,45.2,34.0,50.0,49.5,7,19,0,Tốt
+2026-12-16,Hưng Yên,province,8,False,39.5,28.0,50.0,49.1,7,22,0,Tốt
+2026-12-17,Hưng Yên,province,1,False,16.0,16.0,16.0,16.0,4,4,0,Tốt
 2026-12-08,Long An,province,8,False,27.2,22.8,32.0,31.5,1,16,0,Tốt
 2026-12-09,Long An,province,8,False,25.6,19.0,32.0,31.1,11,1,0,Tốt
 2026-12-10,Long An,province,8,False,25.0,15.0,34.0,33.5,15,1,0,Tốt
@@ -339,7 +374,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Long An,province,4,False,72.2,64.4,80.0,78.4,9,12,0,Trung bình
 2026-12-14,Long An,province,8,False,21.4,2.0,37.1,37.1,17,0,0,Tốt
 2026-12-15,Long An,province,4,False,37.2,36.5,38.0,37.9,11,14,0,Tốt
-2026-12-16,Long An,province,5,False,30.4,28.0,36.0,33.6,19,7,0,Tốt
+2026-12-16,Long An,province,8,False,32.2,28.0,36.0,35.7,19,7,0,Tốt
+2026-12-17,Long An,province,1,False,32.0,32.0,32.0,32.0,4,4,0,Tốt
 2026-12-08,Lâm Đồng,province,8,False,17.1,9.1,27.0,25.9,2,16,0,Tốt
 2026-12-09,Lâm Đồng,province,8,False,11.6,6.0,16.0,15.8,11,2,0,Tốt
 2026-12-10,Lâm Đồng,province,8,False,11.7,11.0,12.6,12.5,17,1,0,Tốt
@@ -348,7 +384,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Lâm Đồng,province,4,False,17.5,17.0,18.0,17.9,9,12,0,Tốt
 2026-12-14,Lâm Đồng,province,8,False,12.0,11.0,13.0,12.9,0,14,0,Tốt
 2026-12-15,Lâm Đồng,province,4,False,12.9,12.7,13.0,13.0,11,14,0,Tốt
-2026-12-16,Lâm Đồng,province,5,False,12.5,11.0,16.0,14.5,19,7,0,Tốt
+2026-12-16,Lâm Đồng,province,8,False,14.2,11.0,17.7,17.3,22,7,0,Tốt
+2026-12-17,Lâm Đồng,province,1,False,21.0,21.0,21.0,21.0,4,4,0,Tốt
 2026-12-07,Phú Thọ,province,2,False,163.4,161.8,165.0,164.7,22,23,2,Xấu
 2026-12-08,Phú Thọ,province,7,False,142.4,117.0,178.0,166.4,23,13,7,Kém (nhóm nhạy cảm)
 2026-12-09,Phú Thọ,province,8,False,133.6,96.0,172.3,168.3,0,23,7,Kém (nhóm nhạy cảm)
@@ -358,7 +395,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Phú Thọ,province,8,False,59.6,53.0,65.2,65.1,22,4,0,Trung bình
 2026-12-14,Phú Thọ,province,4,False,65.5,64.9,66.0,65.9,14,17,0,Trung bình
 2026-12-15,Phú Thọ,province,4,False,58.4,56.9,60.0,59.7,7,10,0,Trung bình
-2026-12-16,Phú Thọ,province,5,False,59.1,36.0,115.0,90.7,19,6,1,Trung bình
+2026-12-16,Phú Thọ,province,8,False,72.5,36.0,115.0,107.9,19,6,2,Trung bình
+2026-12-17,Phú Thọ,province,1,False,24.0,24.0,24.0,24.0,4,4,0,Tốt
 2026-12-08,Quảng Nam,province,8,False,43.6,26.0,58.0,57.5,13,2,0,Tốt
 2026-12-09,Quảng Nam,province,8,False,60.6,48.0,74.0,71.6,11,2,0,Trung bình
 2026-12-10,Quảng Nam,province,8,False,31.9,27.0,36.0,35.9,14,1,0,Tốt
@@ -367,7 +405,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Quảng Nam,province,4,False,24.3,23.0,25.6,25.3,12,9,0,Tốt
 2026-12-14,Quảng Nam,province,8,False,25.8,16.0,36.0,35.0,0,14,0,Tốt
 2026-12-15,Quảng Nam,province,4,False,38.0,37.0,39.0,38.8,11,14,0,Tốt
-2026-12-16,Quảng Nam,province,5,False,26.6,26.0,28.0,27.4,19,7,0,Tốt
+2026-12-16,Quảng Nam,province,8,False,28.7,26.0,34.3,32.9,22,7,0,Tốt
+2026-12-17,Quảng Nam,province,1,False,47.0,47.0,47.0,47.0,4,4,0,Tốt
 2026-12-08,Quảng Ngãi,province,8,False,35.4,29.0,41.0,40.6,13,2,0,Tốt
 2026-12-09,Quảng Ngãi,province,8,False,32.1,29.2,34.0,33.8,2,14,0,Tốt
 2026-12-10,Quảng Ngãi,province,8,False,27.6,19.0,35.2,34.9,18,1,0,Tốt
@@ -376,7 +415,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Quảng Ngãi,province,4,False,35.2,34.0,36.4,36.2,12,9,0,Tốt
 2026-12-14,Quảng Ngãi,province,8,False,33.7,23.0,46.0,44.8,0,14,0,Tốt
 2026-12-15,Quảng Ngãi,province,4,False,35.3,34.6,36.0,35.9,11,14,0,Tốt
-2026-12-16,Quảng Ngãi,province,5,False,28.2,27.0,31.0,29.8,19,7,0,Tốt
+2026-12-16,Quảng Ngãi,province,8,False,29.3,27.0,31.3,31.3,22,7,0,Tốt
+2026-12-17,Quảng Ngãi,province,1,False,32.0,32.0,32.0,32.0,4,4,0,Tốt
 2026-12-07,Quảng Ninh,province,2,False,68.0,61.9,74.0,72.8,22,23,0,Trung bình
 2026-12-08,Quảng Ninh,province,8,False,38.0,24.5,59.2,57.4,0,13,0,Tốt
 2026-12-09,Quảng Ninh,province,8,False,45.6,37.1,62.0,55.2,23,0,0,Tốt
@@ -386,7 +426,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Quảng Ninh,province,7,False,76.6,49.5,106.5,104.6,21,9,3,Trung bình
 2026-12-14,Quảng Ninh,province,5,False,59.5,47.7,97.0,79.2,0,17,0,Trung bình
 2026-12-15,Quảng Ninh,province,4,False,26.0,25.5,26.5,26.4,10,7,0,Tốt
-2026-12-16,Quảng Ninh,province,5,False,27.4,13.0,33.5,32.8,7,19,0,Tốt
+2026-12-16,Quảng Ninh,province,8,False,22.6,13.0,33.5,32.3,7,19,0,Tốt
+2026-12-17,Quảng Ninh,province,1,False,20.5,20.5,20.5,20.5,4,4,0,Tốt
 2026-12-08,TP. Hồ Chí Minh,province,8,False,30.4,25.4,34.3,34.2,16,2,0,Tốt
 2026-12-09,TP. Hồ Chí Minh,province,8,False,32.2,29.5,35.3,34.9,2,14,0,Tốt
 2026-12-10,TP. Hồ Chí Minh,province,8,False,33.5,26.3,40.1,39.7,18,1,0,Tốt
@@ -395,7 +436,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,TP. Hồ Chí Minh,province,4,False,35.8,32.0,39.6,38.8,12,9,0,Tốt
 2026-12-14,TP. Hồ Chí Minh,province,8,False,45.3,24.0,70.0,67.7,0,14,0,Tốt
 2026-12-15,TP. Hồ Chí Minh,province,4,False,43.2,42.1,44.3,44.1,11,14,0,Tốt
-2026-12-16,TP. Hồ Chí Minh,province,5,False,33.5,29.3,43.3,39.1,19,7,0,Tốt
+2026-12-16,TP. Hồ Chí Minh,province,8,False,37.0,29.3,43.3,43.1,19,7,0,Tốt
+2026-12-17,TP. Hồ Chí Minh,province,1,False,40.3,40.3,40.3,40.3,4,4,0,Tốt
 2026-12-08,Thái Bình,province,8,False,31.2,15.0,44.0,43.7,13,2,0,Tốt
 2026-12-09,Thái Bình,province,8,False,46.8,39.0,53.0,52.7,11,2,0,Tốt
 2026-12-10,Thái Bình,province,8,False,70.4,47.0,95.8,93.1,18,1,0,Trung bình
@@ -404,7 +446,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Thái Bình,province,4,False,112.9,102.8,123.0,121.0,9,12,4,Kém (nhóm nhạy cảm)
 2026-12-14,Thái Bình,province,8,False,30.8,22.0,39.0,38.5,17,0,0,Tốt
 2026-12-15,Thái Bình,province,4,False,51.5,51.0,51.9,51.8,14,11,0,Trung bình
-2026-12-16,Thái Bình,province,5,False,55.5,52.0,57.0,56.8,7,19,0,Trung bình
+2026-12-16,Thái Bình,province,8,False,51.9,42.7,57.0,56.7,7,22,0,Trung bình
+2026-12-17,Thái Bình,province,1,False,24.0,24.0,24.0,24.0,4,4,0,Tốt
 2026-12-07,Thừa Thiên Huế,province,2,False,25.9,25.0,26.9,26.7,23,22,0,Tốt
 2026-12-08,Thừa Thiên Huế,province,7,False,58.2,28.7,105.0,83.2,23,0,1,Trung bình
 2026-12-09,Thừa Thiên Huế,province,8,False,90.0,83.0,102.8,101.3,0,9,2,Trung bình
@@ -414,7 +457,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Thừa Thiên Huế,province,7,False,40.8,37.0,45.0,44.8,21,7,0,Tốt
 2026-12-14,Thừa Thiên Huế,province,5,False,40.4,38.9,44.0,42.4,0,15,0,Tốt
 2026-12-15,Thừa Thiên Huế,province,4,False,32.7,32.4,33.0,32.9,7,10,0,Tốt
-2026-12-16,Thừa Thiên Huế,province,5,False,32.8,28.0,44.0,39.2,19,7,0,Tốt
+2026-12-16,Thừa Thiên Huế,province,8,False,36.2,28.0,44.0,43.3,19,7,0,Tốt
+2026-12-17,Thừa Thiên Huế,province,1,False,35.0,35.0,35.0,35.0,4,4,0,Tốt
 2026-12-08,Tây Ninh,province,8,False,69.0,69.0,69.0,69.0,2,2,0,Trung bình
 2026-12-09,Tây Ninh,province,8,False,69.0,69.0,69.0,69.0,2,2,0,Trung bình
 2026-12-10,Tây Ninh,province,8,False,69.0,69.0,69.0,69.0,1,1,0,Trung bình
@@ -423,7 +467,8 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Tây Ninh,province,4,False,69.0,69.0,69.0,69.0,9,9,0,Trung bình
 2026-12-14,Tây Ninh,province,8,False,69.0,69.0,69.0,69.0,0,0,0,Trung bình
 2026-12-15,Tây Ninh,province,4,False,69.0,69.0,69.0,69.0,11,11,0,Trung bình
-2026-12-16,Tây Ninh,province,5,False,69.0,69.0,69.0,69.0,7,7,0,Trung bình
+2026-12-16,Tây Ninh,province,8,False,69.0,69.0,69.0,69.0,7,7,0,Trung bình
+2026-12-17,Tây Ninh,province,1,False,69.0,69.0,69.0,69.0,4,4,0,Trung bình
 2026-12-08,Đà Nẵng,province,10,False,42.5,18.0,58.0,56.7,13,1,0,Tốt
 2026-12-09,Đà Nẵng,province,12,True,54.6,20.0,69.7,68.9,5,23,0,Trung bình
 2026-12-10,Đà Nẵng,province,11,False,28.7,20.8,35.2,34.8,17,0,0,Tốt
@@ -432,4 +477,5 @@ date,name,area_type,n_hours,complete,mean,min,max,p90,peak_hour,low_hour,hours_g
 2026-12-13,Đà Nẵng,province,7,False,42.8,36.5,46.5,46.4,9,23,0,Tốt
 2026-12-14,Đà Nẵng,province,8,False,30.0,13.0,47.6,45.9,1,14,0,Tốt
 2026-12-15,Đà Nẵng,province,8,False,44.1,42.0,45.0,45.0,7,14,0,Tốt
-2026-12-16,Đà Nẵng,province,5,False,32.8,32.0,34.5,33.8,19,7,0,Tốt
+2026-12-16,Đà Nẵng,province,8,False,32.8,32.0,34.5,33.9,19,7,0,Tốt
+2026-12-17,Đà Nẵng,province,1,False,27.0,27.0,27.0,27.0,4,4,0,Tốt
