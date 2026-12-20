@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-20T14:55:50+07:00",
+ "generated_at": "2026-12-20T21:22:28+07:00",
  "window_days": 28,
  "data_range": [
   "2026-12-07 22:00:00",
-  "2026-12-20 14:43:12"
+  "2026-12-20 21:10:23"
  ],
  "status": "ok",
  "days_available": 11,
@@ -11,9 +11,9 @@
  "areas": {
   "Toàn mạng lưới": {
    "days_covered": 11,
-   "n_hours": 206,
+   "n_hours": 211,
    "status": "ok",
-   "mean": 49.0,
+   "mean": 49.1,
    "level_of_mean": "Tốt",
    "profile_mean": [
     62.2,
@@ -31,13 +31,13 @@
     51.9,
     42.8,
     40.9,
-    42.8,
-    45.9,
-    47.8,
+    42.0,
+    45.0,
+    47.0,
     50.4,
     58.5,
-    53.3,
-    57.5,
+    61.0,
+    54.9,
     54.9,
     56.1
    ],
@@ -57,13 +57,13 @@
     53.0,
     42.2,
     36.1,
-    46.2,
-    48.0,
-    41.2,
+    44.7,
+    46.5,
+    41.1,
     41.5,
     37.4,
-    39.3,
-    55.8,
+    47.6,
+    49.1,
     55.8,
     63.7
    ],
@@ -83,13 +83,13 @@
     69.0,
     58.3,
     50.0,
-    49.6,
+    49.4,
     52.9,
-    68.0,
+    62.3,
     76.4,
     105.0,
-    87.4,
-    77.9,
+    103.9,
+    75.7,
     78.6,
     74.5
    ],
@@ -111,10 +111,10 @@
     0.0,
     0.0,
     0.0,
-    14.3,
+    12.5,
     16.7,
     28.6,
-    20.0,
+    16.7,
     0.0,
     0.0,
     0.0
@@ -123,16 +123,16 @@
    "peak_value": 62.2,
    "peaks": [
     {
-     "hour": 23,
-     "value": 56.1,
-     "prominence": 9.8,
-     "period": "đêm khuya/rạng sáng"
+     "hour": 20,
+     "value": 61.0,
+     "prominence": 12.4,
+     "period": "chiều tối"
     },
     {
-     "hour": 20,
-     "value": 53.3,
-     "prominence": 10.6,
-     "period": "chiều tối"
+     "hour": 23,
+     "value": 56.1,
+     "prominence": 10.3,
+     "period": "đêm khuya/rạng sáng"
     },
     {
      "hour": 11,
@@ -144,32 +144,32 @@
    "cleanest_hour": 4,
    "cleanest_value": 38.9,
    "daily_amplitude": 23.3,
-   "relative_amplitude_pct": 47.6,
+   "relative_amplitude_pct": 47.5,
    "period_means": {
     "Rạng sáng (0–5h)": 46.9,
     "Sáng (6–10h)": 48.8,
-    "Trưa (11–15h)": 46.1,
-    "Chiều tối (16–20h)": 51.2,
-    "Đêm (21–23h)": 56.2
+    "Trưa (11–15h)": 45.9,
+    "Chiều tối (16–20h)": 52.4,
+    "Đêm (21–23h)": 55.3
    },
    "peak_hour_consistency_pct": 45.5,
    "risky_hours_p100_ge_25pct": [
     19
    ],
-   "cycle_24h_autocorr": 0.24,
-   "cycle_12h_autocorr": 0.04,
+   "cycle_24h_autocorr": 0.23,
+   "cycle_12h_autocorr": 0.02,
    "cycle_strength": "trung bình",
-   "dominant_period_hours": 60.6,
-   "share_of_variance_near_24h_pct": 4.1,
-   "weekend_minus_weekday": -2.2,
-   "daily_trend_aqi_per_day": -4.01,
+   "dominant_period_hours": 11.9,
+   "share_of_variance_near_24h_pct": 4.5,
+   "weekend_minus_weekday": -2.6,
+   "daily_trend_aqi_per_day": -3.73,
    "worst_day": {
     "date": "2026-12-13",
     "mean": 80.2
    },
    "best_day": {
-    "date": "2026-12-20",
-    "mean": 29.6
+    "date": "2026-12-16",
+    "mean": 30.3
    },
    "cycle_type": "Hai đỉnh: chiều tối & đêm khuya/rạng sáng",
    "type": "national",
@@ -573,13 +573,13 @@
       null,
       null,
       35.3,
+      37.2,
+      39.0,
+      40.9,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      99.5,
+      44.9,
       null,
       null
      ]
@@ -588,9 +588,9 @@
   },
   "Miền Bắc": {
    "days_covered": 11,
-   "n_hours": 203,
+   "n_hours": 208,
    "status": "ok",
-   "mean": 56.0,
+   "mean": 56.4,
    "level_of_mean": "Trung bình",
    "profile_mean": [
     73.7,
@@ -608,13 +608,13 @@
     55.5,
     48.9,
     46.7,
-    49.9,
-    55.8,
-    54.9,
+    48.4,
+    54.2,
+    54.3,
     53.3,
     60.4,
-    54.7,
-    68.5,
+    68.4,
+    68.8,
     66.4,
     67.7
    ],
@@ -634,13 +634,13 @@
     55.2,
     44.6,
     45.8,
-    54.3,
-    59.7,
-    53.2,
+    51.9,
+    59.2,
+    51.6,
     48.2,
     50.0,
-    52.8,
-    68.6,
+    54.4,
+    70.1,
     67.3,
     70.5
    ],
@@ -660,13 +660,13 @@
     86.9,
     76.1,
     67.7,
-    58.4,
-    65.1,
-    77.7,
+    58.2,
+    64.8,
+    73.7,
     78.3,
     105.0,
-    87.4,
-    96.6,
+    122.7,
+    93.5,
     106.6,
     90.3
    ],
@@ -688,11 +688,11 @@
     0.0,
     0.0,
     0.0,
-    14.3,
+    12.5,
     16.7,
     28.6,
+    33.3,
     20.0,
-    25.0,
     33.3,
     14.3
    ],
@@ -702,56 +702,62 @@
     {
      "hour": 0,
      "value": 73.7,
-     "prominence": 13.2,
+     "prominence": 13.3,
      "period": "đêm khuya/rạng sáng"
+    },
+    {
+     "hour": 21,
+     "value": 68.8,
+     "prominence": 13.7,
+     "period": "tối muộn"
     },
     {
      "hour": 11,
      "value": 54.7,
-     "prominence": 8.5,
+     "prominence": 9.0,
      "period": "trưa"
     },
     {
      "hour": 9,
      "value": 52.9,
-     "prominence": 7.8,
+     "prominence": 8.3,
      "period": "sáng"
     }
    ],
    "cleanest_hour": 6,
    "cleanest_value": 43.0,
    "daily_amplitude": 30.7,
-   "relative_amplitude_pct": 54.8,
+   "relative_amplitude_pct": 54.4,
    "period_means": {
     "Rạng sáng (0–5h)": 58.8,
     "Sáng (6–10h)": 52.1,
-    "Trưa (11–15h)": 51.1,
-    "Chiều tối (16–20h)": 55.8,
-    "Đêm (21–23h)": 67.5
+    "Trưa (11–15h)": 50.8,
+    "Chiều tối (16–20h)": 58.1,
+    "Đêm (21–23h)": 67.6
    },
    "peak_hour_consistency_pct": 45.5,
    "risky_hours_p100_ge_25pct": [
     0,
     19,
-    21,
+    20,
     22
    ],
    "cycle_24h_autocorr": 0.23,
-   "cycle_12h_autocorr": -0.01,
+   "cycle_12h_autocorr": -0.03,
    "cycle_strength": "trung bình",
-   "dominant_period_hours": 60.6,
-   "share_of_variance_near_24h_pct": 9.6,
-   "weekend_minus_weekday": -2.6,
-   "daily_trend_aqi_per_day": -5.68,
+   "dominant_period_hours": 62.0,
+   "share_of_variance_near_24h_pct": 10.5,
+   "weekend_minus_weekday": -2.4,
+   "daily_trend_aqi_per_day": -5.16,
    "worst_day": {
     "date": "2026-12-13",
     "mean": 97.7
    },
    "best_day": {
-    "date": "2026-12-20",
-    "mean": 27.1
+    "date": "2026-12-16",
+    "mean": 30.4
    },
-   "cycle_type": "Hai đỉnh: trưa & đêm khuya/rạng sáng",
+   "cycle_type": "Hai đỉnh: tối muộn & đêm khuya/rạng sáng",
    "type": "region",
    "stations": [
     "Bắc Giang – Khu liên cơ quan tỉnh",
@@ -1139,13 +1145,13 @@
       null,
       null,
       34.4,
+      39.7,
+      44.9,
+      50.1,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      137.0,
+      70.1,
       null,
       null
      ]
@@ -1154,7 +1160,7 @@
   },
   "Miền Nam": {
    "days_covered": 4,
-   "n_hours": 135,
+   "n_hours": 140,
    "status": "insufficient",
    "type": "region",
    "stations": [
@@ -1511,13 +1517,13 @@
       null,
       null,
       53.3,
+      52.6,
+      52.0,
+      51.4,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      62.0,
+      46.5,
       null,
       null
      ]
@@ -1526,9 +1532,9 @@
   },
   "Miền Trung – Tây Nguyên": {
    "days_covered": 7,
-   "n_hours": 158,
+   "n_hours": 162,
    "status": "ok",
-   "mean": 31.5,
+   "mean": 30.9,
    "level_of_mean": "Tốt",
    "profile_mean": [
     39.2,
@@ -1546,13 +1552,13 @@
     44.7,
     44.3,
     31.2,
-    35.4,
-    29.4,
-    27.1,
+    30.4,
+    26.6,
+    25.1,
     29.6,
     26.5,
     27.4,
-    22.3,
+    18.1,
     23.8,
     35.8
    ],
@@ -1572,13 +1578,13 @@
     46.4,
     47.2,
     30.4,
-    35.5,
-    29.4,
-    27.7,
+    29.9,
+    23.9,
+    25.7,
     30.2,
     26.8,
     27.4,
-    22.3,
+    18.1,
     23.8,
     26.9
    ],
@@ -1598,13 +1604,13 @@
     60.8,
     52.9,
     43.1,
-    44.3,
-    37.5,
-    31.6,
+    43.2,
+    37.2,
+    31.3,
     34.5,
     28.0,
     28.2,
-    22.3,
+    21.4,
     25.1,
     56.1
    ],
@@ -1640,34 +1646,34 @@
     {
      "hour": 12,
      "value": 44.7,
-     "prominence": 14.6,
+     "prominence": 15.2,
      "period": "trưa"
     },
     {
      "hour": 0,
      "value": 39.2,
-     "prominence": 12.9,
+     "prominence": 13.0,
      "period": "đêm khuya/rạng sáng"
     }
    ],
    "cleanest_hour": 21,
-   "cleanest_value": 22.3,
-   "daily_amplitude": 22.4,
-   "relative_amplitude_pct": 71.0,
+   "cleanest_value": 18.1,
+   "daily_amplitude": 26.6,
+   "relative_amplitude_pct": 86.1,
    "period_means": {
     "Rạng sáng (0–5h)": 30.5,
     "Sáng (6–10h)": 30.2,
-    "Trưa (11–15h)": 38.7,
-    "Chiều tối (16–20h)": 28.0,
-    "Đêm (21–23h)": 27.3
+    "Trưa (11–15h)": 37.7,
+    "Chiều tối (16–20h)": 27.0,
+    "Đêm (21–23h)": 25.9
    },
    "peak_hour_consistency_pct": 14.3,
    "risky_hours_p100_ge_25pct": [],
-   "cycle_24h_autocorr": 0.65,
+   "cycle_24h_autocorr": 0.66,
    "cycle_12h_autocorr": 0.24,
    "cycle_strength": "mạnh",
-   "dominant_period_hours": 12.1,
-   "share_of_variance_near_24h_pct": 8.7,
+   "dominant_period_hours": 11.9,
+   "share_of_variance_near_24h_pct": 7.1,
    "weekend_minus_weekday": -19.3,
    "daily_trend_aqi_per_day": -5.82,
    "worst_day": {
@@ -2061,13 +2067,13 @@
       null,
       null,
       15.7,
+      15.4,
+      15.1,
+      14.9,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      13.8,
       null,
       null
      ]
@@ -2076,7 +2082,7 @@
   },
   "Bà Rịa – Vũng Tàu": {
    "days_covered": 4,
-   "n_hours": 123,
+   "n_hours": 127,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -2427,13 +2433,13 @@
       null,
       null,
       28.0,
+      28.9,
+      29.7,
+      30.6,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      34.0,
       null,
       null
      ]
@@ -2442,7 +2448,7 @@
   },
   "Bình Dương": {
    "days_covered": 4,
-   "n_hours": 102,
+   "n_hours": 106,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -2712,12 +2718,12 @@
       null,
       null,
       57.0,
+      57.8,
+      58.7,
+      59.5,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      62.0,
       null,
       null,
       null
@@ -2727,7 +2733,7 @@
   },
   "Bắc Giang": {
    "days_covered": 4,
-   "n_hours": 123,
+   "n_hours": 127,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -3078,13 +3084,13 @@
       null,
       null,
       26.0,
+      27.6,
+      29.1,
+      30.7,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      37.0,
       null,
       null
      ]
@@ -3093,7 +3099,7 @@
   },
   "Hà Nam": {
    "days_covered": 4,
-   "n_hours": 123,
+   "n_hours": 127,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -3444,13 +3450,13 @@
       null,
       null,
       38.0,
+      45.3,
+      52.6,
+      59.9,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      89.0,
       null,
       null
      ]
@@ -3459,9 +3465,9 @@
   },
   "Hà Nội": {
    "days_covered": 11,
-   "n_hours": 193,
+   "n_hours": 198,
    "status": "ok",
-   "mean": 56.8,
+   "mean": 57.0,
    "level_of_mean": "Trung bình",
    "profile_mean": [
     90.0,
@@ -3479,13 +3485,13 @@
     49.1,
     59.2,
     44.9,
-    44.2,
-    62.2,
-    51.1,
+    43.5,
+    59.5,
+    50.7,
     46.3,
     53.3,
-    45.3,
-    66.9,
+    60.6,
+    63.2,
     64.3,
     58.0
    ],
@@ -3505,13 +3511,13 @@
     43.2,
     44.6,
     36.1,
-    48.3,
-    60.5,
+    43.6,
     53.1,
+    50.5,
     45.4,
     39.4,
-    23.3,
-    64.0,
+    39.6,
+    62.5,
     63.1,
     67.5
    ],
@@ -3531,13 +3537,13 @@
     107.0,
     110.8,
     85.4,
-    61.8,
-    91.3,
-    75.0,
+    60.6,
+    88.2,
+    70.5,
     80.4,
     111.1,
-    96.1,
-    103.2,
+    129.9,
+    97.8,
     112.9,
     70.8
    ],
@@ -3558,12 +3564,12 @@
     25.0,
     0.0,
     0.0,
-    16.7,
     14.3,
+    12.5,
     16.7,
     28.6,
+    33.3,
     20.0,
-    25.0,
     33.3,
     0.0
    ],
@@ -3573,20 +3579,20 @@
     {
      "hour": 1,
      "value": 90.9,
-     "prominence": 28.8,
+     "prominence": 27.0,
      "period": "đêm khuya/rạng sáng"
     }
    ],
    "cleanest_hour": 4,
    "cleanest_value": 42.6,
    "daily_amplitude": 48.2,
-   "relative_amplitude_pct": 84.9,
+   "relative_amplitude_pct": 84.6,
    "period_means": {
     "Rạng sáng (0–5h)": 66.0,
     "Sáng (6–10h)": 56.0,
-    "Trưa (11–15h)": 49.6,
-    "Chiều tối (16–20h)": 51.6,
-    "Đêm (21–23h)": 63.1
+    "Trưa (11–15h)": 49.4,
+    "Chiều tối (16–20h)": 54.1,
+    "Đêm (21–23h)": 61.8
    },
    "peak_hour_consistency_pct": 54.5,
    "risky_hours_p100_ge_25pct": [
@@ -3594,16 +3600,16 @@
     1,
     13,
     19,
-    21,
+    20,
     22
    ],
-   "cycle_24h_autocorr": 0.15,
+   "cycle_24h_autocorr": 0.14,
    "cycle_12h_autocorr": -0.05,
    "cycle_strength": "yếu",
-   "dominant_period_hours": 23.3,
-   "share_of_variance_near_24h_pct": 7.0,
+   "dominant_period_hours": 23.8,
+   "share_of_variance_near_24h_pct": 6.9,
    "weekend_minus_weekday": -8.6,
-   "daily_trend_aqi_per_day": -6.91,
+   "daily_trend_aqi_per_day": -6.53,
    "worst_day": {
     "date": "2026-12-09",
     "mean": 113.8
@@ -3993,13 +3999,13 @@
       null,
       null,
       35.0,
+      39.3,
+      43.6,
+      47.9,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      137.0,
+      48.0,
       null,
       null
      ]
@@ -4374,7 +4380,7 @@
   },
   "Hưng Yên": {
    "days_covered": 4,
-   "n_hours": 123,
+   "n_hours": 127,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -4725,13 +4731,13 @@
       null,
       null,
       30.0,
+      38.3,
+      46.6,
+      54.9,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      88.0,
       null,
       null
      ]
@@ -4740,7 +4746,7 @@
   },
   "Long An": {
    "days_covered": 4,
-   "n_hours": 123,
+   "n_hours": 127,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -5091,13 +5097,13 @@
       null,
       null,
       76.0,
+      72.1,
+      68.3,
+      64.4,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      49.0,
       null,
       null
      ]
@@ -5106,7 +5112,7 @@
   },
   "Lâm Đồng": {
    "days_covered": 4,
-   "n_hours": 123,
+   "n_hours": 127,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -5457,13 +5463,13 @@
       null,
       null,
       14.0,
+      15.1,
+      16.3,
+      17.4,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      22.0,
       null,
       null
      ]
@@ -5472,7 +5478,7 @@
   },
   "Phú Thọ": {
    "days_covered": 4,
-   "n_hours": 123,
+   "n_hours": 127,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -5850,13 +5856,13 @@
       null,
       null,
       62.0,
+      75.0,
+      88.0,
+      101.0,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      153.0,
       null,
       null
      ]
@@ -5865,7 +5871,7 @@
   },
   "Quảng Nam": {
    "days_covered": 4,
-   "n_hours": 123,
+   "n_hours": 127,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -6216,13 +6222,13 @@
       null,
       null,
       17.0,
+      16.6,
+      16.1,
+      15.7,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      14.0,
       null,
       null
      ]
@@ -6231,7 +6237,7 @@
   },
   "Quảng Ngãi": {
    "days_covered": 4,
-   "n_hours": 123,
+   "n_hours": 127,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -6582,13 +6588,13 @@
       null,
       null,
       9.0,
+      9.6,
+      10.1,
+      10.7,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      13.0,
       null,
       null
      ]
@@ -6597,7 +6603,7 @@
   },
   "Quảng Ninh": {
    "days_covered": 4,
-   "n_hours": 125,
+   "n_hours": 129,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -6976,13 +6982,13 @@
       null,
       null,
       24.5,
+      26.4,
+      28.4,
+      30.3,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      38.0,
       null,
       null
      ]
@@ -6991,7 +6997,7 @@
   },
   "TP. Hồ Chí Minh": {
    "days_covered": 4,
-   "n_hours": 123,
+   "n_hours": 127,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -7344,13 +7350,13 @@
       null,
       null,
       47.7,
+      46.9,
+      46.1,
+      45.4,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      42.3,
       null,
       null
      ]
@@ -7671,7 +7677,7 @@
   },
   "Thừa Thiên Huế": {
    "days_covered": 4,
-   "n_hours": 123,
+   "n_hours": 127,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -8049,13 +8055,13 @@
       null,
       null,
       8.0,
+      8.1,
+      8.3,
+      8.4,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      9.0,
       null,
       null
      ]
@@ -8064,7 +8070,7 @@
   },
   "Tây Ninh": {
    "days_covered": 4,
-   "n_hours": 123,
+   "n_hours": 127,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -8415,13 +8421,13 @@
       null,
       null,
       69.0,
+      69.0,
+      69.0,
+      69.0,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      69.0,
       null,
       null
      ]
@@ -8430,7 +8436,7 @@
   },
   "Đà Nẵng": {
    "days_covered": 5,
-   "n_hours": 144,
+   "n_hours": 148,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -8782,13 +8788,13 @@
       null,
       null,
       23.0,
+      21.5,
+      20.0,
+      18.5,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      12.5,
       null,
       null
      ]
