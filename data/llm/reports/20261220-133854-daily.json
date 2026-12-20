@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "id": "20261220-133854-daily",
+  "kind": "daily",
+  "created_at": "2026-12-20T13:38:54+07:00",
+  "data_range": [
+   "2026-12-13 09:00:00",
+   "2026-12-20 08:40:23"
+  ],
+  "n_stations": 27,
+  "model": "gemini-3.8-flash",
+  "status": "ok",
+  "duration_s": 315.4,
+  "input_tokens": 43977,
+  "output_tokens": 4296,
+  "finish_reason": "STOP",
+  "headline": "Chất lượng không khí toàn quốc duy trì mức Tốt đến Trung bình, cục bộ ô nhiễm tại UNIS Hà Nội và Việt Trì",
+  "overall_level": "Tốt",
+  "risk_score": 38,
+  "n_alerts": 2
+ },
+ "headline": "Chất lượng không khí toàn quốc duy trì mức Tốt đến Trung bình, cục bộ ô nhiễm tại UNIS Hà Nội và Việt Trì",
+ "overall_level": "Tốt",
+ "risk_score": 38,
+ "summary": "Trong 24 giờ qua, chất lượng không khí trên phần lớn các trạm quan trắc toàn quốc duy trì ở mức Tốt với chỉ số AQI trung bình mạng lưới đạt 30.4. Tuy nhiên, tình trạng ô nhiễm dạng cục bộ vẫn tiếp diễn tại khu vực Bắc Bộ, đặc biệt là Hà Nội (trạm UNIS ghi nhận AQI hiện tại 71.0) và Phú Thọ (Việt Trì đạt AQI 87.0). Tại miền Nam, các trạm thuộc Bình Dương và TP Thủ Đức (TP.HCM) dao động ở ngưỡng Trung bình (AQI 63.0 - 77.0). Trong 24 giờ tới, dự báo nồng độ bụi PM2.5 có xu hướng tăng nhẹ vào chiều tối và đêm tại các đô thị miền Bắc.",
+ "key_findings": [
+  "AQI trung bình mạng lưới 24 giờ qua đạt 30.4, cải thiện đáng kể so với mức trung bình 7 ngày qua (37.4).",
+  "Trạm Hà Nội – Trường Quốc tế LHQ (UNIS) có mức ô nhiễm cao nhất với AQI trung bình 7 ngày là 83.9, AQI 24 giờ qua trung bình 53.3 và ghi nhận mức cao nhất đạt 71.0.",
+  "Trạm Phú Thọ – TP Việt Trì duy trì mức Trung bình cao với AQI hiện tại đạt 87.0 (trung bình 24h là 58.8), dự báo đỉnh có thể chạm ngưỡng Kém (nhóm nhạy cảm) lên đến 104.4 vào 21:00 tối nay.",
+  "Khu vực Nam Bộ ghi nhận sự phân hóa: trạm Nhà Bè có chất lượng rất tốt (AQI 17.0), trong khi Lê Hữu Kiều (TP Thủ Đức) và Đại lộ Bình Dương ở mức Trung bình với AQI lần lượt là 63.0 và 77.0.",
+  "Miền Trung và Tây Nguyên duy trì chất lượng không khí rất trong lành, AQI tại Đà Nẵng, Huế, Quảng Nam, Quảng Ngãi và Đà Lạt đều dưới ngưỡng 20.0.",
+  "Trạm Tây Ninh – Trần Hưng Đạo bị lỗi cảm biến đóng băng giá trị ở mức AQI 69.0 suốt chu kỳ đo kiểm; trạm Thái Bình – Cầu Thái Bình hiện đang mất kết nối (offline gần 49 giờ)."
+ ],
+ "areas": [
+  {
+   "area": "Hà Nội",
+   "level": "Trung bình",
+   "trend": "ổn định",
+   "comment": "Chênh lệch nội thành rất lớn (spread 84.3): trạm UNIS ở mức Trung bình (AQI 71.0), trong khi Nhân Chính và Trạm trung tâm ở mức Tốt (AQI 6.0 - 15.0). Hai trạm BVMT và Minh Khai bị trễ dữ liệu gần 16 giờ."
+  },
+  {
+   "area": "Đồng bằng & Trung du Bắc Bộ (Phú Thọ, Hưng Yên, Bắc Giang, Hà Nam)",
+   "level": "Trung bình",
+   "trend": "giảm",
+   "comment": "Việt Trì (Phú Thọ) ô nhiễm nhất khu vực với AQI 87.0; các trạm Phủ Lý (Hà Nam), Bắc Giang và Hưng Yên đã hạ nhiệt rõ rệt về mức Tốt (AQI 15.0 - 27.0)."
+  },
+  {
+   "area": "Miền Trung & Tây Nguyên (Huế, Đà Nẵng, Quảng Nam, Quảng Ngãi, Hà Tĩnh, Lâm Đồng)",
+   "level": "Tốt",
+   "trend": "ổn định",
+   "comment": "Toàn vùng duy trì chất lượng không khí rất trong lành với 100% thời gian đạt mức Tốt, AQI tức thời dao động từ 5.0 (Hà Tĩnh) đến 17.0 (Quảng Ngãi)."
+  },
+  {
+   "area": "Đông Nam Bộ & TP. Hồ Chí Minh",
+   "level": "Trung bình",
+   "trend": "tăng",
+   "comment": "TP.HCM ghi nhận AQI từ 17.0 (Nhà Bè) đến 63.0 (Thủ Đức). Bình Dương chạm mức 77.0, Vũng Tàu ở mức 50.0 (ngưỡng trên của mức Tốt)."
+  }
+ ],
+ "forecast_alerts": [
+  {
+   "area": "Phú Thọ – TP Việt Trì",
+   "time_window": "20:00–23:00 hôm nay",
+   "expected_level": "Kém (nhóm nhạy cảm)",
+   "detail": "Mô hình dự báo AQI đạt đỉnh 104.4 vào 21:00 do bụi PM2.5 tích tụ trong điều kiện lặng gió về đêm."
+  },
+  {
+   "area": "Hà Nội – Trường Quốc tế LHQ (UNIS)",
+   "time_window": "21:00–23:00 hôm nay",
+   "expected_level": "Kém (nhóm nhạy cảm)",
+   "detail": "Dự báo AQI tăng lên 100.1 - 100.3 vào khoảng 21:00 - 22:00, nhóm người mẫn cảm cần đề phòng."
+  }
+ ],
+ "recommendations": [
+  {
+   "audience": "Nhóm nhạy cảm",
+   "priority": "Cao",
+   "action": "Hạn chế hoạt động thể lực kéo dài ngoài trời, đóng cửa sổ hướng mặt đường.",
+   "when": "Từ 19:00 đến 23:00 hôm nay",
+   "reason": "Dự báo trạm Việt Trì và UNIS Hà Nội vượt ngưỡng AQI 100 (mức Kém)."
+  },
+  {
+   "audience": "Người dân",
+   "priority": "Trung bình",
+   "action": "Sử dụng khẩu trang lọc bụi mịn PM2.5 khi di chuyển trên các trục giao thông chính.",
+   "when": "Giờ cao điểm chiều tối (17:00–19:30)",
+   "reason": "Nồng độ bụi PM2.5 thường tăng mạnh vào khung giờ tan tầm tại các khu vực đô thị đông đúc."
+  },
+  {
+   "audience": "Người dân",
+   "priority": "Thấp",
+   "action": "Thoải mái tham gia các hoạt động thể dục thể thao ngoài trời.",
+   "when": "Suốt ngày hôm nay",
+   "reason": "Chất lượng không khí tại miền Trung, Tây Nguyên và các trạm ngoại thành duy trì mức rất Tốt (AQI < 30)."
+  },
+  {
+   "audience": "Vận hành mạng quan trắc",
+   "priority": "Cao",
+   "action": "Kiểm tra phần cứng và tín hiệu truyền dẫn của cảm biến đo trạm Tây Ninh – Trần Hưng Đạo.",
+   "when": "Trong ngày 20/12/2026",
+   "reason": "Chỉ số AQI, PM2.5, PM10 và nhiệt ẩm đều đóng băng tại giá trị mặc định liên tục nhiều ngày qua."
+  },
+  {
+   "audience": "Vận hành mạng quan trắc",
+   "priority": "Cao",
+   "action": "Khôi phục kết nối trạm Cầu Thái Bình và đồng bộ dữ liệu cho 2 trạm BVMT, Minh Khai tại Hà Nội.",
+   "when": "Trước 18:00 hôm nay",
+   "reason": "Trạm Thái Bình mất liên lạc 48.8 giờ; hai trạm tại Hà Nội trễ dữ liệu 15.8 giờ."
+  },
+  {
+   "audience": "Chính quyền địa phương",
+   "priority": "Trung bình",
+   "action": "Tăng cường quét dọn, phun nước rửa đường và điều tiết luồng xe tải nặng qua trung tâm TP Việt Trì và khu vực Tây Hồ Tây.",
+   "when": "Chiều tối và ban đêm",
+   "reason": "Khu vực Việt Trì và UNIS có chỉ số PM2.5 nền cao kéo dài trong nhiều ngày."
+  }
+ ],
+ "data_quality_notes": [
+  "Trạm Tây Ninh – Trần Hưng Đạo: dữ liệu AQI và các thông số phụ trợ bị treo cứng ở mức 69.0 trong suốt 83 giờ quan trắc, không phản ánh thực tế.",
+  "Trạm Thái Bình – Cầu Thái Bình ở trạng thái offline (lag 48.81 giờ); dữ liệu dừng từ ngày 18/12.",
+  "Hai trạm Hà Nội gồm Chi cục BVMT và UBND P. Minh Khai ở trạng thái delayed (lag 15.81 giờ), thiếu số liệu đo trong sáng ngày 20/12.",
+  "Trạm Hà Nội – Đại sứ quán Mỹ thiếu hoàn toàn chuỗi đo AQI/PM2.5, chỉ có dữ liệu khí tượng và một số khí thể.",
+  "Một số chuỗi quan trắc thành phần bị loại do không tương thích thang đo AQI chuẩn US-EPA (ví dụ: NO2 tại Bình Dương, Lâm Đồng; PM10 tại Long An; PM2.5 tại Cầu Thái Bình, WAQI Hà Nội)."
+ ],
+ "report_markdown": "## 1. Tóm tắt\nTrong 24 giờ qua (tính đến trưa ngày 20/12/2026), chất lượng không khí trên mạng lưới quan trắc toàn quốc nhìn chung duy trì ở mức **Tốt** đến **Trung bình**. Chỉ số AQI trung bình toàn mạng lưới đạt **30.4** (giảm so với mức trung bình 7 ngày là 37.4). Ô nhiễm bụi mịn PM2.5 chỉ xuất hiện mang tính cục bộ tại một số khu vực tập trung công nghiệp và giao thông trọng điểm ở miền Bắc như trạm UNIS (Hà Nội, AQI hiện tại 71.0) và trạm TP Việt Trì (Phú Thọ, AQI hiện tại 87.0). Khu vực miền Trung và Tây Nguyên tiếp tục ghi nhận bầu không khí trong lành lý tưởng với 100% thời lượng đo đạt mức Tốt.\n\n## 2. Hiện trạng 24 giờ qua\nĐa số các trạm quan trắc trên toàn quốc ghi nhận chỉ số AQI dưới 50. Tại miền Nam, chất lượng không khí có sự phân hóa giữa các quận trung tâm/ven sông với các trục lộ cửa ngõ. Tại miền Bắc, chỉ số AQI đã giảm đáng kể so với các đợt đỉnh điểm ngày 13/12 và 18/12 trước đó.\n\n**Bảng tổng hợp hiện trạng các trạm tiêu biểu (cập nhật đến 20/12/2026):**\n\n| Trạm quan trắc | Khu vực | AQI tức thời | AQI TB 24h | Mức AQI hiện tại | Chất ô nhiễm chính |\n| :--- | :--- | :---: | :---: | :---: | :---: |\n| **Hà Nội – UNIS** | Bắc Bộ | 71.0 | 53.3 | Trung bình | PM2.5 |\n| **Phú Thọ – TP Việt Trì** | Bắc Bộ | 87.0 | 58.8 | Trung bình | PM2.5 |\n| **Hà Nam – CV Nam Cao** | Bắc Bộ | 15.0 | 16.5 | Tốt | PM2.5 |\n| **Hưng Yên – 437 Nguyễn Văn Linh** | Bắc Bộ | 27.0 | 17.2 | Tốt | PM2.5 |\n| **Bắc Giang – Liên cơ quan** | Bắc Bộ | 17.0 | 15.7 | Tốt | PM2.5 |\n| **Đà Nẵng – ĐH Sư phạm** | Trung Bộ | 7.0 | 29.8 | Tốt | PM2.5 |\n| **Huế – 83 Hùng Vương** | Trung Bộ | 7.0 | 20.7 | Tốt | PM10, PM2.5 |\n| **Lâm Đồng – Đà Lạt** | Tây Nguyên | 10.0 | 17.7 | Tốt | PM2.5 |\n| **TP.HCM – Lê Hữu Kiều (Thủ Đức)** | Nam Bộ | 63.0 | 57.2 | Trung bình | PM2.5, PM10 |\n| **Bình Dương – 593 ĐL Bình Dương**| Nam Bộ | 77.0 | 66.0 | Trung bình | PM10, PM2.5 |\n| **TP.HCM – Ngô Quang Thắm (Nhà Bè)**| Nam Bộ | 17.0 | 17.8 | Tốt | PM2.5 |\n\n## 3. Điểm nóng & diễn biến\n- **Hà Nội – Trường Quốc tế LHQ (UNIS):** Đây là điểm có chỉ số bụi mịn cao nhất toàn mạng lưới trong tuần qua (AQI TB tuần đạt 83.9, P95 chạm 138.0). Trong 24h qua, AQI dao động trong khoảng 26.0 - 71.0. Biểu đồ diễn biến giờ cho thấy bụi PM2.5 thường tăng vọt vào khung 19:00 - 22:00 (đỉnh trung bình lịch sử lên đến 180.0).\n- **Phú Thọ – TP Việt Trì:** Nồng độ PM2.5 tăng liên tục từ sáng sớm, đưa AQI chạm 87.0 vào lúc 08:00 sáng. Trạm có 16.5% thời gian trong tuần ở mức Kém và từng đạt đỉnh 157.0 vào tối ngày 18/12.\n- **Bình Dương và TP Thủ Đức (TP.HCM):** Đều duy trì mức AQI Trung bình (lần lượt là 77.0 và 63.0). Trạm Lê Hữu Kiều đạt đỉnh 105.0 vào ngày 19/12, chủ yếu chịu ảnh hưởng bởi mật độ phương tiện vận tải ra vào cụm cảng Cát Lái.\n- **Miền Trung – Tây Nguyên:** Các trạm từ Hà Tĩnh, Huế, Đà Nẵng, Quảng Nam, Quảng Ngãi đến Đà Lạt đều có AQI dưới 20.0, điều kiện khuếch tán khí quyển ven biển rất thuận lợi.\n\n## 4. Dự báo 24 giờ tới\nTheo mô hình dự báo EWMA kết hợp chu kỳ ngày (horizon 24 giờ):\n- **Phú Thọ – TP Việt Trì:** Dự báo AQI trung bình 24h tới đạt 70.9. Cảnh báo ô nhiễm tăng vào buổi tối, đạt đỉnh **104.4** vào khoảng **21:00 hôm nay (20/12)**, rơi vào mức **Kém (nhóm nhạy cảm)**.\n- **Hà Nội – UNIS:** Dự báo AQI trung bình 74.1, nguy cơ chạm ngưỡng Kém với AQI cực đại dự kiến **100.3** lúc **22:00 đêm nay**.\n- **TP.HCM – Lê Hữu Kiều:** Dự báo duy trì mức Trung bình, đỉnh trong ngày đạt **78.0** vào lúc **13:00** trước khi giảm dần về đêm.\n- **Các khu vực còn lại:** Các trạm tại Đà Nẵng, Huế, Lâm Đồng, Bắc Giang, Hưng Yên duy trì mức Tốt (dự báo trung bình AQI từ 10.0 đến 35.0).\n\n## 5. Nguyên nhân khả dĩ\n- **Nghịch nhiệt bức xạ và lặng gió về đêm tại Bắc Bộ:** Tại trạm UNIS và Việt Trì, tốc độ gió trung bình khá thấp (khoảng 3.5 m/s), độ ẩm cao trên 85% vào ban đêm kết hợp hiện tượng nghịch nhiệt mùa đông khiến bụi PM2.5 từ giao thông và hoạt động dân sinh bị giữ lại ở tầng sát mặt đất.\n- **Hoạt động giao thông vận tải và logistic:** Tại TP Thủ Đức và Bình Dương, nồng độ PM2.5 và PM10 đồng biến cao (tương quan > 0.90), phản ánh nguồn thải trực tiếp từ lưu lượng xe tải trọng lớn và mật độ phương tiện đông đúc trong ban ngày.\n- **Thời tiết thuận lợi tại Miền Trung:** Gió biển thổi đều và hoàn lưu khí quyển tốt giúp phân tán nhanh các chất ô nhiễm lơ lửng.\n\n## 6. Khuyến nghị\n- **Đối với nhóm nhạy cảm (trẻ nhỏ, người già, người mắc bệnh hô hấp/tim mạch):** Tránh tập thể dục hoặc hoạt động ngoài trời kéo dài tại khu vực TP Việt Trì và quận Tây Hồ/Bắc Từ Liêm (Hà Nội) trong khung giờ từ 20:00 đến 23:00 đêm nay.\n- **Đối với người dân:** Tại Hà Nội, Việt Trì, Bình Dương và TP Thủ Đức, nên đeo khẩu trang chống bụi mịn (N95/KN95) khi di chuyển trên các tuyến giao thông chính vào giờ cao điểm.\n- **Đối với chính quyền địa phương:** Cần tăng cường tuần tra, kiểm soát hoạt động đốt rác thải sinh hoạt/phụ phẩm nông nghiệp tự phát vào chiều tối tại các huyện ngoại thành Hà Nội và Phú Thọ; đẩy mạnh rửa đường giảm bụi đường tái phát sinh.\n- **Đối với đơn vị vận hành mạng quan trắc:** Khẩn trương kiểm tra đường truyền và cảm biến trạm Tây Ninh – Trần Hưng Đạo (dữ liệu bất động ở mức 69.0); khôi phục vận hành trạm Thái Bình – Cầu Thái Bình (đã offline gần 49 giờ).\n\n## 7. Hạn chế dữ liệu\n- **Độ tin cậy dự báo:** Mô hình dự báo hiện tại chưa hoàn thành backtest tính MAE do chuỗi dữ liệu ngắn (dưới 72 giờ chuẩn hóa ở một số trạm), biên độ tin cậy 80% còn khá rộng (halfwidth tại UNIS lên tới ±48.8, Việt Trì ±37.8).\n- **Trạm mất kết nối/chậm dữ liệu:** Trạm Thái Bình hoàn toàn mất tín hiệu từ 18/12; hai trạm quan trọng tại Hà Nội (Chi cục BVMT và UBND P. Minh Khai) đang chậm cập nhật 15.8 giờ nên không thể đưa vào mô hình dự báo 24h tới.\n- **Lỗi cảm biến:** Trạm Tây Ninh đóng băng thông số; chuỗi đo NO2 và CO tại một số trạm hiển thị giá trị 0.0 bất thường; một số thông số nồng độ thô không đồng nhất thang đo đã được loại bỏ khỏi tính toán AQI tổng hợp."
+}
