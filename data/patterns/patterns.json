@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T21:55:44+07:00",
+ "generated_at": "2026-12-22T05:30:44+07:00",
  "window_days": 28,
  "data_range": [
   "2026-12-07 22:00:00",
-  "2026-12-21 21:44:38"
+  "2026-12-22 05:20:23"
  ],
  "status": "ok",
  "days_available": 12,
@@ -11,9 +11,9 @@
  "areas": {
   "Toàn mạng lưới": {
    "days_covered": 12,
-   "n_hours": 230,
+   "n_hours": 235,
    "status": "ok",
-   "mean": 48.3,
+   "mean": 48.5,
    "level_of_mean": "Tốt",
    "profile_mean": [
     60.2,
@@ -38,8 +38,8 @@
     58.5,
     61.0,
     56.9,
-    54.0,
-    55.0
+    55.0,
+    55.8
    ],
    "profile_median": [
     52.2,
@@ -64,8 +64,8 @@
     37.4,
     47.6,
     55.9,
-    48.5,
-    55.5
+    55.2,
+    61.5
    ],
    "profile_p90": [
     90.2,
@@ -90,8 +90,8 @@
     105.0,
     103.9,
     73.5,
-    77.9,
-    73.8
+    77.2,
+    73.2
    ],
    "prob_gt_100_by_hour_pct": [
     10.0,
@@ -130,8 +130,8 @@
     },
     {
      "hour": 23,
-     "value": 55.0,
-     "prominence": 9.0,
+     "value": 55.8,
+     "prominence": 9.6,
      "period": "đêm khuya/rạng sáng"
     },
     {
@@ -144,25 +144,25 @@
    "cleanest_hour": 4,
    "cleanest_value": 38.9,
    "daily_amplitude": 22.2,
-   "relative_amplitude_pct": 45.9,
+   "relative_amplitude_pct": 45.8,
    "period_means": {
     "Rạng sáng (0–5h)": 46.4,
     "Sáng (6–10h)": 46.4,
     "Trưa (11–15h)": 45.8,
     "Chiều tối (16–20h)": 52.4,
-    "Đêm (21–23h)": 55.3
+    "Đêm (21–23h)": 55.9
    },
    "peak_hour_consistency_pct": 41.7,
    "risky_hours_p100_ge_25pct": [
     19
    ],
    "cycle_24h_autocorr": 0.24,
-   "cycle_12h_autocorr": -0.02,
+   "cycle_12h_autocorr": -0.03,
    "cycle_strength": "trung bình",
-   "dominant_period_hours": 11.9,
-   "share_of_variance_near_24h_pct": 7.1,
-   "weekend_minus_weekday": -1.9,
-   "daily_trend_aqi_per_day": -3.23,
+   "dominant_period_hours": 12.0,
+   "share_of_variance_near_24h_pct": 7.9,
+   "weekend_minus_weekday": -2.2,
+   "daily_trend_aqi_per_day": -3.14,
    "worst_day": {
     "date": "2026-12-13",
     "mean": 80.2
@@ -203,7 +203,6 @@
    ],
    "heatmap": {
     "dates": [
-     "2026-12-07",
      "2026-12-08",
      "2026-12-09",
      "2026-12-10",
@@ -217,7 +216,8 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
@@ -226,32 +226,6 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      114.5,
-      104.0
-     ],
-     [
-      102.1,
-      77.9,
-      38.5,
-      38.8,
-      39.5,
       38.7,
       null,
       null,
@@ -607,6 +581,32 @@
       null,
       null,
       62.1,
+      61.8,
+      61.5
+     ],
+     [
+      61.2,
+      null,
+      null,
+      null,
+      101.5,
+      55.6,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -615,9 +615,9 @@
   },
   "Miền Bắc": {
    "days_covered": 12,
-   "n_hours": 226,
+   "n_hours": 231,
    "status": "ok",
-   "mean": 57.5,
+   "mean": 58.2,
    "level_of_mean": "Trung bình",
    "profile_mean": [
     73.2,
@@ -642,8 +642,8 @@
     60.4,
     68.4,
     78.8,
-    67.9,
-    68.7
+    74.5,
+    74.7
    ],
    "profile_median": [
     68.1,
@@ -668,8 +668,8 @@
     50.0,
     54.4,
     76.3,
-    70.4,
-    73.1
+    73.6,
+    75.8
    ],
    "profile_p90": [
     102.2,
@@ -694,8 +694,8 @@
     105.0,
     122.7,
     113.3,
-    105.9,
-    88.6
+    113.4,
+    104.6
    ],
    "prob_gt_100_by_hour_pct": [
     30.0,
@@ -720,35 +720,29 @@
     28.6,
     33.3,
     33.3,
-    28.6,
-    12.5
+    37.5,
+    22.2
    ],
    "peak_hour": 21,
    "peak_value": 78.8,
    "peaks": [
     {
-     "hour": 0,
-     "value": 73.2,
-     "prominence": 13.9,
-     "period": "đêm khuya/rạng sáng"
-    },
-    {
      "hour": 22,
-     "value": 67.9,
-     "prominence": 17.8,
+     "value": 74.5,
+     "prominence": 22.0,
      "period": "tối muộn"
     }
    ],
    "cleanest_hour": 6,
    "cleanest_value": 44.4,
    "daily_amplitude": 34.4,
-   "relative_amplitude_pct": 59.7,
+   "relative_amplitude_pct": 59.1,
    "period_means": {
     "Rạng sáng (0–5h)": 59.8,
     "Sáng (6–10h)": 52.5,
     "Trưa (11–15h)": 52.9,
     "Chiều tối (16–20h)": 58.1,
-    "Đêm (21–23h)": 71.8
+    "Đêm (21–23h)": 76.0
    },
    "peak_hour_consistency_pct": 33.3,
    "risky_hours_p100_ge_25pct": [
@@ -758,13 +752,13 @@
     21,
     22
    ],
-   "cycle_24h_autocorr": 0.23,
-   "cycle_12h_autocorr": -0.05,
+   "cycle_24h_autocorr": 0.25,
+   "cycle_12h_autocorr": -0.06,
    "cycle_strength": "trung bình",
-   "dominant_period_hours": 23.9,
-   "share_of_variance_near_24h_pct": 12.6,
-   "weekend_minus_weekday": -3.7,
-   "daily_trend_aqi_per_day": -3.43,
+   "dominant_period_hours": 24.0,
+   "share_of_variance_near_24h_pct": 14.5,
+   "weekend_minus_weekday": -4.5,
+   "daily_trend_aqi_per_day": -3.2,
    "worst_day": {
     "date": "2026-12-13",
     "mean": 97.7
@@ -773,7 +767,7 @@
     "date": "2026-12-16",
     "mean": 30.4
    },
-   "cycle_type": "Hai đỉnh: tối muộn & đêm khuya/rạng sáng",
+   "cycle_type": "Một đỉnh vào tối muộn",
    "type": "region",
    "stations": [
     "Bắc Giang – Khu liên cơ quan tỉnh",
@@ -791,7 +785,6 @@
    ],
    "heatmap": {
     "dates": [
-     "2026-12-07",
      "2026-12-08",
      "2026-12-09",
      "2026-12-10",
@@ -805,7 +798,8 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
@@ -814,32 +808,6 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      132.4,
-      116.9
-     ],
-     [
-      114.3,
-      103.4,
-      52.3,
-      53.6,
-      53.8,
       51.5,
       null,
       null,
@@ -1195,6 +1163,32 @@
       null,
       null,
       120.6,
+      121.4,
+      122.2
+     ],
+     [
+      123.0,
+      null,
+      null,
+      null,
+      190.0,
+      117.7,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -1203,7 +1197,7 @@
   },
   "Miền Nam": {
    "days_covered": 5,
-   "n_hours": 158,
+   "n_hours": 163,
    "status": "insufficient",
    "type": "region",
    "stations": [
@@ -1230,15 +1224,16 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
-      32.0,
-      30.4,
-      31.0,
-      31.6,
+      null,
+      null,
+      null,
+      null,
       32.6,
       null,
       null,
@@ -1594,6 +1589,32 @@
       null,
       null,
       37.3,
+      36.2,
+      35.0
+     ],
+     [
+      33.9,
+      null,
+      null,
+      null,
+      13.0,
+      31.2,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -1602,9 +1623,9 @@
   },
   "Miền Trung – Tây Nguyên": {
    "days_covered": 8,
-   "n_hours": 181,
+   "n_hours": 185,
    "status": "ok",
-   "mean": 28.4,
+   "mean": 28.2,
    "level_of_mean": "Tốt",
    "profile_mean": [
     35.3,
@@ -1629,8 +1650,8 @@
     26.5,
     27.4,
     18.7,
-    20.2,
-    31.1
+    20.0,
+    29.0
    ],
    "profile_median": [
     22.5,
@@ -1655,8 +1676,8 @@
     26.8,
     27.4,
     20.0,
-    22.2,
-    23.7
+    20.8,
+    22.9
    ],
    "profile_p90": [
     69.0,
@@ -1681,8 +1702,8 @@
     28.0,
     28.2,
     21.8,
-    24.8,
-    52.4
+    24.5,
+    48.7
    ],
    "prob_gt_100_by_hour_pct": [
     0.0,
@@ -1722,36 +1743,36 @@
     {
      "hour": 0,
      "value": 35.3,
-     "prominence": 10.6,
+     "prominence": 9.9,
      "period": "đêm khuya/rạng sáng"
     }
    ],
    "cleanest_hour": 21,
    "cleanest_value": 18.7,
    "daily_amplitude": 21.4,
-   "relative_amplitude_pct": 75.4,
+   "relative_amplitude_pct": 75.8,
    "period_means": {
     "Rạng sáng (0–5h)": 27.9,
     "Sáng (6–10h)": 26.6,
     "Trưa (11–15h)": 34.0,
     "Chiều tối (16–20h)": 27.0,
-    "Đêm (21–23h)": 23.4
+    "Đêm (21–23h)": 22.6
    },
    "peak_hour_consistency_pct": 12.5,
    "risky_hours_p100_ge_25pct": [],
-   "cycle_24h_autocorr": 0.59,
-   "cycle_12h_autocorr": 0.21,
+   "cycle_24h_autocorr": 0.58,
+   "cycle_12h_autocorr": 0.2,
    "cycle_strength": "mạnh",
-   "dominant_period_hours": 11.9,
-   "share_of_variance_near_24h_pct": 4.9,
-   "weekend_minus_weekday": -13.0,
-   "daily_trend_aqi_per_day": -5.38,
+   "dominant_period_hours": 12.0,
+   "share_of_variance_near_24h_pct": 6.7,
+   "weekend_minus_weekday": -13.1,
+   "daily_trend_aqi_per_day": -5.34,
    "worst_day": {
     "date": "2026-12-09",
     "mean": 59.3
    },
    "best_day": {
-    "date": "2026-12-21",
+    "date": "2026-12-20",
     "mean": 14.5
    },
    "cycle_type": "Hai đỉnh: trưa & đêm khuya/rạng sáng",
@@ -1767,7 +1788,6 @@
    ],
    "heatmap": {
     "dates": [
-     "2026-12-07",
      "2026-12-08",
      "2026-12-09",
      "2026-12-10",
@@ -1781,7 +1801,8 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
@@ -1790,32 +1811,6 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      25.0,
-      26.9
-     ],
-     [
-      28.7,
-      33.5,
-      34.0,
-      35.5,
-      36.9,
       35.1,
       null,
       null,
@@ -2171,6 +2166,32 @@
       null,
       null,
       20.0,
+      19.3,
+      18.6
+     ],
+     [
+      17.9,
+      null,
+      null,
+      null,
+      null,
+      14.4,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -2179,7 +2200,7 @@
   },
   "Bà Rịa – Vũng Tàu": {
    "days_covered": 5,
-   "n_hours": 143,
+   "n_hours": 147,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -2200,15 +2221,16 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
       null,
-      13.0,
-      14.4,
-      15.7,
+      null,
+      null,
+      null,
       17.1,
       null,
       null,
@@ -2564,6 +2586,32 @@
       null,
       null,
       43.0,
+      40.2,
+      37.5
+     ],
+     [
+      34.8,
+      null,
+      null,
+      null,
+      null,
+      21.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -2572,7 +2620,7 @@
   },
   "Bình Dương": {
    "days_covered": 5,
-   "n_hours": 122,
+   "n_hours": 126,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -2590,14 +2638,15 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
       null,
-      23.0,
-      24.1,
+      null,
+      null,
       25.2,
       26.3,
       null,
@@ -2876,6 +2925,32 @@
       null,
       null,
       31.0,
+      28.4,
+      25.9
+     ],
+     [
+      23.3,
+      null,
+      null,
+      null,
+      13.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -2884,7 +2959,7 @@
   },
   "Bắc Giang": {
    "days_covered": 5,
-   "n_hours": 143,
+   "n_hours": 147,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -2905,15 +2980,16 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
       null,
-      55.0,
-      56.3,
-      57.5,
+      null,
+      null,
+      null,
       58.8,
       null,
       null,
@@ -3269,6 +3345,32 @@
       null,
       null,
       117.0,
+      113.8,
+      110.5
+     ],
+     [
+      107.2,
+      null,
+      null,
+      null,
+      null,
+      91.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -3277,7 +3379,7 @@
   },
   "Hà Nam": {
    "days_covered": 5,
-   "n_hours": 143,
+   "n_hours": 147,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -3298,15 +3400,16 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
       null,
-      52.0,
-      54.2,
-      56.4,
+      null,
+      null,
+      null,
       58.5,
       null,
       null,
@@ -3662,6 +3765,32 @@
       null,
       null,
       108.0,
+      115.1,
+      122.2
+     ],
+     [
+      129.4,
+      null,
+      null,
+      null,
+      null,
+      165.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -3670,9 +3799,9 @@
   },
   "Hà Nội": {
    "days_covered": 12,
-   "n_hours": 216,
+   "n_hours": 221,
    "status": "ok",
-   "mean": 58.9,
+   "mean": 59.7,
    "level_of_mean": "Trung bình",
    "profile_mean": [
     85.5,
@@ -3697,8 +3826,8 @@
     53.3,
     60.6,
     81.2,
-    67.5,
-    63.2
+    75.7,
+    75.3
    ],
    "profile_median": [
     70.6,
@@ -3723,8 +3852,8 @@
     39.4,
     39.6,
     77.7,
-    64.2,
-    69.1
+    75.5,
+    70.3
    ],
    "profile_p90": [
     152.1,
@@ -3749,8 +3878,8 @@
     111.1,
     129.9,
     124.4,
-    112.3,
-    78.8
+    120.9,
+    109.8
    ],
    "prob_gt_100_by_hour_pct": [
     40.0,
@@ -3775,8 +3904,8 @@
     28.6,
     33.3,
     33.3,
-    28.6,
-    0.0
+    37.5,
+    16.7
    ],
    "peak_hour": 1,
    "peak_value": 89.2,
@@ -3784,22 +3913,22 @@
     {
      "hour": 0,
      "value": 85.5,
-     "prominence": 25.0,
+     "prominence": 29.0,
      "period": "đêm khuya/rạng sáng"
     }
    ],
    "cleanest_hour": 15,
    "cleanest_value": 45.1,
    "daily_amplitude": 44.1,
-   "relative_amplitude_pct": 74.8,
+   "relative_amplitude_pct": 73.9,
    "period_means": {
     "Rạng sáng (0–5h)": 66.6,
     "Sáng (6–10h)": 56.3,
     "Trưa (11–15h)": 52.6,
     "Chiều tối (16–20h)": 54.1,
-    "Đêm (21–23h)": 70.6
+    "Đêm (21–23h)": 77.4
    },
-   "peak_hour_consistency_pct": 50.0,
+   "peak_hour_consistency_pct": 58.3,
    "risky_hours_p100_ge_25pct": [
     0,
     1,
@@ -3809,13 +3938,13 @@
     21,
     22
    ],
-   "cycle_24h_autocorr": 0.15,
+   "cycle_24h_autocorr": 0.16,
    "cycle_12h_autocorr": -0.06,
    "cycle_strength": "yếu",
-   "dominant_period_hours": 23.9,
-   "share_of_variance_near_24h_pct": 7.5,
-   "weekend_minus_weekday": -11.6,
-   "daily_trend_aqi_per_day": -4.2,
+   "dominant_period_hours": 24.0,
+   "share_of_variance_near_24h_pct": 8.9,
+   "weekend_minus_weekday": -12.5,
+   "daily_trend_aqi_per_day": -3.95,
    "worst_day": {
     "date": "2026-12-09",
     "mean": 113.8
@@ -3835,7 +3964,6 @@
    ],
    "heatmap": {
     "dates": [
-     "2026-12-07",
      "2026-12-08",
      "2026-12-09",
      "2026-12-10",
@@ -3849,7 +3977,8 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
@@ -3858,32 +3987,6 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      141.0,
-      138.6
-     ],
-     [
-      136.2,
-      133.8,
-      89.0,
-      81.3,
-      73.5,
       65.8,
       null,
       null,
@@ -4239,6 +4342,32 @@
       null,
       null,
       129.5,
+      132.6,
+      135.8
+     ],
+     [
+      138.9,
+      null,
+      null,
+      null,
+      190.0,
+      117.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -4247,7 +4376,7 @@
   },
   "Hà Tĩnh": {
    "days_covered": 3,
-   "n_hours": 124,
+   "n_hours": 128,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -4268,15 +4397,16 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
-      52.0,
-      54.0,
-      56.0,
-      58.0,
+      null,
+      null,
+      null,
+      null,
       null,
       null,
       null,
@@ -4632,6 +4762,32 @@
       null,
       null,
       1.0,
+      1.0,
+      1.0
+     ],
+     [
+      1.0,
+      null,
+      null,
+      null,
+      null,
+      1.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -4640,7 +4796,7 @@
   },
   "Hưng Yên": {
    "days_covered": 5,
-   "n_hours": 143,
+   "n_hours": 147,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -4661,15 +4817,16 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
-      54.0,
-      56.4,
-      58.7,
-      61.1,
+      null,
+      null,
+      null,
+      null,
       null,
       null,
       null,
@@ -5025,6 +5182,32 @@
       null,
       null,
       145.0,
+      150.4,
+      155.8
+     ],
+     [
+      161.1,
+      null,
+      null,
+      null,
+      null,
+      188.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -5033,7 +5216,7 @@
   },
   "Long An": {
    "days_covered": 5,
-   "n_hours": 143,
+   "n_hours": 147,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -5054,15 +5237,16 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
-      32.0,
-      31.3,
-      30.7,
-      30.0,
+      null,
+      null,
+      null,
+      null,
       null,
       null,
       null,
@@ -5418,6 +5602,32 @@
       null,
       null,
       44.0,
+      44.6,
+      45.2
+     ],
+     [
+      45.9,
+      null,
+      null,
+      null,
+      null,
+      49.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -5426,7 +5636,7 @@
   },
   "Lâm Đồng": {
    "days_covered": 5,
-   "n_hours": 143,
+   "n_hours": 147,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -5447,15 +5657,16 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
       null,
-      27.0,
-      25.5,
-      23.9,
+      null,
+      null,
+      null,
       22.4,
       null,
       null,
@@ -5811,6 +6022,32 @@
       null,
       null,
       10.0,
+      10.0,
+      10.0
+     ],
+     [
+      10.0,
+      null,
+      null,
+      null,
+      null,
+      10.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -5819,7 +6056,7 @@
   },
   "Phú Thọ": {
    "days_covered": 5,
-   "n_hours": 143,
+   "n_hours": 147,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -5827,7 +6064,6 @@
    ],
    "heatmap": {
     "dates": [
-     "2026-12-07",
      "2026-12-08",
      "2026-12-09",
      "2026-12-10",
@@ -5841,38 +6077,13 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      165.0,
-      161.8
-     ],
-     [
-      158.6,
-      155.4,
       null,
       null,
       null,
@@ -6231,6 +6442,32 @@
       null,
       null,
       234.0,
+      227.1,
+      220.2
+     ],
+     [
+      213.4,
+      null,
+      null,
+      null,
+      null,
+      179.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -6239,7 +6476,7 @@
   },
   "Quảng Nam": {
    "days_covered": 5,
-   "n_hours": 143,
+   "n_hours": 147,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -6260,15 +6497,16 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
       null,
-      26.0,
-      28.9,
-      31.8,
+      null,
+      null,
+      null,
       34.7,
       null,
       null,
@@ -6624,6 +6862,32 @@
       null,
       null,
       20.0,
+      20.0,
+      20.0
+     ],
+     [
+      20.0,
+      null,
+      null,
+      null,
+      null,
+      20.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -6632,7 +6896,7 @@
   },
   "Quảng Ngãi": {
    "days_covered": 5,
-   "n_hours": 143,
+   "n_hours": 147,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -6653,15 +6917,16 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
       null,
-      29.0,
-      30.1,
-      31.2,
+      null,
+      null,
+      null,
       32.3,
       null,
       null,
@@ -7017,6 +7282,32 @@
       null,
       null,
       19.0,
+      18.5,
+      18.0
+     ],
+     [
+      17.5,
+      null,
+      null,
+      null,
+      null,
+      15.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -7025,7 +7316,7 @@
   },
   "Quảng Ninh": {
    "days_covered": 5,
-   "n_hours": 145,
+   "n_hours": 149,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -7034,7 +7325,6 @@
    ],
    "heatmap": {
     "dates": [
-     "2026-12-07",
      "2026-12-08",
      "2026-12-09",
      "2026-12-10",
@@ -7048,39 +7338,14 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      74.0,
-      61.9
-     ],
-     [
-      59.2,
-      56.6,
-      46.6,
       null,
       null,
       null,
@@ -7438,6 +7703,32 @@
       null,
       null,
       51.0,
+      49.9,
+      48.8
+     ],
+     [
+      47.6,
+      null,
+      null,
+      null,
+      null,
+      42.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -7446,7 +7737,7 @@
   },
   "TP. Hồ Chí Minh": {
    "days_covered": 5,
-   "n_hours": 144,
+   "n_hours": 148,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -7469,15 +7760,16 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
       null,
-      25.4,
-      26.2,
-      27.0,
+      null,
+      null,
+      null,
       27.8,
       null,
       null,
@@ -7833,6 +8125,32 @@
       null,
       null,
       24.7,
+      23.6,
+      22.5
+     ],
+     [
+      21.4,
+      null,
+      null,
+      null,
+      null,
+      16.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -8153,7 +8471,7 @@
   },
   "Thừa Thiên Huế": {
    "days_covered": 5,
-   "n_hours": 143,
+   "n_hours": 147,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -8161,7 +8479,6 @@
    ],
    "heatmap": {
     "dates": [
-     "2026-12-07",
      "2026-12-08",
      "2026-12-09",
      "2026-12-10",
@@ -8175,38 +8492,13 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      25.0,
-      26.9
-     ],
-     [
-      28.7,
-      30.6,
       null,
       null,
       null,
@@ -8565,6 +8857,32 @@
       null,
       null,
       19.0,
+      19.2,
+      19.5
+     ],
+     [
+      19.8,
+      null,
+      null,
+      null,
+      null,
+      21.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -8573,7 +8891,7 @@
   },
   "Tây Ninh": {
    "days_covered": 5,
-   "n_hours": 143,
+   "n_hours": 147,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -8594,15 +8912,16 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
       null,
-      69.0,
-      69.0,
-      69.0,
+      null,
+      null,
+      null,
       69.0,
       null,
       null,
@@ -8958,6 +9277,32 @@
       null,
       null,
       69.0,
+      69.0,
+      69.0
+     ],
+     [
+      69.0,
+      null,
+      null,
+      null,
+      null,
+      69.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
@@ -8966,7 +9311,7 @@
   },
   "Đà Nẵng": {
    "days_covered": 6,
-   "n_hours": 164,
+   "n_hours": 168,
    "status": "insufficient",
    "type": "province",
    "stations": [
@@ -8988,15 +9333,16 @@
      "2026-12-18",
      "2026-12-19",
      "2026-12-20",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-22"
     ],
     "values": [
      [
       null,
-      18.0,
-      34.0,
-      36.2,
-      38.4,
+      null,
+      null,
+      null,
+      null,
       51.1,
       null,
       null,
@@ -9352,6 +9698,32 @@
       null,
       null,
       35.5,
+      33.2,
+      30.9
+     ],
+     [
+      28.6,
+      null,
+      null,
+      null,
+      null,
+      17.0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
       null,
       null
      ]
