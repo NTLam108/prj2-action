@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:21:06+07:00",
+ "generated_at": "2026-12-28T15:49:51+07:00",
  "window_days": 28,
  "data_range": [
   "2026-12-07 22:00:00",
@@ -12241,79 +12241,232 @@
   }
  },
  "llm": {
-  "run_id": "20261221-145106-weekly",
-  "headline": "Quy luật chất lượng không khí Việt Nam: Đỉnh ô nhiễm lệch về đêm - sáng sớm tại miền Bắc và tính chu kỳ mạnh tại miền Trung",
-  "overview": "Dữ liệu quan trắc 12 ngày cho thấy chất lượng không khí trên toàn mạng lưới duy trì ở mức trung bình - tốt (AQI trung bình 48.6), nhưng có sự phân hóa chu kỳ rõ rệt theo không gian và thời gian. Miền Bắc và đặc biệt là Hà Nội chịu rủi ro ô nhiễm tập trung cao điểm vào ban đêm và rạng sáng (21h - 2h sáng hôm sau), với xác suất AQI vượt ngưỡng 100 lên đến 30 - 40%. Ngược lại, Miền Trung – Tây Nguyên có chất lượng không khí rất trong lành (AQI trung bình 30.5) cùng chu kỳ 24h có độ tự tương quan mạnh (0.65), đạt đỉnh nhẹ vào giữa trưa. Khu vực miền Nam và hầu hết các tỉnh thành riêng lẻ hiện chưa đủ số ngày quan trắc tối thiểu để đánh giá chu kỳ ổn định.",
+  "run_id": "20261228-154951-weekly",
+  "headline": "Ô nhiễm không khí phân hóa mạnh Bắc – Nam: Miền Bắc đạt đỉnh đêm muộn với rủi ro vượt ngưỡng 100 AQI cao, Miền Trung và Miền Nam duy trì mức Tốt với đỉnh nghiêng về sáng – trưa",
+  "overview": "Trong giai đoạn 07–28/12/2026 (19 ngày có dữ liệu, AQI thang US-EPA, giờ Việt Nam), toàn mạng lưới có AQI trung bình 52.7 (mức Trung bình) theo chu kỳ hai đỉnh sáng (7h: 54.5) và tối muộn (22h: 62.4), sạch nhất lúc 14h (42.6). Tuy nhiên, chu kỳ 24h cấp toàn mạng lưới yếu (tự tương quan 0.14; phương sai gần 24h chỉ 4.4%) do bị chi phối bởi sự đối lập giữa ba miền: Miền Bắc ô nhiễm cao vào đêm muộn (21h: 91.0), Miền Nam đạt đỉnh vào buổi sáng–trưa (10h: 51.9) còn Miền Trung – Tây Nguyên ở mức Tốt và đạt đỉnh sáng–trưa (9h: 38.0; 12h: 36.8). Cuối tuần trên toàn mạng lưới sạch hơn ngày thường (-8.4 AQI), đặc biệt rõ ở Miền Bắc (-14.2 AQI), trong khi xu hướng theo ngày tại nhiều tỉnh đồng bằng sông Hồng đang tăng nhanh (+6.5 đến +7.7 AQI/ngày). Nhiều tỉnh chỉ có 1 trạm quan trắc (như Phú Thọ, Hà Nam, Hưng Yên, Long An, Hà Tĩnh) và dữ liệu Tây Ninh bị đóng băng ở 69.0 AQI nên cần thận trọng khi suy rộng quy mô toàn tỉnh.",
   "area_insights": [
    {
-    "area": "Hà Nội",
-    "cycle_type": "Một đỉnh vào đêm khuya/rạng sáng",
-    "peak_hours": "21:00 - 02:00 (đỉnh cực đại lúc 01:00, AQI 89.2)",
-    "safest_hours": "14:00 - 16:00 (thấp nhất lúc 15:00, AQI 43.5)",
-    "insight": "Dữ liệu đo đạc ghi nhận AQI P90 vượt ngưỡng 150 vào 0h-1h sáng và xác suất vượt ngưỡng AQI 100 đạt 37-40%. Giả thuyết nguyên nhân là hiện tượng nghịch nhiệt bức xạ ban đêm trong mùa đông giữ lại chất ô nhiễm từ giao thông chiều tối muộn và hoạt động xe tải nặng, kết hợp sự lắng đọng khí quyển yếu.",
-    "recommendation": "Người dân nên đóng kín cửa và bật máy lọc không khí từ 21h tối đến sáng sớm hôm sau; hạn chế tập thể dục ngoài trời trước 7h sáng."
+    "area": "Toàn mạng lưới",
+    "cycle_type": "Hai đỉnh: sáng & tối muộn",
+    "peak_hours": "21h–22h (đỉnh 22h: 62.4 AQI) và 7h (54.5 AQI)",
+    "safest_hours": "14h (42.6 AQI), khung trưa 11h–15h (TB 48.0 AQI)",
+    "insight": "Dữ liệu 26 trạm trong 19 ngày ghi nhận AQI trung bình 52.7, dao động ngày 19.8 AQI (37.6%), độ ổn định giờ đỉnh 47.4%, chu kỳ 24h yếu (tự tương quan 0.14; phương sai gần 24h 4.4%; chu kỳ trội 13.3h) và cuối tuần thấp hơn ngày thường -8.4 AQI. Không có giờ nào vượt ngưỡng rủi ro 25% số ngày có AQI > 100 (cao nhất là 19h với 18.2% và 6h với 14.3%). Giả thuyết: hai đỉnh phản ánh sự giao thoa giữa giờ cao điểm giao thông sáng (6h–8h) ở đô thị và tích tụ chất ô nhiễm ban đêm do nghịch nhiệt mùa đông ở phía Bắc.",
+    "recommendation": "Ưu tiên các hoạt động ngoài trời toàn quốc vào đầu giờ chiều (13h–15h) khi khuếch tán khí quyển tốt nhất và theo dõi riêng cảnh báo theo từng vùng miền do biên độ chênh lệch giữa Bắc và Nam rất lớn."
    },
    {
     "area": "Miền Bắc",
-    "cycle_type": "Hai đỉnh: trưa & đêm khuya/rạng sáng",
-    "peak_hours": "20:00 - 02:00 và 11:00 - 12:00",
-    "safest_hours": "05:00 - 07:00 (thấp nhất lúc 06:00, AQI 44.4) và đầu giờ chiều",
-    "insight": "Khu vực có biên độ dao động trong ngày là 28.8 AQI với độ ổn định giờ đỉnh 50%. Bên cạnh đỉnh đêm tương tự Hà Nội, đỉnh phụ lúc 11h (AQI 54.8-60.7) có thể gắn với tích tụ khí thải từ giao thông giờ cao điểm sáng và phát thải công nghiệp trước khi lớp biên khí quyển xáo trộn mạnh vào đầu giờ chiều.",
-    "recommendation": "Lên kế hoạch thông gió nhà xưởng, trường học vào các khung giờ AQI thấp khoảng 14:00 - 16:00."
+    "cycle_type": "Một đỉnh vào tối muộn",
+    "peak_hours": "21h–22h (đỉnh 21h: 91.0 AQI; TB đêm 21h–23h: 89.0 AQI)",
+    "safest_hours": "14h (55.6 AQI), khung trưa 11h–15h (TB 62.0 AQI)",
+    "insight": "Dữ liệu 12 trạm (18 ngày) cho thấy AQI trung bình 69.8, biên độ ngày lớn (35.4 AQI), khung giờ rủi ro (xác suất >100 AQI >= 25%) trải dài từ 17h–1h và 7h, đặc biệt đỉnh điểm 21h–22h (55.6%–58.3%). Chu kỳ 24h yếu (tự tương quan 0.18; phương sai gần 24h 12.2%; chu kỳ trội 24.0h), độ ổn định giờ đỉnh 33.3%, cuối tuần giảm mạnh -14.2 AQI và xu hướng tăng +1.27 AQI/ngày (đỉnh đợt ngày 23/12 đạt 137.0). Giả thuyết: nghịch nhiệt bức xạ ban đêm tháng 12, gió yếu kết hợp phát thải giao thông – công nghiệp và đốt sinh khối làm bụi mịn bị nén sát mặt đất về đêm.",
+    "recommendation": "Người dân Miền Bắc nên hạn chế tập thể dục ngoài trời vào tối muộn (19h–0h) và sáng sớm (7h), đóng kín cửa sổ ban đêm và chuyển lịch vận động sang khung 13h–15h."
+   },
+   {
+    "area": "Miền Nam",
+    "cycle_type": "Một đỉnh vào sáng",
+    "peak_hours": "10h–11h (đỉnh 10h: 51.9 AQI; TB sáng 6h–10h: 48.4 AQI)",
+    "safest_hours": "4h (38.9 AQI), rạng sáng 0h–5h (TB 41.3 AQI)",
+    "insight": "Dữ liệu 7 trạm (12 ngày) ghi nhận AQI trung bình 45.1 (Tốt), biên độ ngày hẹp (13.0 AQI), xác suất vượt 100 AQI bằng 0% ở mọi khung giờ và độ ổn định giờ đỉnh 41.7%. Chu kỳ 24h yếu (tự tương quan 0.10; phương sai gần 24h 10.4%; chu kỳ trội 68.5h cho thấy biến động đa ngày mạnh hơn chu kỳ ngày), cuối tuần giảm nhẹ -4.9 AQI và xu hướng gần như đi ngang (+0.3 AQI/ngày). Giả thuyết: đỉnh sáng–trưa liên quan đến giao thông giờ cao điểm buổi sáng, vận chuyển khối khí ô nhiễm đô thị – công nghiệp và bức xạ mặt trời kích thích phản ứng quang hóa trước khi gió chiều thổi tan.",
+    "recommendation": "Chất lượng không khí nhìn chung thuận lợi cho sinh hoạt cả ngày; nhóm nhạy cảm có thể chọn khung sáng sớm trước 7h hoặc sau 17h để tránh giờ đỉnh 10h–12h."
    },
    {
     "area": "Miền Trung – Tây Nguyên",
-    "cycle_type": "Hai đỉnh: trưa & đêm khuya/rạng sáng",
-    "peak_hours": "11:00 - 14:00 (đỉnh lúc 12:00, AQI 44.7)",
-    "safest_hours": "20:00 - 23:00 (thấp nhất lúc 21:00, AQI 18.1)",
-    "insight": "Vùng thể hiện tính quy luật cực kỳ rõ nét với hệ số tự tương quan chu kỳ 24h lên tới 0.65 (chu kỳ mạnh). Dữ liệu hoàn toàn không ghi nhận giờ nào có xác suất AQI > 100; đỉnh trưa giả thuyết do bức xạ mặt trời kích hoạt phản ứng quang hóa hình thành bụi thứ cấp kết hợp giao thông trưa.",
-    "recommendation": "Khung giờ vàng cho các hoạt động thể thao ngoài trời là chiều tối và đêm (18h - 23h)."
+    "cycle_type": "Hai đỉnh: sáng & trưa",
+    "peak_hours": "9h–12h (đỉnh 9h: 38.0 AQI; 12h: 36.8 AQI)",
+    "safest_hours": "22h (25.1 AQI), đêm 21h–23h (TB 29.5 AQI)",
+    "insight": "Dữ liệu 7 trạm (14 ngày) cho thấy AQI trung bình 31.3 (Tốt), xác suất vượt 100 AQI bằng 0% mọi giờ, độ ổn định giờ đỉnh 42.9% và gần như không có chênh lệch cuối tuần (-0.2 AQI) hay xu hướng tăng (-0.2 AQI/ngày). Chu kỳ 24h đạt mức trung bình (tự tương quan 0.32; chu kỳ trội 24.0h; phương sai gần 24h 8.6%) với biên độ ngày 12.9 AQI. Giả thuyết: nhịp sinh hoạt đô thị – giao thông ban ngày đẩy nhẹ AQI lên vào sáng và trưa, trong khi gió biển và địa hình thông thoáng giúp không khí tự làm sạch nhanh vào chiều tối và đêm.",
+    "recommendation": "Duy trì sinh hoạt và thể thao ngoài trời bình thường suốt ngày; khung chiều tối đến đêm (19h–23h) có chất lượng không khí trong lành nhất."
    },
    {
-    "area": "Toàn mạng lưới",
-    "cycle_type": "Hai đỉnh: chiều tối & đêm khuya/rạng sáng",
-    "peak_hours": "19:00 - 21:00 và 23:00 - 01:00",
-    "safest_hours": "03:00 - 06:00 (thấp nhất lúc 04:00, AQI 38.9)",
-    "insight": "Mức trung bình chung toàn quốc là 48.6 (mức Tốt), nhưng có sự kéo dịch do mức ô nhiễm cao tại các trạm đồng bằng Bắc Bộ. Khung giờ 19h-20h có tỷ lệ vượt AQI 100 dao động 17-29% do cộng hưởng giờ tan tầm và điều kiện khí tượng suy giảm đối lưu.",
-    "recommendation": "Áp dụng theo dõi phân tầng theo vùng miền thay vì lấy trung bình toàn quốc để hướng dẫn sinh hoạt."
+    "area": "Bà Rịa – Vũng Tàu",
+    "cycle_type": "Hai đỉnh: trưa & tối muộn",
+    "peak_hours": "11h (37.7 AQI) và 22h (36.4 AQI)",
+    "safest_hours": "3h (25.0 AQI), rạng sáng 0h–5h (TB 27.1 AQI)",
+    "insight": "Dữ liệu 1 trạm (11 ngày) có AQI trung bình 31.7 (Tốt), độ ổn định giờ đỉnh 36.4%, chu kỳ 24h mạnh nhất mạng lưới về tự tương quan (0.51; chu kỳ trội 11.8h phản ánh hai đỉnh cách nhau nửa ngày; phương sai gần 24h 7.1%), không có giờ vượt 100 AQI và ổn định theo tuần (-0.4 AQI). Giả thuyết: hai đỉnh trưa và tối muộn có thể gắn với chế độ gió đất – gió biển ven bờ và hoạt động cảng biển, giao thông đô thị, nhưng độ đại diện hạn chế vì chỉ dựa trên 1 trạm tại TP. Vũng Tàu.",
+    "recommendation": "Không khí rất tốt cho các hoạt động ngoài trời và du lịch biển; chỉ cần lưu ý vệ sinh hô hấp thông thường và bổ sung thêm trạm khu vực công nghiệp Phú Mỹ để giám sát đầy đủ."
+   },
+   {
+    "area": "Bình Dương",
+    "cycle_type": "Một đỉnh vào sáng",
+    "peak_hours": "8h–9h (đỉnh 8h: 58.3 AQI; TB sáng 6h–10h: 55.5 AQI)",
+    "safest_hours": "18h (39.2 AQI), chiều tối 16h–20h (TB 42.9 AQI)",
+    "insight": "Dữ liệu 1 trạm trên ĐL Bình Dương (11 ngày) ghi nhận AQI trung bình 48.8 (Tốt), không có giờ vượt 100 AQI, độ ổn định giờ đỉnh 45.5%, chu kỳ 24h trung bình (tự tương quan 0.22; phương sai gần 24h 21.1%; chu kỳ trội 23.7h) và xu hướng giảm nhẹ -1.54 AQI/ngày, cuối tuần cao hơn nhẹ +2.8 AQI. Giả thuyết: đỉnh sáng 8h–9h trùng khớp giờ cao điểm xe tải – công nhân đi làm trên trục quốc lộ 13 trước khi lớp biên khí quyển nâng cao giúp pha loãng vào chiều tối; tuy nhiên 1 trạm ven đường chưa đại diện cho toàn tỉnh.",
+    "recommendation": "Người dân và người lao động dọc các trục giao thông lớn nên đeo khẩu trang chống bụi mịn khi di chuyển khung 7h–10h và ưu tiên tập thể dục vào chiều tối (17h–19h)."
+   },
+   {
+    "area": "Bắc Giang",
+    "cycle_type": "Hai đỉnh: trưa & tối muộn",
+    "peak_hours": "20h–21h (đỉnh 21h: 93.4 AQI) và 13h–14h (90.0–66.3 AQI)",
+    "safest_hours": "6h (36.2 AQI), sáng 6h–10h (TB 48.6 AQI)",
+    "insight": "Dữ liệu 1 trạm (11 ngày) cho thấy AQI trung bình 57.5 nhưng biên độ ngày rất lớn (57.1 AQI; 99.4%), khung giờ rủi ro gồm 13h (40.0%) và 20h–23h (33.3%–50.0%). Chu kỳ 24h yếu (tự tương quan 0.00; phương sai gần 24h 8.6%; chu kỳ trội 6.8h), độ ổn định 45.5%, cuối tuần thấp hơn hẳn ngày thường (-36.2 AQI) và xu hướng tăng nhanh +6.47 AQI/ngày (đỉnh 23/12: 154.8 AQI). Giả thuyết: chênh lệch cuối tuần cực lớn và đỉnh trưa – đêm gợi ý ảnh hưởng mạnh của hoạt động sản xuất công nghiệp, xây dựng ngày thường kết hợp nghịch nhiệt đêm; cần thêm trạm để xác nhận mức độ phổ biến toàn tỉnh.",
+    "recommendation": "Nhóm nhạy cảm nên tránh ra ngoài vào buổi tối (20h–23h) và đầu giờ chiều (13h–14h) trong các ngày làm việc giữa tuần; theo dõi sát diễn biến khi chỉ số có xu hướng tăng nhanh."
+   },
+   {
+    "area": "Hà Nam",
+    "cycle_type": "Một đỉnh vào tối muộn",
+    "peak_hours": "21h–23h (đỉnh 21h: 140.0 AQI; TB đêm 123.1 AQI)",
+    "safest_hours": "12h (58.7 AQI), sáng 6h–10h (TB 76.7 AQI)",
+    "insight": "Dữ liệu 1 trạm tại Phủ Lý (11 ngày) có AQI trung bình 86.0 (Trung bình), biên độ ngày tới 81.3 AQI, độ ổn định giờ đỉnh cao (72.7%) nhưng tự tương quan 24h yếu (0.06; chu kỳ trội 6.8h; phương sai gần 24h 10.0%) do biến động mạnh giữa các ngày (+6.56 AQI/ngày; đỉnh 23/12: 191.1 AQI). Có tới 17 giờ nằm trong nhóm rủi ro >=25%, đỉnh điểm 21h–22h (71.4%–83.3% vượt 100 AQI), và cuối tuần thấp hơn ngày thường tới -60.1 AQI. Giả thuyết: nghịch nhiệt đêm mùa đông giữ lại khí thải công nghiệp vật liệu xây dựng và giao thông ngày thường tại khu vực trũng đồng bằng; do chỉ có 1 trạm nên độ đại diện bị giới hạn tại khu vực đô thị Phủ Lý.",
+    "recommendation": "Không tập thể dục hoặc mở cửa thông gió nhà ở vào ban đêm (20h–5h sáng), đặc biệt trong các ngày làm việc; thời điểm ít rủi ro nhất trong ngày là quanh 11h–12h."
+   },
+   {
+    "area": "Hà Nội",
+    "cycle_type": "Hai đỉnh: sáng & đêm khuya/rạng sáng",
+    "peak_hours": "22h–23h (đỉnh 22h: 87.9 AQI) và 6h–7h (78.2–76.9 AQI)",
+    "safest_hours": "14h (52.5 AQI), trưa 11h–15h (TB 59.0 AQI)",
+    "insight": "Dữ liệu 5 trạm nội – ngoại thành (18 ngày) cho độ đại diện tốt nhất miền Bắc với AQI trung bình 67.8, độ ổn định giờ đỉnh 50.0%, các giờ rủi ro tập trung ở 0h–1h, 6h–7h, 11h, 13h và 19h–22h (cao nhất 22h: 41.7% vượt 100 AQI). Chu kỳ 24h yếu (tự tương quan 0.08; phương sai gần 24h 9.3%; chu kỳ trội 24.0h) do phụ thuộc các đợt thời tiết cực đoan (đỉnh 22/12: 138.2 AQI), trong khi cuối tuần sạch hơn -14.3 AQI và xu hướng tăng nhẹ +0.31 AQI/ngày. Giả thuyết: đỉnh sáng 6h–7h do giao thông giờ cao điểm đi làm khi lớp nghịch nhiệt sáng chưa tan, còn đỉnh 22h–1h do xe tải vào nội đô ban đêm và nghịch nhiệt bức xạ.",
+    "recommendation": "Người dân Thủ đô nên chuyển lịch chạy bộ buổi sáng muộn hơn hoặc sang khung 14h–15h, đeo khẩu trang lọc bụi mịn PM2.5 khi đi làm lúc 6h–8h và hạn chế mở cửa sổ sau 20h."
+   },
+   {
+    "area": "Hà Tĩnh",
+    "cycle_type": "Hai đỉnh: chiều tối & sáng",
+    "peak_hours": "3h (61.5 AQI), 15h–16h (54.8–52.1 AQI) và 10h (49.0 AQI)",
+    "safest_hours": "20h–21h (23.2 AQI), đêm 21h–23h (TB 35.0 AQI)",
+    "insight": "Dữ liệu 1 trạm tại Kỳ Phương (9 ngày) có AQI trung bình 43.1 (Tốt) nhưng dao động bất thường nhất cả nước: độ ổn định giờ đỉnh rất thấp (11.1%), chu kỳ 24h yếu (tự tương quan 0.06; phương sai gần 24h chỉ 1.4%; chu kỳ trội 86.7h), xu hướng tăng vọt +12.93 AQI/ngày và cuối tuần cao hơn ngày thường +31.8 AQI. Ngày sạch nhất (22/12: 1.4 AQI) và ngày xấu nhất (24/12: 147.3 AQI) cách nhau quá lớn, với giờ rủi ro duy nhất là 15h (25.0%). Giả thuyết: biến động đột ngột theo hướng gió mang khí thải từ khu kinh tế công nghiệp nặng lân cận hoặc lỗi hiệu chuẩn cảm biến tại trạm đơn lẻ, không đại diện cho toàn tỉnh.",
+    "recommendation": "Cần kiểm tra kỹ thuật trạm Kỳ Phương và chỉ sử dụng số liệu như cảnh báo cục bộ quanh khu vực Vũng Áng; người dân địa phương nên tránh hoạt động ngoài trời lúc 15h–16h khi có gió thổi từ khu công nghiệp."
+   },
+   {
+    "area": "Hưng Yên",
+    "cycle_type": "Một đỉnh vào tối muộn",
+    "peak_hours": "21h–22h (đỉnh 21h: 143.5 AQI; TB đêm 125.8 AQI)",
+    "safest_hours": "12h (58.8 AQI), sáng 6h–10h (TB 79.7 AQI)",
+    "insight": "Dữ liệu 1 trạm (11 ngày) ghi nhận AQI trung bình 87.1, biên độ ngày 84.7 AQI, độ ổn định 54.5% và có tới 15 khung giờ rủi ro >=25%, đỉnh điểm 21h (83.3% vượt 100 AQI). Tự tương quan 24h rất yếu (0.04; chu kỳ trội 6.8h; phương sai gần 24h 7.5%) do xu hướng tăng mạnh +7.18 AQI/ngày (đỉnh 23/12 đạt 202.2 AQI – mức Rất kém) và chênh lệch cuối tuần rất sâu (-58.2 AQI). Giả thuyết: tích tụ bụi mịn từ trục giao thông, cụm công nghiệp vùng ven Hà Nội và đốt phụ phẩm trong điều kiện nghịch nhiệt đêm; dữ liệu 1 điểm đo chỉ phản ánh khu vực trục Nguyễn Văn Linh.",
+    "recommendation": "Tránh hoàn toàn việc tập luyện ngoài trời vào buổi tối và rạng sáng (18h–3h); người cao tuổi và trẻ em cần theo dõi chỉ số theo giờ trước khi ra ngoài."
+   },
+   {
+    "area": "Long An",
+    "cycle_type": "Một đỉnh vào trưa",
+    "peak_hours": "15h (69.8 AQI), khung 13h–16h (64.3–69.8 AQI)",
+    "safest_hours": "23h (31.8 AQI), rạng sáng 0h–5h (TB 38.9 AQI)",
+    "insight": "Dữ liệu 1 trạm tại TP. Tân An (11 ngày) có AQI trung bình 47.0 (Tốt) nhưng sở hữu chu kỳ 24h mạnh và rõ nét bậc nhất dữ liệu: độ ổn định giờ đỉnh 72.7%, tự tương quan 24h đạt 0.46 (mạnh), chu kỳ trội 23.6h và phương sai gần 24h chiếm tới 39.8%. Không có giờ vượt ngưỡng rủi ro 25% (13h đạt 20.0%, 14h–15h đạt 16.7%), xu hướng tăng +2.63 AQI/ngày và cuối tuần thấp hơn -4.3 AQI. Giả thuyết: bức xạ mặt trời mạnh buổi trưa–đầu giờ chiều thúc đẩy hình thành ozon/bụi thứ cấp hoặc gió thịnh hành thổi khói bụi từ khu vực công nghiệp – đô thị TP.HCM xuống phía Tây Nam; độ đại diện giới hạn ở 1 trạm.",
+    "recommendation": "Khung giờ sạch nhất để vận động là sáng sớm (trước 8h) hoặc tối muộn (sau 21h); nhóm nhạy cảm hạn chế hoạt động gắng sức ngoài trời vào 13h–16h."
+   },
+   {
+    "area": "Lâm Đồng",
+    "cycle_type": "Ổn định – dao động trong ngày nhỏ (< 10 AQI)",
+    "peak_hours": "22h (18.9 AQI)",
+    "safest_hours": "1h (12.0 AQI)",
+    "insight": "Dữ liệu 1 trạm tại Đà Lạt (11 ngày) ghi nhận không khí sạch nhất cả nước với AQI trung bình 14.2 (Tốt), biên độ ngày chỉ 6.8 AQI, xác suất vượt 100 AQI bằng 0%, độ ổn định giờ đỉnh 72.7% và xu hướng giảm nhẹ -1.14 AQI/ngày. Tự tương quan 24h yếu (0.05; phương sai gần 24h 6.9%; chu kỳ trội 65.0h) do biến động nền quá nhỏ, cuối tuần nhỉnh hơn nhẹ (+4.2 AQI). Giả thuyết: đỉnh rất nhẹ lúc 22h (18.9 AQI) có thể do sương mù đêm cao nguyên và sinh hoạt du lịch – sưởi ấm buổi tối cuối tuần, nhưng nhìn chung độ đại diện chỉ nằm trong nội ô Đà Lạt.",
+    "recommendation": "Chất lượng không khí tuyệt vời suốt cả ngày, phù hợp mọi hoạt động thể thao và du lịch nghỉ dưỡng ngoài trời."
+   },
+   {
+    "area": "Phú Thọ",
+    "cycle_type": "Một đỉnh vào tối muộn",
+    "peak_hours": "21h–23h (đỉnh 21h: 179.2 AQI; TB đêm 154.2 AQI)",
+    "safest_hours": "9h (84.6 AQI), sáng 6h–10h (TB 94.6 AQI)",
+    "insight": "Dữ liệu 1 trạm tại TP. Việt Trì (9 ngày) có AQI trung bình cao nhất mạng lưới là 108.7 (Kém – nhóm nhạy cảm), biên độ ngày cực đại 94.6 AQI và 23/24 giờ nằm trong nhóm rủi ro >=25% (riêng 21h đạt 100% số ngày vượt 100 AQI). Độ ổn định giờ đỉnh 33.3%, tự tương quan 24h yếu (0.19; phương sai gần 24h 8.2%; chu kỳ trội 8.0h), xu hướng tăng mạnh +7.67 AQI/ngày (đỉnh 22/12: 182.5 AQI) và cuối tuần giảm sốc -70.0 AQI so với ngày thường. Giả thuyết: địa hình lòng chảo hợp lưu sông dễ tích tụ nghịch nhiệt kết hợp phát thải công nghiệp – xây dựng ngày thường; tuy nhiên cần thêm trạm để đánh giá toàn tỉnh.",
+    "recommendation": "Nhóm nhạy cảm tại Việt Trì nên tránh hoạt động ngoài trời gần như cả ngày trong giai đoạn ô nhiễm cao, đặc biệt từ 15h đến 0h; bật máy lọc không khí trong nhà và chỉ thông gió ngắn lúc 9h–11h."
+   },
+   {
+    "area": "Quảng Nam",
+    "cycle_type": "Hai đỉnh: trưa & đêm khuya/rạng sáng",
+    "peak_hours": "16h (33.2 AQI), 13h (32.5 AQI) và 0h–1h (28.5–31.0 AQI)",
+    "safest_hours": "20h (22.6 AQI), sáng 6h–10h (TB 26.1 AQI)",
+    "insight": "Dữ liệu 1 trạm (11 ngày) cho thấy AQI trung bình 28.5 (Tốt), biên độ ngày nhỏ (10.5 AQI), 0% giờ vượt 100 AQI, độ ổn định giờ đỉnh rất thấp (9.1%) và gần như không đổi cuối tuần (+1.3 AQI) hay theo ngày (+0.5 AQI/ngày). Chu kỳ 24h yếu (tự tương quan 0.06; phương sai gần 24h 1.3%; chu kỳ trội 43.3h). Giả thuyết: chất lượng không khí nền rất sạch và dao động nhỏ mang tính ngẫu nhiên theo gió địa phương và giao thông nhẹ; 1 trạm nội thị chưa đại diện cho các khu công nghiệp Chu Lai hoặc vùng núi.",
+    "recommendation": "Người dân có thể sinh hoạt ngoài trời bình thường mọi thời điểm trong ngày mà không gặp rủi ro ô nhiễm không khí."
+   },
+   {
+    "area": "Quảng Ngãi",
+    "cycle_type": "Một đỉnh vào chiều tối",
+    "peak_hours": "18h–20h (đỉnh 19h: 37.0 AQI)",
+    "safest_hours": "3h (19.8 AQI), rạng sáng 0h–5h (TB 24.8 AQI)",
+    "insight": "Dữ liệu 1 trạm tại TP. Quảng Ngãi (11 ngày) ghi nhận AQI trung bình 28.4 (Tốt), biên độ ngày 17.1 AQI, không có giờ vượt 100 AQI, độ ổn định giờ đỉnh 27.3%, không có khác biệt cuối tuần (0.0 AQI) và xu hướng giảm nhẹ -0.35 AQI/ngày. Chu kỳ 24h đạt mức trung bình (tự tương quan 0.29; phương sai gần 24h 16.3%; chu kỳ trội 23.6h). Giả thuyết: đỉnh nhẹ vào 18h–20h phản ánh giờ cao điểm giao thông tan tầm và sinh hoạt dân cư buổi tối khi tốc độ gió giảm; dữ liệu 1 trạm chưa phản ánh khu lọc hóa dầu Dung Quất.",
+    "recommendation": "Điều kiện không khí rất tốt; có thể ưu tiên chạy bộ sáng sớm (5h–7h) khi nền bụi ở mức thấp nhất."
+   },
+   {
+    "area": "Quảng Ninh",
+    "cycle_type": "Hai đỉnh: trưa & tối muộn",
+    "peak_hours": "21h (51.4 AQI) và 15h (48.7 AQI)",
+    "safest_hours": "5h (30.4 AQI), rạng sáng 0h–5h (TB 35.6 AQI)",
+    "insight": "Dữ liệu 2 trạm Minh Thành và Cẩm Phả (11 ngày) ghi nhận AQI trung bình 39.1 (Tốt), 0% giờ vượt 100 AQI, độ ổn định giờ đỉnh khá cao (54.5%), chu kỳ 24h yếu (tự tương quan 0.11; phương sai gần 24h 12.4%; chu kỳ trội 23.6h), cuối tuần thấp hơn ngày thường -12.1 AQI và xu hướng tăng +2.28 AQI/ngày. Giả thuyết: khác với đồng bằng Bắc Bộ bị nghịch nhiệt suốt đêm, địa hình ven vịnh giúp Quảng Ninh thoáng khí vào rạng sáng (5h sạch nhất) và chỉ tăng nhẹ vào giờ vận tải/khai khoáng buổi trưa (15h) và tối (21h).",
+    "recommendation": "Không khí nhìn chung trong lành; khung sáng sớm (5h–8h) lý tưởng cho các hoạt động thể chất ngoài trời, đặc biệt vào cuối tuần."
+   },
+   {
+    "area": "TP. Hồ Chí Minh",
+    "cycle_type": "Một đỉnh vào trưa",
+    "peak_hours": "10h–12h (đỉnh 12h: 52.2 AQI; 11h: 49.4 AQI)",
+    "safest_hours": "1h (31.5 AQI), rạng sáng 0h–5h (TB 34.9 AQI)",
+    "insight": "Dữ liệu 3 trạm (Q.3, Thủ Đức, Nhà Bè trong 12 ngày) cho độ đại diện khá tốt với AQI trung bình 39.8 (Tốt), biên độ ngày 20.7 AQI (52.0%), độ ổn định giờ đỉnh 41.7%, cuối tuần sạch hơn -9.0 AQI và xu hướng tăng nhẹ +0.5 AQI/ngày. Chu kỳ 24h yếu (tự tương quan 0.13; phương sai gần 24h 11.8%; chu kỳ trội 68.2h), không có giờ rủi ro >=25% (12h có 12.5% vượt 100 AQI). Giả thuyết: tích tụ khí thải giao thông từ cao điểm sáng kéo dài sang trưa kết hợp bức xạ mặt trời mạnh tạo đỉnh lúc 10h–12h trước khi gió Đông Nam buổi chiều thổi tan.",
+    "recommendation": "Người dân TP.HCM nên tập thể dục vào sáng sớm (5h–7h) hoặc chiều muộn sau 17h; hạn chế vận động ngoài trời cường độ cao vào giữa trưa (10h–13h) những ngày nắng nóng ít gió."
+   },
+   {
+    "area": "Thái Bình",
+    "cycle_type": "Chưa đủ dữ liệu (insufficient)",
+    "peak_hours": "Không xác định (chỉ có 4 ngày dữ liệu)",
+    "safest_hours": "Không xác định",
+    "insight": "Trạm Cầu Thái Bình mới ghi nhận 4 ngày (149 giờ), chưa đạt ngưỡng tối thiểu 7 ngày nên hệ thống đánh dấu không đủ dữ liệu để tính quy luật chu kỳ ngày. Không thể suy luận hay phân tích xu hướng từ chuỗi dữ liệu quá ngắn này.",
+    "recommendation": "Tiếp tục thu thập tối thiểu đủ 7–14 ngày liên tục trước khi đánh giá quy luật ô nhiễm và khuyến cáo cho khu vực Thái Bình."
+   },
+   {
+    "area": "Thừa Thiên Huế",
+    "cycle_type": "Một đỉnh vào chiều tối",
+    "peak_hours": "20h (39.9 AQI), khung chiều tối 16h–20h (TB 34.3 AQI)",
+    "safest_hours": "0h (16.8 AQI), đêm 21h–23h (TB 23.2 AQI)",
+    "insight": "Dữ liệu 1 trạm tại 83 Hùng Vương (8 ngày) có AQI trung bình 30.2 (Tốt), 0% giờ vượt 100 AQI, độ ổn định giờ đỉnh thấp (12.5%), chu kỳ 24h trung bình (tự tương quan 0.31; phương sai gần 24h 11.4%; chu kỳ trội 23.6h), cuối tuần thấp hơn -10.2 AQI và xu hướng tăng +3.03 AQI/ngày. Giả thuyết: đỉnh 20h gắn với giao thông nội đô buổi tối kết hợp độ ẩm cao đầu đêm trước khi lắng dịu vào nửa đêm (0h); dữ liệu 8 ngày và 1 trạm có độ đại diện hạn chế.",
+    "recommendation": "Chất lượng không khí tốt cho mọi hoạt động; khung giờ sáng sớm và sau 21h có mức bụi mịn thấp nhất."
+   },
+   {
+    "area": "Tây Ninh",
+    "cycle_type": "Ổn định – dao động trong ngày nhỏ (< 10 AQI) [Nghi ngờ treo cảm biến]",
+    "peak_hours": "Cố định 69.0 AQI mọi giờ",
+    "safest_hours": "Cố định 69.0 AQI mọi giờ",
+    "insight": "Dữ liệu 1 trạm Trần Hưng Đạo trong 11 ngày (247 giờ) trả về giá trị bất biến 69.0 AQI cho mọi giờ (biên độ 0.0; ngày xấu nhất và tốt nhất đều 69.0; tự tương quan null). Độ ổn định giờ đỉnh 90.9% chỉ là hệ quả giả tạo của chuỗi dữ liệu phẳng. Giả thuyết: trạm quan trắc bị treo cảm biến, kẹt luồng dữ liệu hoặc gửi giá trị mặc định, không phản ánh thực tế chất lượng không khí tỉnh Tây Ninh.",
+    "recommendation": "Loại bỏ số liệu Tây Ninh khỏi phân tích vận hành và kiểm tra bảo trì ngay cảm biến/đường truyền tại trạm Trần Hưng Đạo."
+   },
+   {
+    "area": "Đà Nẵng",
+    "cycle_type": "Hai đỉnh: sáng & tối muộn",
+    "peak_hours": "10h (42.0 AQI) và 22h (34.7 AQI)",
+    "safest_hours": "0h (28.2 AQI), chiều tối 16h–20h (TB 30.1 AQI)",
+    "insight": "Dữ liệu 2 trạm (12 ngày) cho thấy AQI trung bình 34.1 (Tốt), biên độ ngày 13.8 AQI, 0% giờ vượt 100 AQI, độ ổn định giờ đỉnh 33.3%, không chênh lệch cuối tuần (+0.1 AQI) và xu hướng đi ngang (+0.33 AQI/ngày). Chu kỳ 24h đạt mức trung bình (tự tương quan 0.30; chu kỳ trội 24.0h; phương sai gần 24h 17.9%). Giả thuyết: đỉnh sáng 9h–10h phản ánh giao thông nội thị buổi sáng, trong khi đỉnh phụ 22h có thể do chuyển hướng gió đất – gió biển ban đêm làm tích tụ nhẹ khí thải đô thị.",
+    "recommendation": "Không khí sạch và ổn định; người dân có thể tập thể dục thoải mái vào chiều tối (16h–20h) hoặc sáng sớm trước 8h."
    }
   ],
-  "cross_region_comparison": "So sánh Bắc - Trung - Nam cho thấy sự phân hóa cực kỳ sâu sắc về biên độ và quy luật: Miền Bắc có nền AQI cao nhất (56.9, nhiều thời điểm chạm ngưỡng kém), đỉnh ô nhiễm rơi vào ban đêm và rạng sáng do điều kiện nghịch nhiệt mùa đông điển hình. Miền Trung - Tây Nguyên duy trì chất lượng vượt trội (trung bình 30.5), quy luật 24h rất đều đặn và sạch nhất vào ban đêm - hoàn toàn trái ngược với miền Bắc. Riêng Miền Nam (bao gồm TP.HCM, Bình Dương, Long An...) chỉ có dữ liệu 5 ngày quan trắc (chưa đủ ngưỡng tin cậy 7 ngày) nên chu kỳ mang tính sơ bộ, cần bổ sung chuỗi thời gian để đưa ra so sánh chính xác.",
+  "cross_region_comparison": "So sánh Bắc – Trung – Nam cho thấy sự phân hóa rõ rệt cả về mức nền ô nhiễm, pha chu kỳ ngày và quy luật cuối tuần. Về mức độ ô nhiễm: Miền Bắc cao nhất (TB 69.8 AQI; có 10 khung giờ rủi ro >=25% vượt 100 AQI và nhiều tỉnh vượt ngưỡng Kém vào ban đêm như Phú Thọ 179.2, Hưng Yên 143.5, Hà Nam 140.0), tiếp theo là Miền Nam (TB 45.1 AQI, Tốt) và sạch nhất là Miền Trung – Tây Nguyên (TB 31.3 AQI, Tốt). Về pha chu kỳ trong ngày: Miền Bắc mang đặc trưng 'đỉnh đơn tối muộn' (21h–22h, riêng Hà Nội thêm đỉnh phụ 7h) và sạch nhất lúc 14h nhờ đối lưu ban ngày phá vỡ nghịch nhiệt; ngược lại, Miền Nam và Miền Trung – Tây Nguyên lại sạch vào đêm–rạng sáng (22h–4h) và đạt đỉnh vào ban ngày (Miền Nam đỉnh sáng–trưa 10h–15h; Miền Trung đỉnh 9h–12h hoặc chiều tối tại Huế, Quảng Ngãi). Về độ mạnh chu kỳ 24h: Miền Trung – Tây Nguyên có tính lặp lại 24h ổn định nhất cấp vùng (tự tương quan 0.32), trong khi một số tỉnh đơn trạm phía Nam có chu kỳ 24h rất mạnh như Bà Rịa – Vũng Tàu (0.51) và Long An (0.46; 39.8% phương sai); ngược lại, Miền Bắc tự tương quan 24h yếu (0.18) dù biên độ ngày lớn (35.4 AQI) do bị các đợt ô nhiễm nhiều ngày chi phối (xu hướng +1.27 AQI/ngày). Về hiệu ứng cuối tuần: Miền Bắc giảm rất mạnh vào cuối tuần (-14.2 AQI, cá biệt Phú Thọ -70.0, Hà Nam -60.1, Hưng Yên -58.2), Miền Nam giảm nhẹ (-4.9 AQI), còn Miền Trung – Tây Nguyên hầu như không đổi (-0.2 AQI), cho thấy tác động áp đảo của giao thông – công nghiệp ngày thường kết hợp khí tượng mùa đông ở phía Bắc.",
   "recommendations": [
    {
-    "audience": "Người dân đô thị miền Bắc (Hà Nội và phụ cận)",
+    "audience": "Người dân Miền Bắc (đặc biệt Phú Thọ, Hưng Yên, Hà Nam, Bắc Giang, Hà Nội)",
     "priority": "Cao",
-    "action": "Tránh tập thể dục ngoài trời vào sáng sớm và đêm khuya; sử dụng khẩu trang lọc bụi mịn P2.5 khi ra đường sau 20h",
-    "when": "20:00 đến 07:00 hôm sau",
-    "reason": "Xác suất chất lượng không khí kém (AQI > 100) tập trung cao nhất vào ban đêm và sáng sớm do nghịch nhiệt khí quyển."
+    "action": "Tránh tập thể dục ngoài trời vào buổi tối và sáng sớm; đóng cửa sổ ban đêm, sử dụng máy lọc không khí và đeo khẩu trang lọc bụi mịn PM2.5 khi ra đường giờ cao điểm",
+    "when": "19h00–01h00 và 06h00–08h00 (tập trung các ngày làm việc giữa tuần; chuyển lịch vận động ngoài trời sang 13h00–15h00)",
+    "reason": "Khung 21h–22h tại Miền Bắc có xác suất vượt 100 AQI tới 55.6%–58.3%, đặc biệt Phú Thọ (100% lúc 21h), Hà Nam và Hưng Yên (83.3% lúc 21h), trong khi 14h là giờ sạch nhất trong ngày"
    },
    {
-    "audience": "Trường học và cơ sở giáo dục mầm non miền Bắc",
+    "audience": "Người dân Miền Nam (TP.HCM, Bình Dương, Long An)",
     "priority": "Trung bình",
-    "action": "Bố trí hoạt động thể chất ngoài trời vào đầu giờ chiều (14h - 16h) thay vì sáng sớm",
-    "when": "14:00 - 16:00",
-    "reason": "Khung giờ chiều có độ xáo trộn khí quyển tốt nhất trong ngày, AQI ghi nhận ở mức đáy."
+    "action": "Chủ động điều chỉnh giờ vận động ngoài trời cường độ cao và đeo khẩu trang chống bụi khi di chuyển trên trục giao thông chính",
+    "when": "08h00–12h00 tại Bình Dương và TP.HCM; 13h00–16h00 tại Long An (ưu tiên vận động lúc 05h00–07h00 hoặc sau 17h00)",
+    "reason": "Đỉnh ô nhiễm Miền Nam rơi vào sáng–trưa (10h: 51.9 AQI toàn vùng; Long An đạt 69.8 AQI lúc 15h với chu kỳ 24h mạnh 39.8% phương sai)"
    },
    {
-    "audience": "Cơ quan quản lý giao thông và môi trường đô thị",
-    "priority": "Cao",
-    "action": "Kiểm soát nghiêm ngặt khí thải xe tải hạng nặng và xe bồn đi xuyên tâm đô thị",
-    "when": "21:00 - 05:00",
-    "reason": "Khung giờ xe tải được phép vào nội đô trùng khớp chính xác với thời điểm AQI tăng vọt ban đêm tại Hà Nội."
+    "audience": "Người dân Miền Trung – Tây Nguyên",
+    "priority": "Thấp",
+    "action": "Duy trì sinh hoạt và thể thao ngoài trời bình thường; riêng khu vực gần KKT Vũng Áng (Hà Tĩnh) theo dõi cảnh báo theo giờ",
+    "when": "Cả ngày (tốt nhất từ 19h00–23h00; lưu ý 15h00–16h00 tại Hà Tĩnh khi có đợt tăng đột biến)",
+    "reason": "Toàn vùng duy trì mức Tốt (TB 31.3 AQI, 0% vượt 100 AQI), chỉ riêng trạm Kỳ Phương (Hà Tĩnh) ghi nhận biến động bất thường 25% vượt 100 AQI lúc 15h"
    },
    {
-    "audience": "Đơn vị vận hành trạm quan trắc môi trường",
+    "audience": "Cơ quan quản lý môi trường & Giao thông đô thị Miền Bắc",
     "priority": "Cao",
-    "action": "Khắc phục đường truyền và tỷ lệ hoàn thành dữ liệu tại miền Nam và các trạm địa phương",
-    "when": "Ngay lập tức",
-    "reason": "17/21 đơn vị hành chính/vùng chưa đạt điều kiện tối thiểu 7 ngày quan trắc liên tục để phân tích chu kỳ."
+    "action": "Tăng cường kiểm soát khí thải công nghiệp, công trường xây dựng, phân luồng xe tải nặng ban đêm và xử lý đốt sinh khối",
+    "when": "Tập trung từ Thứ Hai đến Thứ Sáu, đặc biệt khung 17h00–23h00 trong các đợt thời tiết nghịch nhiệt tháng 12",
+    "reason": "AQI ngày thường cao hơn cuối tuần từ 14.2 AQI (Miền Bắc) đến 58–70 AQI (Hưng Yên, Hà Nam, Phú Thọ) và xu hướng đang tăng +6.5 đến +7.7 AQI/ngày"
+   },
+   {
+    "audience": "Đơn vị vận hành mạng lưới quan trắc",
+    "priority": "Cao",
+    "action": "Kiểm tra, hiệu chuẩn khẩn cấp trạm Tây Ninh (dữ liệu đóng băng 69.0 AQI), kiểm định trạm Hà Tĩnh (dao động cực đoan) và bổ sung trạm tại các tỉnh chỉ có 1 điểm đo cũng như khắc phục thiếu dữ liệu ở Thái Bình",
+    "when": "Ngay lập tức trong kỳ bảo trì tháng 12/2026 – 01/2027",
+    "reason": "Tây Ninh bị treo chuỗi 247 giờ liên tiếp ở mức 69.0; Thái Bình mới có 4 ngày (insufficient); 15/18 tỉnh thành chỉ có 1 trạm nên độ đại diện không gian hạn chế"
    }
   ],
   "data_quality_notes": [
-   "Dữ liệu Miền Nam và TP.HCM chỉ thu thập được 4-5 ngày (< 7 ngày), dẫn đến trạng thái 'insufficient'; chưa đủ cơ sở toán học để khẳng định chu kỳ 24h chuẩn xác.",
-   "16 tỉnh/thành phố riêng rẽ (như Vũng Tàu, Bình Dương, Bắc Giang, Đà Nẵng...) có số ngày khả dụng từ 1-5 ngày, tính đại diện không gian và chu kỳ bị hạn chế lớn.",
-   "Bộ dữ liệu chỉ có 2 trạm đại diện cho Đà Nẵng và 3 trạm cho TP.HCM, mật độ trạm mỏng so với quy mô đô thị, cần thận trọng khi ngoại suy cho toàn thành phố."
+   "Dữ liệu trạm Tây Ninh – Trần Hưng Đạo bị đóng băng ở đúng 69.0 AQI trong toàn bộ 11 ngày (247 giờ), làm sai lệch chỉ số ổn định giờ đỉnh (90.9%) và cần loại khỏi các phân tích quy luật thực tế.",
+   "Tỉnh Thái Bình (Cầu Thái Bình) chỉ có 4 ngày dữ liệu (149 giờ), không đạt ngưỡng tối thiểu 7 ngày nên trạng thái là insufficient, không đủ căn cứ rút ra chu kỳ.",
+   "Độ đại diện không gian hạn chế ở cấp tỉnh: 15 trong tổng số 18 tỉnh/thành có dữ liệu chỉ dựa trên duy nhất 1 trạm quan trắc (như Phú Thọ, Hà Nam, Hưng Yên, Long An, Hà Tĩnh, Đà Lạt, Huế, Quảng Nam, Quảng Ngãi, Bình Dương, Vũng Tàu, Bắc Giang), chưa phản ánh đầy đủ sự khác biệt giữa khu đô thị, khu công nghiệp và nông thôn.",
+   "Trạm Hà Tĩnh (Kỳ Phương) có độ lệch cực đoan giữa ngày sạch nhất (1.4 AQI) và xấu nhất (147.3 AQI) trong chỉ 9 ngày đo, tạo xu hướng giả định +12.93 AQI/ngày và độ ổn định rất thấp (11.1%), cần kiểm tra chất lượng cảm biến.",
+   "Cửa sổ dữ liệu kéo dài 19 ngày thực đo trong tháng 12 (mùa đông miền Bắc, mùa khô miền Nam), nên quy luật thu được phản ánh đặc trưng thời tiết mùa này và có thể thay đổi theo mùa gió."
   ],
-  "report_markdown": "## 1. Tóm tắt\nTrong đợt quan trắc từ 07/12 đến 21/12/2026, chất lượng không khí trên mạng lưới quan trắc quốc gia nhìn chung ở mức trung bình - tốt (AQI trung bình 48.6). Tuy nhiên, đặc tính chu kỳ ngày đêm thể hiện sự tương phản rõ nét giữa các vùng khí hậu. Miền Bắc và thủ đô Hà Nội trải qua pha ô nhiễm nghiêm trọng lệch hẳn về khung giờ đêm khuya và rạng sáng (đỉnh cực đại AQI 73.2 - 89.2 lúc 0h-1h), trong khi ban ngày không khí cải thiện hơn. Ngược lại, Miền Trung – Tây Nguyên giữ chất lượng không khí trong lành (AQI trung bình 30.5), chu kỳ tuần hoàn 24 giờ rất chặt chẽ với giờ sạch nhất rơi vào ban đêm.\n\n## 2. Quy luật theo khu vực\n\n| Khu vực | Kiểu chu kỳ | Giờ đỉnh | Giờ sạch | Độ ổn định (Consistency) | Độ mạnh chu kỳ |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **Toàn mạng lưới** | Hai đỉnh: chiều tối & đêm | 20:00 (AQI 61.0) | 04:00 (AQI 38.9) | 33.3% | Trung bình (Autocorr 0.23) |\n| **Miền Bắc** | Hai đỉnh: trưa & rạng sáng | 00:00 (AQI 73.2) | 06:00 (AQI 44.4) | 50.0% | Trung bình (Autocorr 0.23, chu kỳ 23.2h) |\n| **Hà Nội** | Một đỉnh rạng sáng | 01:00 (AQI 89.2) | 15:00 (AQI 43.5) | 50.0% | Yếu (Autocorr 0.14) |\n| **Miền Trung – TN** | Hai đỉnh: trưa & đêm | 12:00 (AQI 44.7) | 21:00 (AQI 18.1) | 14.3% | Mạnh (Autocorr 0.65, chu kỳ 12h/24h) |\n| **Miền Nam** | *Chưa đủ dữ liệu chuẩn hóa* | *N/A* | *N/A* | *N/A* | *Chưa đánh giá (<7 ngày)* |\n\n### Diễn giải chi tiết và phân biệt dữ liệu - giả thuyết:\n- **Hà Nội và Miền Bắc:**\n  - *Dữ liệu thực nghiệm:* Tỷ lệ xuất hiện AQI > 100 tại Hà Nội từ 19h đến 02h sáng hôm sau dao động từ 28.6% đến 40.0%, với P90 đạt từ 110 đến 152. Giờ sạch nhất rơi vào 14h-16h (AQI ~43.5).\n  - *Giả thuyết nguyên nhân:* Đỉnh ô nhiễm ban đêm phản ánh sự kết hợp giữa hiện tượng nghịch nhiệt bức xạ tầng thấp vào mùa đông (lớp xáo trộn bị nén ép sát mặt đất) và phát thải từ dòng xe tải trọng nặng chở vật liệu xây dựng, hàng hóa được phép hoạt động nội đô sau 21h. Vào buổi chiều, đối lưu nhiệt phát triển mạnh giúp phát tán chất ô nhiễm lên cao.\n- **Miền Trung – Tây Nguyên:**\n  - *Dữ liệu thực nghiệm:* Tỷ lệ AQI > 100 là 0.0% trong suốt tất cả các giờ. Biên độ dao động tương đối lên đến 87.1%. Đỉnh ô nhiễm nhẹ diễn ra lúc 12:00 trưa (AQI 44.7) và sạch nhất vào 21:00 (AQI 18.1).\n  - *Giả thuyết nguyên nhân:* Gió biển ven bờ và địa hình cao nguyên tạo điều kiện khuếch tán mạnh vào ban đêm. Đỉnh trưa có thể do hoạt động giao thông cục bộ kết hợp bức xạ mặt trời mạnh kích thích hình thành sol khí thứ cấp.\n\n## 3. So sánh vùng miền\n- **Bắc so với Trung:** Có sự nghịch pha rõ ràng về thời điểm chất lượng không khí tối ưu. Trong khi miền Trung sạch nhất vào ban đêm (AQI < 25), thì miền Bắc lại ô nhiễm nặng nhất vào ban đêm và rạng sáng (AQI 70 - 90). AQI trung bình miền Bắc cao gần gấp đôi miền Trung (56.9 so với 30.5).\n- **Khác biệt ngày thường và cuối tuần:** Tại Miền Trung – Tây Nguyên, chất lượng ngày cuối tuần tốt hơn rõ rệt ngày trong tuần (chênh lệch -19.5 điểm AQI), giả thuyết do giảm tải lưu lượng giao thông công sở và xe tải dịch vụ. Hà Nội cũng ghi nhận cuối tuần sạch hơn trong tuần (-10.2 điểm AQI).\n- **Miền Nam:** Do chuỗi số liệu bị gián đoạn (chỉ có 5 ngày dữ liệu), chưa thể so sánh một cách chặt chẽ theo các chỉ số tự tương quan và phổ dao động.\n\n## 4. Khung giờ khuyến nghị cho người dân\n- **Tại miền Bắc (Hà Nội, Phú Thọ, Hưng Yên, Bắc Giang...):**\n  - *Khung giờ an toàn để thông khí và hoạt động ngoài trời:* **13:30 - 16:30**.\n  - *Khung giờ rủi ro cao:* **20:00 - 06:00 sáng hôm sau**. Tránh tập thể dục ngoài trời vào tờ mờ sáng hoặc chạy bộ đêm; nên đóng cửa sổ kính hướng mặt đường từ chiều tối.\n- **Tại miền Trung – Tây Nguyên (Đà Nẵng, Huế, Quảng Nam, Đà Lạt...):**\n  - Không gian an toàn xuyên suốt cả ngày. Khung giờ lý tưởng nhất cho thể thao ngoài trời là **17:30 - 22:00**.\n\n## 5. Khuyến nghị quản lý\n- **Điều tiết giao thông vận tải:** Rà soát và áp dụng chuẩn phát thải khí thải nghiêm ngặt hơn đối với đội xe tải nặng, xe công trình lưu thông ban đêm qua các đô thị miền Bắc.\n- **Kiểm soát đốt sinh khối và thi công ban đêm:** Tăng cường tuần tra phát hiện hoạt động đốt rác thải sinh hoạt, phế phẩm nông nghiệp vào chiều muộn và ban đêm – thời điểm lớp nghịch nhiệt ngăn cản sự phát tán khói bụi.\n- **Lập kế hoạch cảnh báo sớm:** Thiết lập kịch bản dự báo dựa trên chu kỳ ngày đêm: tự động kích hoạt thông điệp cảnh báo sức khỏe trên các ứng dụng thông minh đô thị từ 19:00 hàng ngày khi có dự báo nghịch nhiệt.\n\n## 6. Hạn chế\n- **Tính đại diện không gian hạn chế:** Đa số các tỉnh chỉ có duy nhất 1 trạm quan trắc (Hà Nam, Hưng Yên, Bắc Giang, Thái Bình, Lâm Đồng, Tây Ninh...), chưa phản ánh được sự biến thiên nồng độ trong toàn tỉnh.\n- **Thiếu hụt dữ liệu dài hạn:** Toàn bộ dữ liệu chỉ gói gọn trong cửa sổ quan sát 12 ngày mùa đông tháng 12/2026. Chu kỳ ô nhiễm mùa đông chịu ảnh hưởng áp cao lạnh lục địa và nghịch nhiệt bức xạ, không đại diện cho mùa hè hoặc cả năm.\n- **Dữ liệu khu vực phía Nam bị khuyết:** Miền Nam và TP.HCM không đạt yêu cầu tối thiểu 7 ngày quan trắc hợp lệ trong giai đoạn đánh giá, làm giảm tính toàn diện trong phân tích so sánh quốc gia."
+  "report_markdown": "## 1. Tóm tắt\n\nPhân tích dữ liệu quan trắc chất lượng không khí (chỉ số AQI thang US-EPA, theo giờ Việt Nam) trong giai đoạn **07/12 – 28/12/2026** (19 ngày thực đo, 26 trạm trên toàn mạng lưới) cho thấy:\n\n- **Quy luật chung toàn mạng lưới:** AQI trung bình đạt **52.7** (mức *Trung bình*), thể hiện chu kỳ **hai đỉnh** vào **sáng (7h: 54.5)** và **tối muộn (22h: 62.4)**, sạch nhất lúc **14h (42.6)**. Độ ổn định giờ đỉnh đạt **47.4%**, chu kỳ 24h yếu (tự tương quan **0.14**, phương sai gần 24h chỉ **4.4%**) do chịu chi phối bởi sự trái ngược pha chu kỳ giữa Bắc – Trung – Nam.\n- **Phân hóa Bắc – Trung – Nam:** **Miền Bắc** có mức ô nhiễm cao nhất (**69.8 AQI**), đỉnh vào **tối muộn (21h: 91.0 AQI)** với xác suất vượt ngưỡng 100 AQI lên tới **55.6%–58.3%** vào khung 21h–22h. Ngược lại, **Miền Nam (45.1 AQI)** và **Miền Trung – Tây Nguyên (31.3 AQI)** duy trì mức *Tốt*, sạch vào đêm–rạng sáng và đạt đỉnh nhẹ vào ban ngày (9h–15h).\n- **Khác biệt cuối tuần và xu hướng:** Cuối tuần trên toàn mạng lưới sạch hơn ngày thường **-8.4 AQI**, mạnh nhất ở **Miền Bắc (-14.2 AQI)**, cá biệt tại Phú Thọ (-70.0), Hà Nam (-60.1) và Hưng Yên (-58.2). Đồng thời, nhiều tỉnh đồng bằng Bắc Bộ ghi nhận xu hướng tăng nhanh **+6.5 đến +7.7 AQI/ngày** trong nửa cuối tháng 12.\n\n## 2. Quy luật theo khu vực\n\n*Lưu ý: Các khu vực chỉ có 1 trạm đo có độ đại diện không gian hạn chế; Tây Ninh nghi ngờ treo cảm biến (cố định 69.0 AQI); Thái Bình chưa đủ 7 ngày dữ liệu.*\n\n| Khu vực (Số trạm) | Kiểu chu kỳ | Giờ đỉnh (AQI) | Giờ sạch (AQI) | Độ ổn định | Độ mạnh chu kỳ (Autocorr 24h / Var 24h) |\n|---|---|---|---|---|---|\n| **Toàn mạng lưới** (26) | Hai đỉnh: sáng & tối muộn | 22h (62.4), 7h (54.5) | 14h (42.6) | 47.4% | Yếu (0.14 / 4.4%) |\n| **Miền Bắc** (12) | Một đỉnh vào tối muộn | 21h (91.0), 22h (90.3) | 14h (55.6) | 33.3% | Yếu (0.18 / 12.2%) |\n| **Miền Nam** (7) | Một đỉnh vào sáng | 10h (51.9), 11h (48.3) | 4h (38.9) | 41.7% | Yếu (0.10 / 10.4%) |\n| **Miền Trung – TN** (7) | Hai đỉnh: sáng & trưa | 9h (38.0), 12h (36.8) | 22h (25.1) | 42.9% | Trung bình (0.32 / 8.6%) |\n| **Phú Thọ** (1) | Một đỉnh vào tối muộn | 21h (179.2) | 9h (84.6) | 33.3% | Yếu (0.19 / 8.2%) |\n| **Hưng Yên** (1) | Một đỉnh vào tối muộn | 21h (143.5) | 12h (58.8) | 54.5% | Yếu (0.04 / 7.5%) |\n| **Hà Nam** (1) | Một đỉnh vào tối muộn | 21h (140.0) | 12h (58.7) | 72.7% | Yếu (0.06 / 10.0%) |\n| **Hà Nội** (5) | Hai đỉnh: sáng & đêm khuya/rạng sáng | 22h (87.9), 7h (76.9) | 14h (52.5) | 50.0% | Yếu (0.08 / 9.3%) |\n| **Bắc Giang** (1) | Hai đỉnh: trưa & tối muộn | 21h (93.4), 13h (90.0) | 6h (36.2) | 45.5% | Yếu (0.00 / 8.6%) |\n| **Quảng Ninh** (2) | Hai đỉnh: trưa & tối muộn | 21h (51.4), 15h (48.7) | 5h (30.4) | 54.5% | Yếu (0.11 / 12.4%) |\n| **Thái Bình** (1) | Chưa đủ dữ liệu (4 ngày) | - | - | - | - |\n| **Hà Tĩnh** (1) | Hai đỉnh: chiều tối & sáng | 3h (61.5), 15h (54.8) | 20h (23.2) | 11.1% | Yếu (0.06 / 1.4%) |\n| **Đà Nẵng** (2) | Hai đỉnh: sáng & tối muộn | 10h (42.0), 22h (34.7) | 0h (28.2) | 33.3% | Trung bình (0.30 / 17.9%) |\n| **Thừa Thiên Huế** (1) | Một đỉnh vào chiều tối | 20h (39.9) | 0h (16.8) | 12.5% | Trung bình (0.31 / 11.4%) |\n| **Quảng Nam** (1) | Hai đỉnh: trưa & đêm khuya | 16h (33.2), 1h (31.0) | 20h (22.6) | 9.1% | Yếu (0.06 / 1.3%) |\n| **Quảng Ngãi** (1) | Một đỉnh vào chiều tối | 19h (37.0) | 3h (19.8) | 27.3% | Trung bình (0.29 / 16.3%) |\n| **Lâm Đồng** (1) | Ổn định (< 10 AQI) | 22h (18.9) | 1h (12.0) | 72.7% | Yếu (0.05 / 6.9%) |\n| **Bình Dương** (1) | Một đỉnh vào sáng | 8h (58.3) | 18h (39.2) | 45.5% | Trung bình (0.22 / 21.1%) |\n| **Long An** (1) | Một đỉnh vào trưa | 15h (69.8) | 23h (31.8) | 72.7% | Mạnh (0.46 / 39.8%) |\n| **TP. Hồ Chí Minh** (3) | Một đỉnh vào trưa | 12h (52.2) | 1h (31.5) | 41.7% | Yếu (0.13 / 11.8%) |\n| **Bà Rịa – Vũng Tàu** (1) | Hai đỉnh: trưa & tối muộn | 11h (37.7), 22h (36.4) | 3h (25.0) | 36.4% | Mạnh (0.51 / 7.1%) |\n| **Tây Ninh** (1) | Ổn định [Nghi treo cảm biến] | Cố định 69.0 | Cố định 69.0 | 90.9% | Yếu (null / null) |\n\n## 3. So sánh vùng miền\n\n- **Mức độ ô nhiễm và khung giờ rủi ro:** **Miền Bắc** có AQI trung bình cao gấp 1.5 lần Miền Nam và 2.2 lần Miền Trung – Tây Nguyên (69.8 so với 45.1 và 31.3). Toàn bộ các khung giờ có xác suất vượt 100 AQI >= 25% đều tập trung ở Miền Bắc (0h–1h, 7h, 17h–23h), nghiêm trọng nhất tại Phú Thọ (23/24 giờ rủi ro, 100% lúc 21h), Hà Nam (17 giờ, 83.3% lúc 21h) và Hưng Yên (15 giờ, 83.3% lúc 21h). Miền Nam và Miền Trung không có giờ nào chạm ngưỡng rủi ro 25%.\n- **Đối lập pha chu kỳ ngày (Dữ liệu và Giả thuyết):**\n  - *Dữ liệu:* Miền Bắc đạt đỉnh vào **tối muộn (21h–22h)** và sạch nhất lúc **14h**, biên độ ngày lớn (**35.4 AQI**). Miền Nam và Miền Trung lại sạch vào **đêm – rạng sáng (22h–4h)** và đạt đỉnh vào **sáng – trưa (9h–15h)** hoặc chiều tối cục bộ.\n  - *Giả thuyết nguyên nhân:* Vào tháng 12, Miền Bắc chịu tác động mạnh của **nghịch nhiệt bức xạ ban đêm** và gió mùa yếu, khiến phát thải giao thông, công nghiệp và đốt sinh khối bị giữ sát mặt đất từ chiều tối đến rạng sáng, chỉ tan khi nắng trưa phá vỡ lớp nghịch nhiệt (14h). Tại Miền Nam và Miền Trung, nền nhiệt ban đêm ấm hơn, gió biển – gió tín phong giúp khuếch tán tốt ban đêm; đỉnh sáng–trưa chủ yếu do **giờ cao điểm giao thông**, vận chuyển bụi từ khu công nghiệp và phản ứng quang hóa dưới bức xạ mặt trời (rõ nhất ở Long An với phương sai 24h đạt 39.8%).\n- **Tính chu kỳ 24h và hiệu ứng cuối tuần:** Miền Trung – Tây Nguyên có chu kỳ 24h ổn định nhất ở cấp vùng (autocorr **0.32**), trong khi Miền Bắc có autocorr yếu (**0.18**) dù biên độ ngày lớn vì bị chi phối bởi các đợt ô nhiễm tích tụ đa ngày (xu hướng +1.27 AQI/ngày). Cuối tuần ở Miền Bắc giảm mạnh **-14.2 AQI** (giảm tới -58 đến -70 AQI ở các tỉnh công nghiệp vệ tinh), Miền Nam giảm nhẹ **-4.9 AQI**, còn Miền Trung hầu như không đổi (**-0.2 AQI**).\n\n## 4. Khung giờ khuyến nghị cho người dân\n\n- **Miền Bắc (Hà Nội, Phú Thọ, Hưng Yên, Hà Nam, Bắc Giang):**\n  - *Khung giờ nên tránh:* **19h00 – 01h00** (đỉnh rủi ro cao nhất cả ngày) và **06h00 – 08h00** (đỉnh giao thông sáng tại Hà Nội). Riêng Phú Thọ cần hạn chế ra ngoài hầu hết các khung giờ từ chiều đến sáng hôm sau trong đợt ô nhiễm cao.\n  - *Khung giờ an toàn hơn:* **13h00 – 15h00** (tại Hà Nội, Bắc Giang) hoặc **09h00 – 12h00** (tại Phú Thọ, Hà Nam, Hưng Yên) để thông gió nhanh và vận động nhẹ.\n  - *Quảng Ninh:* Thoáng sạch vào sáng sớm (**05h00 – 08h00**), tránh vận động mạnh sát mặt đường lúc 15h và 21h.\n- **Miền Nam (TP.HCM, Bình Dương, Long An, Bà Rịa – Vũng Tàu):**\n  - *Khung giờ sạch nhất:* **05h00 – 07h00** và **sau 17h00** (riêng Bình Dương sạch nhất lúc **18h00**).\n  - *Khung giờ cần lưu ý:* Nhóm nhạy cảm hạn chế tập luyện gắng sức ngoài trời lúc **08h00 – 12h00** (Bình Dương, TP.HCM) và **13h00 – 16h00** (Long An).\n- **Miền Trung – Tây Nguyên (Đà Nẵng, Huế, Quảng Nam, Quảng Ngãi, Lâm Đồng, Hà Tĩnh):**\n  - Chất lượng không khí ở mức *Tốt*, phù hợp sinh hoạt cả ngày; lý tưởng nhất là **sáng sớm (05h00 – 07h00)** và **buổi tối sau 20h00** (trừ Hà Tĩnh cần theo dõi sát khung **15h00 – 16h00**).\n\n## 5. Khuyến nghị quản lý\n\n1. **Kiểm soát phát thải trọng điểm theo khung giờ và ngày trong tuần tại Miền Bắc:** Tập trung thanh tra nguồn thải công nghiệp, che chắn công trường, điều tiết xe tải nặng vào nội đô và ngăn chặn đốt rác/phụ phẩm nông nghiệp vào **chiều tối và ban đêm các ngày Thứ Hai – Thứ Sáu** tại vùng đồng bằng sông Hồng và trung du (Phú Thọ, Hà Nam, Hưng Yên, Bắc Giang, Hà Nội).\n2. **Kích hoạt cảnh báo sớm theo đợt:** Với tốc độ tăng +6.5 đến +7.7 AQI/ngày tại các tỉnh công nghiệp phía Bắc, cần phát bản tin cảnh báo trước 24–48 giờ khi dự báo khí tượng xuất hiện nghịch nhiệt lặng gió.\n3. **Kiểm soát giao thông và bụi đường phía Nam:** Tăng cường quản lý khí thải xe tải – container trên các trục cửa ngõ (ĐL Bình Dương, cửa ngõ TP.HCM – Long An) vào khung sáng đến đầu giờ chiều.\n4. **Bảo trì và mở rộng mạng lưới quan trắc:** Kiểm tra ngay cảm biến trạm Tây Ninh (dữ liệu đóng băng 69.0), hiệu chuẩn trạm Kỳ Phương (Hà Tĩnh), đảm bảo truyền dữ liệu liên tục cho Thái Bình và bổ sung trạm tại 15 tỉnh hiện chỉ có 1 điểm đo.\n\n## 6. Hạn chế\n\n- **Độ đại diện không gian hạn chế:** 15/18 tỉnh có trạng thái `ok` chỉ sở hữu **1 trạm đo duy nhất** (ví dụ Hà Nam, Hưng Yên, Phú Thọ, Long An, Hà Tĩnh...), do đó kết quả chỉ phản ánh vi khí hậu quanh điểm đặt trạm (như trục giao thông hoặc khu dân cư trung tâm) chứ chưa đại diện toàn tỉnh.\n- **Lỗi chất lượng dữ liệu cục bộ:** Trạm **Tây Ninh** bị kẹt giá trị 69.0 AQI trong suốt 247 giờ; trạm **Thái Bình** mới có 4 ngày dữ liệu (`insufficient`); trạm **Hà Tĩnh** có độ biến động bất thường trong chuỗi ngắn 9 ngày.\n- **Tính mùa vụ:** Cửa sổ dữ liệu dài 19 ngày trong tháng 12 chỉ đại diện cho điều kiện thời tiết mùa đông ở Miền Bắc và mùa khô ở Miền Nam, không nên ngoại suy cố định cho các tháng mùa hè hoặc mùa mưa."
  }
 }
