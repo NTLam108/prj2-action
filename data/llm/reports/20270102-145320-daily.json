@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "id": "20270102-145320-daily",
+  "kind": "daily",
+  "created_at": "2027-01-02T14:53:20+07:00",
+  "data_range": [
+   "2026-12-26 09:00:00",
+   "2027-01-02 08:50:23"
+  ],
+  "n_stations": 25,
+  "model": "gemini-4-hydrogen",
+  "status": "ok",
+  "duration_s": 114.0,
+  "input_tokens": 43302,
+  "output_tokens": 1482,
+  "finish_reason": "STOP",
+  "headline": "Ô nhiễm PM2.5 duy trì mức Xấu tại Đồng bằng sông Hồng, Hà Tĩnh và Tây Ninh",
+  "overall_level": "Trung bình",
+  "risk_score": 65,
+  "n_alerts": 0
+ },
+ "headline": "Ô nhiễm PM2.5 duy trì mức Xấu tại Đồng bằng sông Hồng, Hà Tĩnh và Tây Ninh",
+ "overall_level": "Trung bình",
+ "risk_score": 65,
+ "summary": "Trong 24 giờ qua (đến 08:50 ngày 02/01/2027), AQI trung bình toàn mạng lưới đạt 68,8 (mức Trung bình, thấp hơn trung bình 7 ngày là 80,8), nhưng phân hóa rất mạnh theo vùng. Các điểm nóng tập trung ở miền Bắc và Bắc Trung Bộ với mức Xấu tại Hà Nội (UNIS 157,8), Hưng Yên (134,2; giá trị cuối 158,0), Hà Nam (125,0; giá trị cuối 155,0) và Hà Tĩnh (116,8; giá trị cuối 153,0), trong khi Tây Ninh dao động mạnh với cực đại 158,0. Miền Trung – Tây Nguyên và phần lớn Nam Bộ duy trì chất lượng không khí Tốt đến Trung bình. Dự báo 24 giờ tới, khu vực Đồng bằng sông Hồng có nguy cơ tái lập đỉnh mức Xấu đến Rất xấu về đêm và sáng sớm (UNIS Hà Nội tới 270,8), song độ tin cậy mô hình tại miền Bắc còn hạn chế do sai số backtest lớn và hiện có 4 trạm Hà Nội ngoại tuyến.",
+ "key_findings": [
+  "Trung bình toàn mạng lưới 24 giờ qua đạt AQI 68,8 (Trung bình), giảm so với mức 80,8 của cả cửa sổ 7 ngày (26/12/2026–02/01/2027), nhưng 7 trạm vẫn ghi nhận trung bình 24h từ 102,2 đến 157,8 (Kém đến Xấu).",
+  "Hà Nội – Trường Quốc tế LHQ (UNIS) là điểm ô nhiễm nhất mạng lưới: trung bình 7 ngày đạt 194,9 (P95 287,7; đỉnh 306,0 mức Nguy hại lúc 01:00 ngày 31/12), trung bình 24h qua là 157,8 và giá trị cuối lúc 08:00 ngày 02/01 là 159,0 (Xấu).",
+  "Bốn trạm Đồng bằng sông Hồng và lân cận khác duy trì mức Kém đến Xấu trong 24h qua: Hưng Yên (TB 134,2; cuối 158,0), Thái Bình (TB 130,0; cuối 100,0), Phú Thọ (TB 128,8; cuối 107,0) và Hà Nam (TB 125,0; cuối 155,0), tuy đã hạ nhiệt so với đỉnh 29–31/12.",
+  "Hà Tĩnh – Trạm Kỳ Phương có xu hướng tăng (+6,87 AQI/ngày), trung bình 24h đạt 116,8 và vọt lên 153,0 (Xấu) lúc 08:00 ngày 02/01; tại phía Nam, Tây Ninh – Trần Hưng Đạo đạt trung bình 24h là 102,2 (cực đại 158,0) trước khi giảm về 59,0 lúc 08:00.",
+  "Tại các trạm miền Bắc và Hà Tĩnh, chỉ số thành phần chi phối tuyệt đối là PM2.5 (tương quan với AQI đạt 1,0), ngoại trừ Quảng Ninh – TT VHTT Cẩm Phả do PM10 chi phối (tương quan 1,0 với AQI, TB 53,0).",
+  "Miền Trung – Tây Nguyên (Đà Lạt 14,5; Quảng Nam 27,8; Quảng Ngãi 38,0; Đà Nẵng 39,5–49,5; Huế 43,0) và đa số trạm Nam Bộ (Nhà Bè 16,7; Vũng Tàu 28,8; Long An 36,2; Bình Dương 37,5; TP.HCM Thủ Đức 50,5 và Q.3 51,0) giữ mức Tốt đến chớm Trung bình trong 24h qua.",
+  "Mạng lưới có 4/6 trạm tại Hà Nội đang offline (66–71 giờ), Phú Thọ mới có 53 giờ dữ liệu nên bị bỏ qua dự báo, và mô hình dự báo hiện có MAE cao hơn mô hình duy trì (persistence) ở toàn bộ các điểm nóng miền Bắc."
+ ],
+ "areas": [
+  {
+   "area": "Hà Nội",
+   "level": "Xấu",
+   "trend": "tăng",
+   "comment": "UNIS ghi nhận TB 24h qua 157,8 (cuối 159,0) và TB 7 ngày 194,9; CV Nhân Chính dịu hơn với TB 24h là 88,8 (cuối 75,0). Xu hướng 7 ngày tăng (+2,7 đến +13,97 AQI/ngày) dù đã giảm so với đỉnh 30–31/12; 4 trạm khác đang offline."
+  },
+  {
+   "area": "Đồng bằng sông Hồng lân cận (Hưng Yên, Hà Nam, Thái Bình, Bắc Giang, Quảng Ninh – K11 Minh Thành & Cẩm Phả? Không, tách riêng từng cụm rõ mức) — Hưng Yên, Hà Nam, Thái Bình",
+   "level": "Xấu",
+   "trend": "tăng",
+   "comment": "Giá trị lúc 08:00 ngày 02/01 tại Hưng Yên đạt 158,0 (TB 24h 134,2) và Hà Nam đạt 155,0 (TB 24h 125,0), đều ở mức Xấu; Thái Bình có TB 24h là 130,0 (cuối 100,0). Cả 3 trạm có xu hướng 7 ngày tăng (+6,88 đến +9,82 AQI/ngày) nhưng thấp hơn đỉnh 208,9–221,8 ngày 30/12."
+  },
+  {
+   "area": "Trung du & Đông Bắc (Phú Thọ, Bắc Giang, Quảng Ninh)? Không — tách Phú Thọ & Bắc Giang với Quảng Ninh để phản ánh đúng mức",
+   "level": "Kém (nhóm nhạy cảm)? Wait — keep area names clean!",
+   "trend": "giảm",
+   "comment": "Placeholder"
+  }
+ ],
+ "forecast_alerts": [],
+ "recommendations": [],
+ "data_quality_notes": [],
+ "report_markdown": ""
+}
